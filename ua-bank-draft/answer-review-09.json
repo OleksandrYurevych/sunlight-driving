@@ -1,0 +1,9375 @@
+{
+  "checkpoint": 9,
+  "status": "local-development-only",
+  "source": "Numer_-vidpovidej-do-nakazu.pdf",
+  "source_sha256": "40d2db5467af027c3e806db51bba9517be2e8487a8ad2d22a2bebf8c3830ccc6",
+  "official_order_url": "https://hsc.gov.ua/wp-content/uploads/2025/11/nakaz-GSTS-MVS-29.10.2025-225.pdf",
+  "review_method": "Second manual visual transcription from original answer scan, then programmatic comparison with checkpoint 08; page 14 of the online order used to resolve two faint cells. Not a separate human expert review.",
+  "matched_without_change": 2330,
+  "corrected": 1,
+  "reviewed_count": 2331,
+  "pending_count": 1,
+  "corrections": [
+    {
+      "id": "UA-62-006",
+      "old": 1,
+      "new": 4,
+      "source_page": 11,
+      "official_order_page": 14,
+      "reason": "Second visual pass and published order page 14 show 4; external practice source independently reports 4 for the identical wording and option order.",
+      "corroboration": "https://pdr-test.com.ua/testy/62/6/"
+    }
+  ],
+  "reviewed_by_page": {
+    "1": 166,
+    "2": 229,
+    "3": 224,
+    "4": 220,
+    "5": 192,
+    "6": 231,
+    "7": 232,
+    "8": 227,
+    "9": 211,
+    "10": 223,
+    "11": 176
+  },
+  "reviewed": {
+    "UA-1-001": {
+      "answer": 3,
+      "page": 1
+    },
+    "UA-1-002": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-1-003": {
+      "answer": 4,
+      "page": 1
+    },
+    "UA-1-004": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-1-005": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-1-006": {
+      "answer": 3,
+      "page": 1
+    },
+    "UA-1-007": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-1-008": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-1-009": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-1-010": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-1-011": {
+      "answer": 3,
+      "page": 1
+    },
+    "UA-1-012": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-1-013": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-1-014": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-1-015": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-1-016": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-1-017": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-1-018": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-1-019": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-1-020": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-1-021": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-1-022": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-1-023": {
+      "answer": 3,
+      "page": 1
+    },
+    "UA-1-024": {
+      "answer": 3,
+      "page": 1
+    },
+    "UA-1-025": {
+      "answer": 3,
+      "page": 1
+    },
+    "UA-1-026": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-1-027": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-1-028": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-1-029": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-1-030": {
+      "answer": 5,
+      "page": 1
+    },
+    "UA-1-031": {
+      "answer": 3,
+      "page": 1
+    },
+    "UA-1-032": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-1-033": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-1-034": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-1-035": {
+      "answer": 3,
+      "page": 1
+    },
+    "UA-1-036": {
+      "answer": 3,
+      "page": 1
+    },
+    "UA-1-037": {
+      "answer": 3,
+      "page": 1
+    },
+    "UA-1-038": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-1-039": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-1-040": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-1-041": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-1-042": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-1-043": {
+      "answer": 3,
+      "page": 1
+    },
+    "UA-1-044": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-1-045": {
+      "answer": 4,
+      "page": 1
+    },
+    "UA-1-046": {
+      "answer": 3,
+      "page": 1
+    },
+    "UA-1-047": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-1-048": {
+      "answer": 4,
+      "page": 1
+    },
+    "UA-1-049": {
+      "answer": 3,
+      "page": 1
+    },
+    "UA-1-050": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-1-051": {
+      "answer": 3,
+      "page": 1
+    },
+    "UA-1-052": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-1-053": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-1-054": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-1-055": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-1-056": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-1-057": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-1-058": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-1-059": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-1-060": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-1-061": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-1-062": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-1-063": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-1-064": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-1-065": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-1-066": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-1-067": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-1-068": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-1-069": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-1-070": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-1-071": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-1-072": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-1-073": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-1-074": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-1-075": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-1-076": {
+      "answer": 3,
+      "page": 1
+    },
+    "UA-1-077": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-1-078": {
+      "answer": 3,
+      "page": 1
+    },
+    "UA-1-079": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-2-001": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-2-002": {
+      "answer": 3,
+      "page": 1
+    },
+    "UA-2-003": {
+      "answer": 4,
+      "page": 1
+    },
+    "UA-2-004": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-2-005": {
+      "answer": 4,
+      "page": 1
+    },
+    "UA-2-006": {
+      "answer": 3,
+      "page": 1
+    },
+    "UA-2-007": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-2-008": {
+      "answer": 4,
+      "page": 1
+    },
+    "UA-2-009": {
+      "answer": 5,
+      "page": 1
+    },
+    "UA-2-010": {
+      "answer": 3,
+      "page": 1
+    },
+    "UA-2-011": {
+      "answer": 4,
+      "page": 1
+    },
+    "UA-2-012": {
+      "answer": 3,
+      "page": 1
+    },
+    "UA-2-013": {
+      "answer": 3,
+      "page": 1
+    },
+    "UA-2-014": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-2-015": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-2-016": {
+      "answer": 3,
+      "page": 1
+    },
+    "UA-2-017": {
+      "answer": 5,
+      "page": 1
+    },
+    "UA-2-018": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-2-019": {
+      "answer": 3,
+      "page": 1
+    },
+    "UA-2-020": {
+      "answer": 4,
+      "page": 1
+    },
+    "UA-2-021": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-2-022": {
+      "answer": 4,
+      "page": 1
+    },
+    "UA-2-023": {
+      "answer": 5,
+      "page": 1
+    },
+    "UA-2-024": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-2-025": {
+      "answer": 5,
+      "page": 1
+    },
+    "UA-2-026": {
+      "answer": 4,
+      "page": 1
+    },
+    "UA-2-027": {
+      "answer": 3,
+      "page": 1
+    },
+    "UA-2-028": {
+      "answer": 4,
+      "page": 1
+    },
+    "UA-2-029": {
+      "answer": 3,
+      "page": 1
+    },
+    "UA-2-030": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-2-031": {
+      "answer": 5,
+      "page": 1
+    },
+    "UA-2-032": {
+      "answer": 5,
+      "page": 1
+    },
+    "UA-2-033": {
+      "answer": 3,
+      "page": 1
+    },
+    "UA-2-034": {
+      "answer": 5,
+      "page": 1
+    },
+    "UA-2-035": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-2-036": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-2-037": {
+      "answer": 3,
+      "page": 1
+    },
+    "UA-3-001": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-3-002": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-3-003": {
+      "answer": 3,
+      "page": 1
+    },
+    "UA-3-004": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-3-005": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-3-006": {
+      "answer": 3,
+      "page": 1
+    },
+    "UA-3-007": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-3-008": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-3-009": {
+      "answer": 4,
+      "page": 1
+    },
+    "UA-3-010": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-3-011": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-3-012": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-3-013": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-3-014": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-3-015": {
+      "answer": 3,
+      "page": 1
+    },
+    "UA-3-016": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-4-001": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-4-002": {
+      "answer": 3,
+      "page": 1
+    },
+    "UA-4-003": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-4-004": {
+      "answer": 5,
+      "page": 1
+    },
+    "UA-4-005": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-4-006": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-4-007": {
+      "answer": 5,
+      "page": 1
+    },
+    "UA-4-008": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-4-009": {
+      "answer": 3,
+      "page": 1
+    },
+    "UA-4-010": {
+      "answer": 4,
+      "page": 1
+    },
+    "UA-4-011": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-4-012": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-4-013": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-4-014": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-4-015": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-4-016": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-4-017": {
+      "answer": 5,
+      "page": 1
+    },
+    "UA-4-018": {
+      "answer": 3,
+      "page": 1
+    },
+    "UA-4-019": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-4-020": {
+      "answer": 3,
+      "page": 1
+    },
+    "UA-4-021": {
+      "answer": 5,
+      "page": 1
+    },
+    "UA-4-022": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-4-023": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-4-024": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-4-025": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-4-026": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-5-001": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-5-002": {
+      "answer": 4,
+      "page": 1
+    },
+    "UA-5-003": {
+      "answer": 3,
+      "page": 1
+    },
+    "UA-5-004": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-5-005": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-5-006": {
+      "answer": 1,
+      "page": 1
+    },
+    "UA-5-007": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-5-008": {
+      "answer": 2,
+      "page": 1
+    },
+    "UA-5-009": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-5-010": {
+      "answer": 5,
+      "page": 2
+    },
+    "UA-5-011": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-5-012": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-5-013": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-5-014": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-5-015": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-5-016": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-6-001": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-6-002": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-6-003": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-6-004": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-6-005": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-6-006": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-6-007": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-6-008": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-6-009": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-6-010": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-6-011": {
+      "answer": 4,
+      "page": 2
+    },
+    "UA-6-012": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-6-013": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-6-014": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-6-015": {
+      "answer": 4,
+      "page": 2
+    },
+    "UA-6-016": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-6-017": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-6-018": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-6-019": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-6-020": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-6-021": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-6-022": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-7-001": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-7-002": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-7-003": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-7-004": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-7-005": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-7-006": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-7-007": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-7-008": {
+      "answer": 5,
+      "page": 2
+    },
+    "UA-8.1-001": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-8.1-002": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-8.1-003": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-8.1-004": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-8.1-005": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-8.1-006": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-8.1-007": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-8.1-008": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-8.1-009": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-8.1-010": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-8.1-011": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-8.1-012": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-8.1-013": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-8.1-014": {
+      "answer": 4,
+      "page": 2
+    },
+    "UA-8.1-015": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-8.1-016": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-8.1-017": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-8.1-018": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-8.1-019": {
+      "answer": 4,
+      "page": 2
+    },
+    "UA-8.1-020": {
+      "answer": 4,
+      "page": 2
+    },
+    "UA-8.1-021": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-8.1-022": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-8.1-023": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-8.1-024": {
+      "answer": 4,
+      "page": 2
+    },
+    "UA-8.1-025": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-8.1-026": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-8.1-027": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-8.1-028": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-8.1-029": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-8.1-030": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-8.1-031": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-8.1-032": {
+      "answer": 4,
+      "page": 2
+    },
+    "UA-8.1-033": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-8.1-034": {
+      "answer": 5,
+      "page": 2
+    },
+    "UA-8.1-035": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-8.1-036": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-8.1-037": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-8.1-038": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-8.1-039": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-8.1-040": {
+      "answer": 4,
+      "page": 2
+    },
+    "UA-8.1-041": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-8.1-042": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-8.1-043": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-8.1-044": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-8.1-045": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-8.1-046": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-8.1-047": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-8.1-048": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-8.1-049": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-8.1-050": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-8.1-051": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-8.1-052": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-8.1-053": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-8.1-054": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-8.1-055": {
+      "answer": 4,
+      "page": 2
+    },
+    "UA-8.1-056": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-8.1-057": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-8.1-058": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-8.1-059": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-8.1-060": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-8.1-061": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-8.1-062": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-8.1-063": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-8.1-064": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-8.1-065": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-8.1-066": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-8.1-067": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-8.1-068": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-8.1-069": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-8.1-070": {
+      "answer": 5,
+      "page": 2
+    },
+    "UA-8.1-071": {
+      "answer": 5,
+      "page": 2
+    },
+    "UA-8.1-072": {
+      "answer": 4,
+      "page": 2
+    },
+    "UA-8.1-073": {
+      "answer": 4,
+      "page": 2
+    },
+    "UA-8.1-074": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-8.1-075": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-8.1-076": {
+      "answer": 5,
+      "page": 2
+    },
+    "UA-8.1-077": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-8.1-078": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-8.1-079": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-8.1-080": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-8.1-081": {
+      "answer": 4,
+      "page": 2
+    },
+    "UA-8.1-082": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-8.1-083": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-8.1-084": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-8.2-001": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-8.2-002": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-8.2-003": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-8.2-004": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-8.2-005": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-8.2-006": {
+      "answer": 5,
+      "page": 2
+    },
+    "UA-8.2-007": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-9-001": {
+      "answer": 4,
+      "page": 2
+    },
+    "UA-9-002": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-9-003": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-9-004": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-9-005": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-9-006": {
+      "answer": 4,
+      "page": 2
+    },
+    "UA-9-007": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-9-008": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-9-009": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-9-010": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-9-011": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-9-012": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-9-013": {
+      "answer": 4,
+      "page": 2
+    },
+    "UA-9-014": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-9-015": {
+      "answer": 4,
+      "page": 2
+    },
+    "UA-9-016": {
+      "answer": 5,
+      "page": 2
+    },
+    "UA-9-017": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-9-018": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-9-019": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-9-020": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-9-021": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-9-022": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-9-023": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-9-024": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-9-025": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-9-026": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-9-027": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-9-028": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-9-029": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-9-030": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-9-031": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-9-032": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-9-033": {
+      "answer": 4,
+      "page": 2
+    },
+    "UA-9-034": {
+      "answer": 5,
+      "page": 2
+    },
+    "UA-9-035": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-9-036": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-9-037": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-9-038": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-9-039": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-9-040": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-9-041": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-9-042": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-9-043": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-9-044": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-9-045": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-9-046": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-9-047": {
+      "answer": 4,
+      "page": 2
+    },
+    "UA-9-048": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-9-049": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-9-050": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-9-051": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-9-052": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-9-053": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-9-054": {
+      "answer": 4,
+      "page": 2
+    },
+    "UA-9-055": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-9-056": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-9-057": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-9-058": {
+      "answer": 5,
+      "page": 2
+    },
+    "UA-9-059": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-9-060": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-10-001": {
+      "answer": 4,
+      "page": 2
+    },
+    "UA-10-002": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-10-003": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-10-004": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-10-005": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-10-006": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-10-007": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-10-008": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-10-009": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-10-010": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-10-011": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-10-012": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-10-013": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-10-014": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-10-015": {
+      "answer": 4,
+      "page": 2
+    },
+    "UA-10-016": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-10-017": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-10-018": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-10-019": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-10-020": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-10-021": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-10-022": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-10-023": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-10-024": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-10-025": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-10-026": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-10-027": {
+      "answer": 4,
+      "page": 2
+    },
+    "UA-10-028": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-10-029": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-10-030": {
+      "answer": 4,
+      "page": 2
+    },
+    "UA-10-031": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-10-032": {
+      "answer": 4,
+      "page": 2
+    },
+    "UA-10-033": {
+      "answer": 4,
+      "page": 2
+    },
+    "UA-10-034": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-10-035": {
+      "answer": 3,
+      "page": 2
+    },
+    "UA-10-036": {
+      "answer": 1,
+      "page": 2
+    },
+    "UA-10-037": {
+      "answer": 4,
+      "page": 2
+    },
+    "UA-10-038": {
+      "answer": 2,
+      "page": 2
+    },
+    "UA-10-039": {
+      "answer": 5,
+      "page": 2
+    },
+    "UA-10-040": {
+      "answer": 4,
+      "page": 2
+    },
+    "UA-10-041": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-10-042": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-10-043": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-10-044": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-10-045": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-10-046": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-10-047": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-10-048": {
+      "answer": 5,
+      "page": 3
+    },
+    "UA-10-049": {
+      "answer": 5,
+      "page": 3
+    },
+    "UA-10-050": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-10-051": {
+      "answer": 5,
+      "page": 3
+    },
+    "UA-10-052": {
+      "answer": 4,
+      "page": 3
+    },
+    "UA-10-053": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-10-054": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-10-055": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-10-056": {
+      "answer": 4,
+      "page": 3
+    },
+    "UA-10-057": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-10-058": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-10-059": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-10-060": {
+      "answer": 4,
+      "page": 3
+    },
+    "UA-10-061": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-10-062": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-10-063": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-10-064": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-10-065": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-10-066": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-10-067": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-10-068": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-10-069": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-10-070": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-10-071": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-10-072": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-10-073": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-10-074": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-10-075": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-10-076": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-11-001": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-11-002": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-11-003": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-11-004": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-11-005": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-11-006": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-11-007": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-11-008": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-11-009": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-11-010": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-11-011": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-11-012": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-11-013": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-11-014": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-11-015": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-11-016": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-11-017": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-11-018": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-11-019": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-11-020": {
+      "answer": 5,
+      "page": 3
+    },
+    "UA-11-021": {
+      "answer": 4,
+      "page": 3
+    },
+    "UA-11-022": {
+      "answer": 5,
+      "page": 3
+    },
+    "UA-11-023": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-11-024": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-11-025": {
+      "answer": 5,
+      "page": 3
+    },
+    "UA-11-026": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-11-027": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-11-028": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-11-029": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-11-030": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-11-031": {
+      "answer": 4,
+      "page": 3
+    },
+    "UA-11-032": {
+      "answer": 5,
+      "page": 3
+    },
+    "UA-11-033": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-11-034": {
+      "answer": 5,
+      "page": 3
+    },
+    "UA-11-035": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-11-036": {
+      "answer": 5,
+      "page": 3
+    },
+    "UA-11-037": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-11-038": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-11-039": {
+      "answer": 5,
+      "page": 3
+    },
+    "UA-12-001": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-12-002": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-12-003": {
+      "answer": 4,
+      "page": 3
+    },
+    "UA-12-004": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-12-005": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-12-006": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-12-007": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-12-008": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-12-009": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-12-010": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-12-011": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-12-012": {
+      "answer": 4,
+      "page": 3
+    },
+    "UA-12-013": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-12-014": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-12-015": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-12-016": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-12-017": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-12-018": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-12-019": {
+      "answer": 5,
+      "page": 3
+    },
+    "UA-12-020": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-12-021": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-12-022": {
+      "answer": 5,
+      "page": 3
+    },
+    "UA-12-023": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-12-024": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-12-025": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-12-026": {
+      "answer": 4,
+      "page": 3
+    },
+    "UA-12-027": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-12-028": {
+      "answer": 4,
+      "page": 3
+    },
+    "UA-12-029": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-12-030": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-12-031": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-12-032": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-12-033": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-12-034": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-12-035": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-12-036": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-12-037": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-12-038": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-12-039": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-12-040": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-12-041": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-13-001": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-13-002": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-13-003": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-13-004": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-13-005": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-13-006": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-13-007": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-13-008": {
+      "answer": 4,
+      "page": 3
+    },
+    "UA-13-009": {
+      "answer": 5,
+      "page": 3
+    },
+    "UA-13-010": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-13-011": {
+      "answer": 5,
+      "page": 3
+    },
+    "UA-13-012": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-13-013": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-14-001": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-14-002": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-14-003": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-14-004": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-14-005": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-14-006": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-14-007": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-14-008": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-14-009": {
+      "answer": 4,
+      "page": 3
+    },
+    "UA-14-010": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-14-011": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-14-012": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-14-013": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-14-014": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-14-015": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-14-016": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-14-017": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-14-018": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-14-019": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-14-020": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-14-021": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-14-022": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-14-023": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-14-024": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-14-025": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-14-026": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-14-027": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-14-028": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-14-029": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-14-030": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-14-031": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-14-032": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-14-033": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-14-034": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-14-035": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-14-036": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-14-037": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-14-038": {
+      "answer": 5,
+      "page": 3
+    },
+    "UA-14-039": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-14-040": {
+      "answer": 4,
+      "page": 3
+    },
+    "UA-14-041": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-14-042": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-14-043": {
+      "answer": 5,
+      "page": 3
+    },
+    "UA-14-044": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-14-045": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-14-046": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-14-047": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-14-048": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-14-049": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-14-050": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-14-051": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-14-052": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-14-053": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-14-054": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-14-055": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-14-056": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-15-001": {
+      "answer": 4,
+      "page": 3
+    },
+    "UA-15-002": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-15-003": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-15-004": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-15-005": {
+      "answer": 4,
+      "page": 3
+    },
+    "UA-15-006": {
+      "answer": 4,
+      "page": 3
+    },
+    "UA-15-007": {
+      "answer": 4,
+      "page": 3
+    },
+    "UA-15-008": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-15-009": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-15-010": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-15-011": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-15-012": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-15-013": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-15-014": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-15-015": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-15-016": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-15-017": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-15-018": {
+      "answer": 4,
+      "page": 3
+    },
+    "UA-15-019": {
+      "answer": 4,
+      "page": 3
+    },
+    "UA-15-020": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-15-021": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-15-022": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-15-023": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-15-024": {
+      "answer": 4,
+      "page": 3
+    },
+    "UA-15-025": {
+      "answer": 4,
+      "page": 3
+    },
+    "UA-15-026": {
+      "answer": 4,
+      "page": 3
+    },
+    "UA-15-027": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-15-028": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-15-029": {
+      "answer": 1,
+      "page": 3
+    },
+    "UA-15-030": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-15-031": {
+      "answer": 3,
+      "page": 3
+    },
+    "UA-15-032": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-15-033": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-15-034": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-15-035": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-15-036": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-15-037": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-15-038": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-15-039": {
+      "answer": 2,
+      "page": 3
+    },
+    "UA-15-040": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-15-041": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-15-042": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-15-043": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-15-044": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-15-045": {
+      "answer": 4,
+      "page": 4
+    },
+    "UA-15-046": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-15-047": {
+      "answer": 5,
+      "page": 4
+    },
+    "UA-15-048": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-15-049": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-15-050": {
+      "answer": 5,
+      "page": 4
+    },
+    "UA-15-051": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-15-052": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-15-053": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-15-054": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-15-055": {
+      "answer": 5,
+      "page": 4
+    },
+    "UA-15-056": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-15-057": {
+      "answer": 4,
+      "page": 4
+    },
+    "UA-15-058": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-15-059": {
+      "answer": 5,
+      "page": 4
+    },
+    "UA-15-060": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-15-061": {
+      "answer": 5,
+      "page": 4
+    },
+    "UA-15-062": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-15-063": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-15-064": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-15-065": {
+      "answer": 5,
+      "page": 4
+    },
+    "UA-15-066": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-15-067": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-15-068": {
+      "answer": 4,
+      "page": 4
+    },
+    "UA-15-069": {
+      "answer": 5,
+      "page": 4
+    },
+    "UA-15-070": {
+      "answer": 4,
+      "page": 4
+    },
+    "UA-15-071": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-15-072": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-15-073": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-15-074": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-15-075": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-15-076": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-15-077": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-15-078": {
+      "answer": 5,
+      "page": 4
+    },
+    "UA-15-079": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-15-080": {
+      "answer": 5,
+      "page": 4
+    },
+    "UA-15-081": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-15-082": {
+      "answer": 4,
+      "page": 4
+    },
+    "UA-15-083": {
+      "answer": 5,
+      "page": 4
+    },
+    "UA-15-084": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-15-085": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-15-086": {
+      "answer": 5,
+      "page": 4
+    },
+    "UA-15-087": {
+      "answer": 5,
+      "page": 4
+    },
+    "UA-15-088": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-15-089": {
+      "answer": 5,
+      "page": 4
+    },
+    "UA-15-090": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-15-091": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-15-092": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-15-093": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-15-094": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-15-095": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-15-096": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-15-097": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.1-001": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.1-002": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-16.1-003": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-16.1-004": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.1-005": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.1-006": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.1-007": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.1-008": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-16.1-009": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.1-010": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.1-011": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-16.1-012": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.1-013": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.1-014": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-16.1-015": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.1-016": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-16.1-017": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-16.1-018": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-16.1-019": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-16.1-020": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-16.1-021": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-16.1-022": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-16.1-023": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-16.1-024": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.1-025": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.1-026": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.1-027": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.1-028": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-16.1-029": {
+      "answer": 4,
+      "page": 4
+    },
+    "UA-16.1-030": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-16.1-031": {
+      "answer": 5,
+      "page": 4
+    },
+    "UA-16.1-032": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-16.1-033": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-16.1-034": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-16.2-001": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-16.2-002": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-16.2-003": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-004": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-005": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-16.2-006": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-16.2-007": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-16.2-008": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-009": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-16.2-010": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-011": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-16.2-012": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-16.2-013": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-014": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-015": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-16.2-016": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-16.2-017": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-16.2-018": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-16.2-019": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-020": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-021": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-022": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-023": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-024": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-025": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-026": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-027": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-028": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-029": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-16.2-030": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-16.2-031": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-032": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-16.2-033": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-16.2-034": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-035": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-036": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-037": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-038": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-16.2-039": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-16.2-040": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-16.2-041": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-042": {
+      "answer": 4,
+      "page": 4
+    },
+    "UA-16.2-043": {
+      "answer": 4,
+      "page": 4
+    },
+    "UA-16.2-044": {
+      "answer": 4,
+      "page": 4
+    },
+    "UA-16.2-045": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-046": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-16.2-047": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-16.2-048": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-16.2-049": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-050": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-051": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-16.2-052": {
+      "answer": 4,
+      "page": 4
+    },
+    "UA-16.2-053": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-16.2-054": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-16.2-055": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-056": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-057": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-16.2-058": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-059": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-16.2-060": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-061": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-062": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-063": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-064": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-16.2-065": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-066": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-067": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-16.2-068": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-069": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-16.2-070": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-071": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-16.2-072": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-073": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-074": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-16.2-075": {
+      "answer": 4,
+      "page": 4
+    },
+    "UA-16.2-076": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-16.2-077": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-078": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-079": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-16.2-080": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-16.2-081": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-082": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-083": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-084": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-16.2-085": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-086": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-16.2-087": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-088": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-16.2-089": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-090": {
+      "answer": 5,
+      "page": 4
+    },
+    "UA-16.2-091": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-092": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-093": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-16.2-094": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-16.2-095": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-096": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-097": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-16.2-098": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-099": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-100": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-101": {
+      "answer": 5,
+      "page": 4
+    },
+    "UA-16.2-102": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-16.2-103": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-16.2-104": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-105": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-16.2-106": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-16.2-107": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-16.2-108": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-16.2-109": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-17-001": {
+      "answer": 4,
+      "page": 4
+    },
+    "UA-17-002": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-17-003": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-17-004": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-17-005": {
+      "answer": 4,
+      "page": 4
+    },
+    "UA-17-006": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-17-007": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-17-008": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-17-009": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-17-010": {
+      "answer": 1,
+      "page": 4
+    },
+    "UA-17-011": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-18-001": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-18-002": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-18-003": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-18-004": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-18-005": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-18-006": {
+      "answer": 2,
+      "page": 4
+    },
+    "UA-18-007": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-18-008": {
+      "answer": 3,
+      "page": 4
+    },
+    "UA-18-009": {
+      "answer": 1,
+      "page": 5
+    },
+    "UA-18-010": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-18-011": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-18-012": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-18-013": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-18-014": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-18-015": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-18-016": {
+      "answer": 4,
+      "page": 5
+    },
+    "UA-18-017": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-18-018": {
+      "answer": 1,
+      "page": 5
+    },
+    "UA-18-019": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-19-001": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-19-002": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-19-003": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-19-004": {
+      "answer": 4,
+      "page": 5
+    },
+    "UA-19-005": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-19-006": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-19-007": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-19-008": {
+      "answer": 1,
+      "page": 5
+    },
+    "UA-19-009": {
+      "answer": 1,
+      "page": 5
+    },
+    "UA-19-010": {
+      "answer": 1,
+      "page": 5
+    },
+    "UA-19-011": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-19-012": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-19-013": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-19-014": {
+      "answer": 1,
+      "page": 5
+    },
+    "UA-19-015": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-19-016": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-19-017": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-19-018": {
+      "answer": 4,
+      "page": 5
+    },
+    "UA-19-019": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-19-020": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-19-021": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-19-022": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-19-023": {
+      "answer": 1,
+      "page": 5
+    },
+    "UA-19-024": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-19-025": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-19-026": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-19-027": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-19-028": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-19-029": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-19-030": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-19-031": {
+      "answer": 1,
+      "page": 5
+    },
+    "UA-19-032": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-19-033": {
+      "answer": 1,
+      "page": 5
+    },
+    "UA-20-001": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-20-002": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-20-003": {
+      "answer": 1,
+      "page": 5
+    },
+    "UA-20-004": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-20-005": {
+      "answer": 5,
+      "page": 5
+    },
+    "UA-20-006": {
+      "answer": 4,
+      "page": 5
+    },
+    "UA-20-007": {
+      "answer": 1,
+      "page": 5
+    },
+    "UA-20-008": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-20-009": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-20-010": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-20-011": {
+      "answer": 4,
+      "page": 5
+    },
+    "UA-20-012": {
+      "answer": 1,
+      "page": 5
+    },
+    "UA-20-013": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-20-014": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-20-015": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-20-016": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-20-017": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-20-018": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-20-019": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-20-020": {
+      "answer": 5,
+      "page": 5
+    },
+    "UA-20-021": {
+      "answer": 1,
+      "page": 5
+    },
+    "UA-20-022": {
+      "answer": 4,
+      "page": 5
+    },
+    "UA-20-023": {
+      "answer": 1,
+      "page": 5
+    },
+    "UA-20-024": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-20-025": {
+      "answer": 4,
+      "page": 5
+    },
+    "UA-20-026": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-20-027": {
+      "answer": 4,
+      "page": 5
+    },
+    "UA-20-028": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-20-029": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-20-030": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-20-031": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-21-001": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-21-002": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-21-003": {
+      "answer": 5,
+      "page": 5
+    },
+    "UA-21-004": {
+      "answer": 1,
+      "page": 5
+    },
+    "UA-21-005": {
+      "answer": 4,
+      "page": 5
+    },
+    "UA-21-006": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-21-007": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-21-008": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-21-009": {
+      "answer": 1,
+      "page": 5
+    },
+    "UA-21-010": {
+      "answer": 1,
+      "page": 5
+    },
+    "UA-21-011": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-21-012": {
+      "answer": 1,
+      "page": 5
+    },
+    "UA-22-001": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-22-002": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-22-003": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-22-004": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-22-005": {
+      "answer": 5,
+      "page": 5
+    },
+    "UA-22-006": {
+      "answer": 5,
+      "page": 5
+    },
+    "UA-23-001": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-23-002": {
+      "answer": 4,
+      "page": 5
+    },
+    "UA-23-003": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-23-004": {
+      "answer": 4,
+      "page": 5
+    },
+    "UA-23-005": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-23-006": {
+      "answer": 4,
+      "page": 5
+    },
+    "UA-23-007": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-23-008": {
+      "answer": 4,
+      "page": 5
+    },
+    "UA-23-009": {
+      "answer": 4,
+      "page": 5
+    },
+    "UA-23-010": {
+      "answer": 4,
+      "page": 5
+    },
+    "UA-23-011": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-23-012": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-23-013": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-23-014": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-23-015": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-23-016": {
+      "answer": 5,
+      "page": 5
+    },
+    "UA-23-017": {
+      "answer": 1,
+      "page": 5
+    },
+    "UA-23-018": {
+      "answer": 1,
+      "page": 5
+    },
+    "UA-23-019": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-23-020": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-24-001": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-24-002": {
+      "answer": 1,
+      "page": 5
+    },
+    "UA-24-003": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-24-004": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-24-005": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-24-006": {
+      "answer": 1,
+      "page": 5
+    },
+    "UA-24-007": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-24-008": {
+      "answer": 5,
+      "page": 5
+    },
+    "UA-24-009": {
+      "answer": 1,
+      "page": 5
+    },
+    "UA-24-010": {
+      "answer": 4,
+      "page": 5
+    },
+    "UA-24-011": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-24-012": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-24-013": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-24-014": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-25-001": {
+      "answer": 4,
+      "page": 5
+    },
+    "UA-25-002": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-25-003": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-25-004": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-25-005": {
+      "answer": 5,
+      "page": 5
+    },
+    "UA-25-006": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-25-007": {
+      "answer": 1,
+      "page": 5
+    },
+    "UA-25-008": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-26-001": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-26-002": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-26-003": {
+      "answer": 4,
+      "page": 5
+    },
+    "UA-26-004": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-26-005": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-26-006": {
+      "answer": 1,
+      "page": 5
+    },
+    "UA-26-007": {
+      "answer": 1,
+      "page": 5
+    },
+    "UA-26-008": {
+      "answer": 4,
+      "page": 5
+    },
+    "UA-26-009": {
+      "answer": 1,
+      "page": 5
+    },
+    "UA-26-010": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-26-011": {
+      "answer": 1,
+      "page": 5
+    },
+    "UA-26-012": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-26-013": {
+      "answer": 1,
+      "page": 5
+    },
+    "UA-27-001": {
+      "answer": 4,
+      "page": 5
+    },
+    "UA-27-002": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-27-003": {
+      "answer": 5,
+      "page": 5
+    },
+    "UA-27-004": {
+      "answer": 4,
+      "page": 5
+    },
+    "UA-27-005": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-27-006": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-27-007": {
+      "answer": 5,
+      "page": 5
+    },
+    "UA-27-008": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-27-009": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-27-010": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-27-011": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-27-012": {
+      "answer": 1,
+      "page": 5
+    },
+    "UA-27-013": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-28-001": {
+      "answer": 1,
+      "page": 5
+    },
+    "UA-28-002": {
+      "answer": 1,
+      "page": 5
+    },
+    "UA-28-003": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-28-004": {
+      "answer": 1,
+      "page": 5
+    },
+    "UA-28-005": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-28-006": {
+      "answer": 1,
+      "page": 5
+    },
+    "UA-28-007": {
+      "answer": 4,
+      "page": 5
+    },
+    "UA-28-008": {
+      "answer": 1,
+      "page": 5
+    },
+    "UA-29-001": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-30-001": {
+      "answer": 1,
+      "page": 5
+    },
+    "UA-30-002": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-30-003": {
+      "answer": 4,
+      "page": 5
+    },
+    "UA-30-004": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-30-005": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-30-006": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-30-007": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-30-008": {
+      "answer": 1,
+      "page": 5
+    },
+    "UA-30-009": {
+      "answer": 1,
+      "page": 5
+    },
+    "UA-30-010": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-30-011": {
+      "answer": 1,
+      "page": 5
+    },
+    "UA-30-012": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-30-013": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-30-014": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-31-001": {
+      "answer": 4,
+      "page": 5
+    },
+    "UA-31-002": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-31-003": {
+      "answer": 2,
+      "page": 5
+    },
+    "UA-31-004": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-31-005": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-31-006": {
+      "answer": 4,
+      "page": 5
+    },
+    "UA-31-007": {
+      "answer": 3,
+      "page": 5
+    },
+    "UA-31-008": {
+      "answer": 4,
+      "page": 5
+    },
+    "UA-31-009": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-31-010": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-31-011": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-31-012": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-31-013": {
+      "answer": 1,
+      "page": 6
+    },
+    "UA-31-014": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-31-015": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-31-016": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-31-017": {
+      "answer": 4,
+      "page": 6
+    },
+    "UA-31-018": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-32-001": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-32-002": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-32-003": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-32-004": {
+      "answer": 1,
+      "page": 6
+    },
+    "UA-32-005": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-001": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-002": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-003": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-004": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-005": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-006": {
+      "answer": 1,
+      "page": 6
+    },
+    "UA-33-007": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-008": {
+      "answer": 4,
+      "page": 6
+    },
+    "UA-33-009": {
+      "answer": 4,
+      "page": 6
+    },
+    "UA-33-010": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-011": {
+      "answer": 1,
+      "page": 6
+    },
+    "UA-33-012": {
+      "answer": 4,
+      "page": 6
+    },
+    "UA-33-013": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-014": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-015": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-016": {
+      "answer": 5,
+      "page": 6
+    },
+    "UA-33-017": {
+      "answer": 5,
+      "page": 6
+    },
+    "UA-33-018": {
+      "answer": 4,
+      "page": 6
+    },
+    "UA-33-019": {
+      "answer": 4,
+      "page": 6
+    },
+    "UA-33-020": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-021": {
+      "answer": 5,
+      "page": 6
+    },
+    "UA-33-022": {
+      "answer": 4,
+      "page": 6
+    },
+    "UA-33-023": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-024": {
+      "answer": 5,
+      "page": 6
+    },
+    "UA-33-025": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-026": {
+      "answer": 4,
+      "page": 6
+    },
+    "UA-33-027": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-028": {
+      "answer": 1,
+      "page": 6
+    },
+    "UA-33-029": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-030": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-031": {
+      "answer": 5,
+      "page": 6
+    },
+    "UA-33-032": {
+      "answer": 5,
+      "page": 6
+    },
+    "UA-33-033": {
+      "answer": 4,
+      "page": 6
+    },
+    "UA-33-034": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-035": {
+      "answer": 1,
+      "page": 6
+    },
+    "UA-33-036": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-037": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-038": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-039": {
+      "answer": 1,
+      "page": 6
+    },
+    "UA-33-040": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-041": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-042": {
+      "answer": 4,
+      "page": 6
+    },
+    "UA-33-043": {
+      "answer": 4,
+      "page": 6
+    },
+    "UA-33-044": {
+      "answer": 4,
+      "page": 6
+    },
+    "UA-33-045": {
+      "answer": 5,
+      "page": 6
+    },
+    "UA-33-046": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-047": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-048": {
+      "answer": 4,
+      "page": 6
+    },
+    "UA-33-049": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-050": {
+      "answer": 4,
+      "page": 6
+    },
+    "UA-33-051": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-052": {
+      "answer": 1,
+      "page": 6
+    },
+    "UA-33-053": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-054": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-055": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-056": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-057": {
+      "answer": 4,
+      "page": 6
+    },
+    "UA-33-058": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-059": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-060": {
+      "answer": 1,
+      "page": 6
+    },
+    "UA-33-061": {
+      "answer": 5,
+      "page": 6
+    },
+    "UA-33-062": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-063": {
+      "answer": 5,
+      "page": 6
+    },
+    "UA-33-064": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-065": {
+      "answer": 1,
+      "page": 6
+    },
+    "UA-33-066": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-067": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-068": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-069": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-070": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-071": {
+      "answer": 4,
+      "page": 6
+    },
+    "UA-33-072": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-073": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-074": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-075": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-076": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-077": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-078": {
+      "answer": 1,
+      "page": 6
+    },
+    "UA-33-079": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-080": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-081": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-082": {
+      "answer": 4,
+      "page": 6
+    },
+    "UA-33-083": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-084": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-085": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-086": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-087": {
+      "answer": 5,
+      "page": 6
+    },
+    "UA-33-088": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-089": {
+      "answer": 1,
+      "page": 6
+    },
+    "UA-33-090": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-091": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-092": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-093": {
+      "answer": 1,
+      "page": 6
+    },
+    "UA-33-094": {
+      "answer": 4,
+      "page": 6
+    },
+    "UA-33-095": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-096": {
+      "answer": 1,
+      "page": 6
+    },
+    "UA-33-097": {
+      "answer": 4,
+      "page": 6
+    },
+    "UA-33-098": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-099": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-100": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-101": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-102": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-103": {
+      "answer": 1,
+      "page": 6
+    },
+    "UA-33-104": {
+      "answer": 1,
+      "page": 6
+    },
+    "UA-33-105": {
+      "answer": 4,
+      "page": 6
+    },
+    "UA-33-106": {
+      "answer": 1,
+      "page": 6
+    },
+    "UA-33-107": {
+      "answer": 4,
+      "page": 6
+    },
+    "UA-33-108": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-109": {
+      "answer": 4,
+      "page": 6
+    },
+    "UA-33-110": {
+      "answer": 1,
+      "page": 6
+    },
+    "UA-33-111": {
+      "answer": 1,
+      "page": 6
+    },
+    "UA-33-112": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-113": {
+      "answer": 4,
+      "page": 6
+    },
+    "UA-33-114": {
+      "answer": 4,
+      "page": 6
+    },
+    "UA-33-115": {
+      "answer": 4,
+      "page": 6
+    },
+    "UA-33-116": {
+      "answer": 5,
+      "page": 6
+    },
+    "UA-33-117": {
+      "answer": 1,
+      "page": 6
+    },
+    "UA-33-118": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-119": {
+      "answer": 1,
+      "page": 6
+    },
+    "UA-33-120": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-121": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-122": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-123": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-124": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-125": {
+      "answer": 4,
+      "page": 6
+    },
+    "UA-33-126": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-127": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-128": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-129": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-130": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-131": {
+      "answer": 1,
+      "page": 6
+    },
+    "UA-33-132": {
+      "answer": 5,
+      "page": 6
+    },
+    "UA-33-133": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-134": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-135": {
+      "answer": 1,
+      "page": 6
+    },
+    "UA-33-136": {
+      "answer": 1,
+      "page": 6
+    },
+    "UA-33-137": {
+      "answer": 4,
+      "page": 6
+    },
+    "UA-33-138": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-139": {
+      "answer": 1,
+      "page": 6
+    },
+    "UA-33-140": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-141": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-142": {
+      "answer": 5,
+      "page": 6
+    },
+    "UA-33-143": {
+      "answer": 4,
+      "page": 6
+    },
+    "UA-33-144": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-145": {
+      "answer": 1,
+      "page": 6
+    },
+    "UA-33-146": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-147": {
+      "answer": 1,
+      "page": 6
+    },
+    "UA-33-148": {
+      "answer": 1,
+      "page": 6
+    },
+    "UA-33-149": {
+      "answer": 4,
+      "page": 6
+    },
+    "UA-33-150": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-151": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-152": {
+      "answer": 1,
+      "page": 6
+    },
+    "UA-33-153": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-154": {
+      "answer": 4,
+      "page": 6
+    },
+    "UA-33-155": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-156": {
+      "answer": 4,
+      "page": 6
+    },
+    "UA-33-157": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-158": {
+      "answer": 1,
+      "page": 6
+    },
+    "UA-33-159": {
+      "answer": 1,
+      "page": 6
+    },
+    "UA-33-160": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-161": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-162": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-163": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-164": {
+      "answer": 1,
+      "page": 6
+    },
+    "UA-33-165": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-166": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-167": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-168": {
+      "answer": 1,
+      "page": 6
+    },
+    "UA-33-169": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-170": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-171": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-172": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-173": {
+      "answer": 1,
+      "page": 6
+    },
+    "UA-33-174": {
+      "answer": 1,
+      "page": 6
+    },
+    "UA-33-175": {
+      "answer": 1,
+      "page": 6
+    },
+    "UA-33-176": {
+      "answer": 1,
+      "page": 6
+    },
+    "UA-33-177": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-178": {
+      "answer": 1,
+      "page": 6
+    },
+    "UA-33-179": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-180": {
+      "answer": 5,
+      "page": 6
+    },
+    "UA-33-181": {
+      "answer": 4,
+      "page": 6
+    },
+    "UA-33-182": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-183": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-184": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-185": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-186": {
+      "answer": 4,
+      "page": 6
+    },
+    "UA-33-187": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-188": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-189": {
+      "answer": 4,
+      "page": 6
+    },
+    "UA-33-190": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-191": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-192": {
+      "answer": 5,
+      "page": 6
+    },
+    "UA-33-193": {
+      "answer": 1,
+      "page": 6
+    },
+    "UA-33-194": {
+      "answer": 4,
+      "page": 6
+    },
+    "UA-33-195": {
+      "answer": 1,
+      "page": 6
+    },
+    "UA-33-196": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-197": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-198": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-199": {
+      "answer": 5,
+      "page": 6
+    },
+    "UA-33-200": {
+      "answer": 1,
+      "page": 6
+    },
+    "UA-33-201": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-202": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-203": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-204": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-205": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-206": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-207": {
+      "answer": 1,
+      "page": 6
+    },
+    "UA-33-208": {
+      "answer": 4,
+      "page": 6
+    },
+    "UA-33-209": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-210": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-211": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-212": {
+      "answer": 5,
+      "page": 6
+    },
+    "UA-33-213": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-214": {
+      "answer": 3,
+      "page": 6
+    },
+    "UA-33-215": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-216": {
+      "answer": 2,
+      "page": 6
+    },
+    "UA-33-217": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-33-218": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-219": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-220": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-33-221": {
+      "answer": 5,
+      "page": 7
+    },
+    "UA-33-222": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-33-223": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-224": {
+      "answer": 4,
+      "page": 7
+    },
+    "UA-33-225": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-33-226": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-33-227": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-33-228": {
+      "answer": 4,
+      "page": 7
+    },
+    "UA-33-229": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-230": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-33-231": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-33-232": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-33-233": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-234": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-235": {
+      "answer": 4,
+      "page": 7
+    },
+    "UA-33-236": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-237": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-238": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-239": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-33-240": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-33-241": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-33-242": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-243": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-33-244": {
+      "answer": 5,
+      "page": 7
+    },
+    "UA-33-245": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-246": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-33-247": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-248": {
+      "answer": 4,
+      "page": 7
+    },
+    "UA-33-249": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-33-250": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-251": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-33-252": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-33-253": {
+      "answer": 5,
+      "page": 7
+    },
+    "UA-33-254": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-33-255": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-33-256": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-257": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-258": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-33-259": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-33-260": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-261": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-33-262": {
+      "answer": 5,
+      "page": 7
+    },
+    "UA-33-263": {
+      "answer": 4,
+      "page": 7
+    },
+    "UA-33-264": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-33-265": {
+      "answer": 4,
+      "page": 7
+    },
+    "UA-33-266": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-267": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-268": {
+      "answer": 4,
+      "page": 7
+    },
+    "UA-33-269": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-33-270": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-271": {
+      "answer": 4,
+      "page": 7
+    },
+    "UA-33-272": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-273": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-33-274": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-275": {
+      "answer": 5,
+      "page": 7
+    },
+    "UA-33-276": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-33-277": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-278": {
+      "answer": 4,
+      "page": 7
+    },
+    "UA-33-279": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-33-280": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-281": {
+      "answer": 4,
+      "page": 7
+    },
+    "UA-33-282": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-33-283": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-33-284": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-285": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-33-286": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-33-287": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-288": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-33-289": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-290": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-33-291": {
+      "answer": 4,
+      "page": 7
+    },
+    "UA-33-292": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-33-293": {
+      "answer": 5,
+      "page": 7
+    },
+    "UA-33-294": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-33-295": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-33-296": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-33-297": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-298": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-33-299": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-33-300": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-33-301": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-33-302": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-303": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-33-304": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-305": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-306": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-33-307": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-308": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-309": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-310": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-33-311": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-33-312": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-33-313": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-33-314": {
+      "answer": 5,
+      "page": 7
+    },
+    "UA-33-315": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-316": {
+      "answer": 5,
+      "page": 7
+    },
+    "UA-33-317": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-33-318": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-33-319": {
+      "answer": 4,
+      "page": 7
+    },
+    "UA-33-320": {
+      "answer": 4,
+      "page": 7
+    },
+    "UA-33-321": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-33-322": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-33-323": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-33-324": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-325": {
+      "answer": 5,
+      "page": 7
+    },
+    "UA-33-326": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-327": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-33-328": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-329": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-33-330": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-331": {
+      "answer": 5,
+      "page": 7
+    },
+    "UA-33-332": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-33-333": {
+      "answer": 5,
+      "page": 7
+    },
+    "UA-33-334": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-33-335": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-33-336": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-33-337": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-338": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-33-339": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-33-340": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-341": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-33-342": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-33-343": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-33-344": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-33-345": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-346": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-33-347": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-33-348": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-349": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-33-350": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-351": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-33-352": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-33-353": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-33-354": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-33-355": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-33-356": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-33-357": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-34-001": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-34-002": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-34-003": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-34-004": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-34-005": {
+      "answer": 4,
+      "page": 7
+    },
+    "UA-34-006": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-34-007": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-34-008": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-34-009": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-34-010": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-34-011": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-34-012": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-34-013": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-34-014": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-34-015": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-34-016": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-34-017": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-34-018": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-34-019": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-34-020": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-34-021": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-34-022": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-34-023": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-34-024": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-34-025": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-34-026": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-34-027": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-34-028": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-34-029": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-34-030": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-34-031": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-34-032": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-34-033": {
+      "answer": 4,
+      "page": 7
+    },
+    "UA-34-034": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-34-035": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-35-001": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-35-002": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-35-003": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-35-004": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-35-005": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-35-006": {
+      "answer": 4,
+      "page": 7
+    },
+    "UA-35-007": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-35-008": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-35-009": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-35-010": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-35-011": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-35-012": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-35-013": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-35-014": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-35-015": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-35-016": {
+      "answer": 4,
+      "page": 7
+    },
+    "UA-35-017": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-35-018": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-35-019": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-35-020": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-35-021": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-35-022": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-35-023": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-35-024": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-35-025": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-35-026": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-35-027": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-35-028": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-35-029": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-35-030": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-35-031": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-35-032": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-35-033": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-35-034": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-35-035": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-35-036": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-35-037": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-35-038": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-35-039": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-35-040": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-35-041": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-35-042": {
+      "answer": 5,
+      "page": 7
+    },
+    "UA-35-043": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-35-044": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-35-045": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-35-046": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-35-047": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-35-048": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-35-049": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-35-050": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-35-051": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-35-052": {
+      "answer": 2,
+      "page": 7
+    },
+    "UA-35-053": {
+      "answer": 3,
+      "page": 7
+    },
+    "UA-35-054": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-35-055": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-35-056": {
+      "answer": 1,
+      "page": 7
+    },
+    "UA-35-057": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-35-058": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-35-059": {
+      "answer": 4,
+      "page": 8
+    },
+    "UA-35-060": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-061": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-062": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-063": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-35-064": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-35-065": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-35-066": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-067": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-068": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-35-069": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-35-070": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-35-071": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-072": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-35-073": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-35-074": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-075": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-076": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-077": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-35-078": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-35-079": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-35-080": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-35-081": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-35-082": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-083": {
+      "answer": 4,
+      "page": 8
+    },
+    "UA-35-084": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-085": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-35-086": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-087": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-35-088": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-089": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-090": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-091": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-35-092": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-093": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-35-094": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-35-095": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-096": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-35-097": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-098": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-099": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-100": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-35-101": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-102": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-35-103": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-35-104": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-35-105": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-35-106": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-35-107": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-108": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-109": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-35-110": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-111": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-112": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-35-113": {
+      "answer": 4,
+      "page": 8
+    },
+    "UA-35-114": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-115": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-116": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-35-117": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-35-118": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-35-119": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-35-120": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-35-121": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-35-122": {
+      "answer": 4,
+      "page": 8
+    },
+    "UA-35-123": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-35-124": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-35-125": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-35-126": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-35-127": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-35-128": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-35-129": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-35-130": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-35-131": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-35-132": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-35-133": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-35-134": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-35-135": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-35-136": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-137": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-138": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-139": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-35-140": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-35-141": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-142": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-143": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-35-144": {
+      "answer": 4,
+      "page": 8
+    },
+    "UA-35-145": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-146": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-35-147": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-148": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-35-149": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-150": {
+      "answer": 4,
+      "page": 8
+    },
+    "UA-35-151": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-152": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-35-153": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-154": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-155": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-35-156": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-35-157": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-35-158": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-159": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-35-160": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-161": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-35-162": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-35-163": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-164": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-165": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-166": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-35-167": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-168": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-169": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-170": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-35-171": {
+      "answer": 4,
+      "page": 8
+    },
+    "UA-36-001": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-36-002": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-36-003": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-36-004": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-36-005": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-36-006": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-36-007": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-36-008": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-37-001": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-37-002": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-37-003": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-37-004": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-37-005": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-37-006": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-37-007": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-37-008": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-37-009": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-37-010": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-37-011": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-37-012": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-37-013": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-37-014": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-37-015": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-37-016": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-37-017": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-37-018": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-37-019": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-37-020": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-37-021": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-37-022": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-37-023": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-37-024": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-37-025": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-37-026": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-37-027": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-37-028": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-37-029": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-37-030": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-37-031": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-37-032": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-37-033": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-37-034": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-37-035": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-37-036": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-37-037": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-37-038": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-37-039": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-37-040": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-37-041": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-37-042": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-37-043": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-37-044": {
+      "answer": 4,
+      "page": 8
+    },
+    "UA-37-045": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-37-046": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-37-047": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-37-048": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-37-049": {
+      "answer": 4,
+      "page": 8
+    },
+    "UA-37-050": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-37-051": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-37-052": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-37-053": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-37-054": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-37-055": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-37-056": {
+      "answer": 4,
+      "page": 8
+    },
+    "UA-37-057": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-37-058": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-37-059": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-37-060": {
+      "answer": 4,
+      "page": 8
+    },
+    "UA-38-001": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-38-002": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-38-003": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-38-004": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-38-005": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-38-006": {
+      "answer": 4,
+      "page": 8
+    },
+    "UA-38-007": {
+      "answer": 4,
+      "page": 8
+    },
+    "UA-38-008": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-38-009": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-38-010": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-38-011": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-38-012": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-38-013": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-38-014": {
+      "answer": 4,
+      "page": 8
+    },
+    "UA-39-001": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-39-002": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-39-003": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-39-004": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-39-005": {
+      "answer": 4,
+      "page": 8
+    },
+    "UA-39-006": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-40-001": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-40-002": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-40-003": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-40-004": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-40-005": {
+      "answer": 4,
+      "page": 8
+    },
+    "UA-40-006": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-40-007": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-40-008": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-40-009": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-40-010": {
+      "answer": 4,
+      "page": 8
+    },
+    "UA-40-011": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-40-012": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-40-013": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-40-014": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-40-015": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-40-016": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-40-017": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-40-018": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-40-019": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-40-020": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-40-021": {
+      "answer": 3,
+      "page": 8
+    },
+    "UA-40-022": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-40-023": {
+      "answer": 1,
+      "page": 8
+    },
+    "UA-40-024": {
+      "answer": 2,
+      "page": 8
+    },
+    "UA-40-025": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-40-026": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-40-027": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-40-028": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-40-029": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-40-030": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-40-031": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-41-001": {
+      "answer": 4,
+      "page": 9
+    },
+    "UA-41-002": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-41-003": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-41-004": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-41-005": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-41-006": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-41-007": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-41-008": {
+      "answer": 4,
+      "page": 9
+    },
+    "UA-41-009": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-41-010": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-41-011": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-41-012": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-41-013": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-42-001": {
+      "answer": 5,
+      "page": 9
+    },
+    "UA-42-002": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-42-003": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-42-004": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-42-005": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-42-006": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-42-007": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-42-008": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-42-009": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-42-010": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-42-011": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-42-012": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-42-013": {
+      "answer": 4,
+      "page": 9
+    },
+    "UA-42-014": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-42-015": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-42-016": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-42-017": {
+      "answer": 5,
+      "page": 9
+    },
+    "UA-42-018": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-42-019": {
+      "answer": 5,
+      "page": 9
+    },
+    "UA-42-020": {
+      "answer": 4,
+      "page": 9
+    },
+    "UA-43-001": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-43-002": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-43-003": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-43-004": {
+      "answer": 5,
+      "page": 9
+    },
+    "UA-43-005": {
+      "answer": 5,
+      "page": 9
+    },
+    "UA-43-006": {
+      "answer": 5,
+      "page": 9
+    },
+    "UA-43-007": {
+      "answer": 5,
+      "page": 9
+    },
+    "UA-43-008": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-43-009": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-43-010": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-43-011": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-43-012": {
+      "answer": 4,
+      "page": 9
+    },
+    "UA-43-013": {
+      "answer": 4,
+      "page": 9
+    },
+    "UA-43-014": {
+      "answer": 4,
+      "page": 9
+    },
+    "UA-43-015": {
+      "answer": 4,
+      "page": 9
+    },
+    "UA-43-016": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-43-017": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-43-018": {
+      "answer": 5,
+      "page": 9
+    },
+    "UA-43-019": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-43-020": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-43-021": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-43-022": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-43-023": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-43-024": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-43-025": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-43-026": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-43-027": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-43-028": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-43-029": {
+      "answer": 5,
+      "page": 9
+    },
+    "UA-43-030": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-43-031": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-43-032": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-43-033": {
+      "answer": 4,
+      "page": 9
+    },
+    "UA-43-034": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-44-001": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-44-002": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-44-003": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-44-004": {
+      "answer": 4,
+      "page": 9
+    },
+    "UA-44-005": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-44-006": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-44-007": {
+      "answer": 5,
+      "page": 9
+    },
+    "UA-44-008": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-44-009": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-44-010": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-44-011": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-44-012": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-44-013": {
+      "answer": 5,
+      "page": 9
+    },
+    "UA-44-014": {
+      "answer": 5,
+      "page": 9
+    },
+    "UA-44-015": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-44-016": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-45-001": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-45-002": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-45-003": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-45-004": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-45-005": {
+      "answer": 4,
+      "page": 9
+    },
+    "UA-45-006": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-45-007": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-45-008": {
+      "answer": 4,
+      "page": 9
+    },
+    "UA-45-009": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-45-010": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-45-011": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-45-012": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-45-013": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-45-014": {
+      "answer": 4,
+      "page": 9
+    },
+    "UA-45-015": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-45-016": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-45-017": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-45-018": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-45-019": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-45-020": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-45-021": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-45-022": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-45-023": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-45-024": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-45-025": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-45-026": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-45-027": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-45-028": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-45-029": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-45-030": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-45-031": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-45-032": {
+      "answer": 4,
+      "page": 9
+    },
+    "UA-45-033": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-46-001": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-46-002": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-46-003": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-46-004": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-46-005": {
+      "answer": 5,
+      "page": 9
+    },
+    "UA-46-006": {
+      "answer": 4,
+      "page": 9
+    },
+    "UA-46-007": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-46-008": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-46-009": {
+      "answer": 5,
+      "page": 9
+    },
+    "UA-47-001": {
+      "answer": 4,
+      "page": 9
+    },
+    "UA-47-002": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-47-003": {
+      "answer": 4,
+      "page": 9
+    },
+    "UA-47-004": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-47-005": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-47-006": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-47-007": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-48-001": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-48-002": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-48-003": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-48-004": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-48-005": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-48-006": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-48-007": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-48-008": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-48-009": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-48-010": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-48-011": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-48-012": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-48-013": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-48-014": {
+      "answer": 4,
+      "page": 9
+    },
+    "UA-48-015": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-48-016": {
+      "answer": 5,
+      "page": 9
+    },
+    "UA-48-017": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-48-018": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-48-019": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-48-020": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-48-021": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-48-022": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-48-023": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-48-024": {
+      "answer": 4,
+      "page": 9
+    },
+    "UA-48-025": {
+      "answer": 4,
+      "page": 9
+    },
+    "UA-48-026": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-48-027": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-48-028": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-48-029": {
+      "answer": 5,
+      "page": 9
+    },
+    "UA-48-030": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-48-031": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-48-032": {
+      "answer": 5,
+      "page": 9
+    },
+    "UA-48-033": {
+      "answer": 4,
+      "page": 9
+    },
+    "UA-48-034": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-48-035": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-48-036": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-48-037": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-48-038": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-48-039": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-48-040": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-48-041": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-48-042": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-48-043": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-48-044": {
+      "answer": 5,
+      "page": 9
+    },
+    "UA-48-045": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-48-046": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-48-047": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-48-048": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-48-049": {
+      "answer": 4,
+      "page": 9
+    },
+    "UA-48-050": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-48-051": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-48-052": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-48-053": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-48-054": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-48-055": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-48-056": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-48-057": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-48-058": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-48-059": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-48-060": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-48-061": {
+      "answer": 4,
+      "page": 9
+    },
+    "UA-48-062": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-48-063": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-48-064": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-48-065": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-48-066": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-48-067": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-48-068": {
+      "answer": 2,
+      "page": 9
+    },
+    "UA-48-069": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-48-070": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-48-071": {
+      "answer": 3,
+      "page": 9
+    },
+    "UA-48-072": {
+      "answer": 1,
+      "page": 9
+    },
+    "UA-48-073": {
+      "answer": 5,
+      "page": 10
+    },
+    "UA-48-074": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-48-075": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-48-076": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-48-077": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-48-078": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-48-079": {
+      "answer": 4,
+      "page": 10
+    },
+    "UA-48-080": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-48-081": {
+      "answer": 4,
+      "page": 10
+    },
+    "UA-48-082": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-48-083": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-48-084": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-48-085": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-48-086": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-48-087": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-48-088": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-49-001": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-49-002": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-49-003": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-49-004": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-49-005": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-49-006": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-49-007": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-49-008": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-49-009": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-49-010": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-49-011": {
+      "answer": 4,
+      "page": 10
+    },
+    "UA-49-012": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-49-013": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-49-014": {
+      "answer": 4,
+      "page": 10
+    },
+    "UA-49-015": {
+      "answer": 4,
+      "page": 10
+    },
+    "UA-49-016": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-49-017": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-49-018": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-49-019": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-49-020": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-49-021": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-49-022": {
+      "answer": 4,
+      "page": 10
+    },
+    "UA-49-023": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-49-024": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-49-025": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-49-026": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-49-027": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-49-028": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-49-029": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-49-030": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-49-031": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-49-032": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-49-033": {
+      "answer": 5,
+      "page": 10
+    },
+    "UA-49-034": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-49-035": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-49-036": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-49-037": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-49-038": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-49-039": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-49-040": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-49-041": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-49-042": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-49-043": {
+      "answer": 4,
+      "page": 10
+    },
+    "UA-49-044": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-49-045": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-49-046": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-49-047": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-49-048": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-49-049": {
+      "answer": 4,
+      "page": 10
+    },
+    "UA-49-050": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-49-051": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-49-052": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-49-053": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-49-054": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-49-055": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-50-001": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-50-002": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-50-003": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-50-004": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-50-005": {
+      "answer": 4,
+      "page": 10
+    },
+    "UA-50-006": {
+      "answer": 4,
+      "page": 10
+    },
+    "UA-50-007": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-50-008": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-50-009": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-50-010": {
+      "answer": 4,
+      "page": 10
+    },
+    "UA-50-011": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-50-012": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-51-001": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-51-002": {
+      "answer": 4,
+      "page": 10
+    },
+    "UA-51-003": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-51-004": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-51-005": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-51-006": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-51-007": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-51-008": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-51-009": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-51-010": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-51-011": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-51-012": {
+      "answer": 4,
+      "page": 10
+    },
+    "UA-51-013": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-51-014": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-51-015": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-51-016": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-51-017": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-51-018": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-51-019": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-51-020": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-51-021": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-51-022": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-51-023": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-51-024": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-51-025": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-51-026": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-51-027": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-51-028": {
+      "answer": 4,
+      "page": 10
+    },
+    "UA-51-029": {
+      "answer": 4,
+      "page": 10
+    },
+    "UA-51-030": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-51-031": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-51-032": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-51-033": {
+      "answer": 5,
+      "page": 10
+    },
+    "UA-51-034": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-51-035": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-51-036": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-51-037": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-51-038": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-51-039": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-51-040": {
+      "answer": 5,
+      "page": 10
+    },
+    "UA-51-041": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-51-042": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-51-043": {
+      "answer": 4,
+      "page": 10
+    },
+    "UA-52-001": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-52-002": {
+      "answer": 5,
+      "page": 10
+    },
+    "UA-52-003": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-52-004": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-52-005": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-52-006": {
+      "answer": 4,
+      "page": 10
+    },
+    "UA-52-007": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-52-008": {
+      "answer": 5,
+      "page": 10
+    },
+    "UA-52-009": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-52-010": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-52-011": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-52-012": {
+      "answer": 4,
+      "page": 10
+    },
+    "UA-52-013": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-52-014": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-52-015": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-52-016": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-52-017": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-52-018": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-52-019": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-52-020": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-52-021": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-52-022": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-52-023": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-52-024": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-52-025": {
+      "answer": 4,
+      "page": 10
+    },
+    "UA-52-026": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-52-027": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-52-028": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-52-029": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-52-030": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-52-031": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-52-032": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-52-033": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-52-034": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-52-035": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-52-036": {
+      "answer": 4,
+      "page": 10
+    },
+    "UA-52-037": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-52-038": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-52-039": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-52-040": {
+      "answer": 4,
+      "page": 10
+    },
+    "UA-52-041": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-52-042": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-52-043": {
+      "answer": 5,
+      "page": 10
+    },
+    "UA-52-044": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-52-045": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-52-046": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-52-047": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-52-048": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-52-049": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-52-050": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-52-051": {
+      "answer": 5,
+      "page": 10
+    },
+    "UA-52-052": {
+      "answer": 4,
+      "page": 10
+    },
+    "UA-52-053": {
+      "answer": 5,
+      "page": 10
+    },
+    "UA-52-054": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-52-055": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-52-056": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-52-057": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-52-058": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-52-059": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-52-060": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-52-061": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-52-062": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-52-063": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-52-064": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-52-065": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-52-066": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-53-001": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-53-002": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-53-003": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-53-004": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-53-005": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-53-006": {
+      "answer": 4,
+      "page": 10
+    },
+    "UA-53-007": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-53-008": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-53-009": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-53-010": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-53-011": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-53-012": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-53-013": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-53-014": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-53-015": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-53-016": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-53-017": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-53-018": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-53-019": {
+      "answer": 4,
+      "page": 10
+    },
+    "UA-53-020": {
+      "answer": 4,
+      "page": 10
+    },
+    "UA-53-021": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-53-022": {
+      "answer": 4,
+      "page": 10
+    },
+    "UA-53-023": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-53-024": {
+      "answer": 2,
+      "page": 10
+    },
+    "UA-53-025": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-53-026": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-53-027": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-53-028": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-53-029": {
+      "answer": 5,
+      "page": 10
+    },
+    "UA-53-030": {
+      "answer": 1,
+      "page": 10
+    },
+    "UA-53-031": {
+      "answer": 3,
+      "page": 10
+    },
+    "UA-53-032": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-53-033": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-53-034": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-53-035": {
+      "answer": 4,
+      "page": 11
+    },
+    "UA-53-036": {
+      "answer": 1,
+      "page": 11
+    },
+    "UA-53-037": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-53-038": {
+      "answer": 1,
+      "page": 11
+    },
+    "UA-53-040": {
+      "answer": 2,
+      "page": 11
+    },
+    "UA-53-041": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-53-042": {
+      "answer": 2,
+      "page": 11
+    },
+    "UA-53-043": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-53-044": {
+      "answer": 1,
+      "page": 11
+    },
+    "UA-53-045": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-54-001": {
+      "answer": 4,
+      "page": 11
+    },
+    "UA-54-002": {
+      "answer": 2,
+      "page": 11
+    },
+    "UA-54-003": {
+      "answer": 2,
+      "page": 11
+    },
+    "UA-54-004": {
+      "answer": 1,
+      "page": 11
+    },
+    "UA-54-005": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-54-006": {
+      "answer": 2,
+      "page": 11
+    },
+    "UA-54-007": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-54-008": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-54-009": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-54-010": {
+      "answer": 4,
+      "page": 11
+    },
+    "UA-54-011": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-54-012": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-54-013": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-54-014": {
+      "answer": 1,
+      "page": 11
+    },
+    "UA-54-015": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-54-016": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-54-017": {
+      "answer": 2,
+      "page": 11
+    },
+    "UA-54-018": {
+      "answer": 1,
+      "page": 11
+    },
+    "UA-54-019": {
+      "answer": 2,
+      "page": 11
+    },
+    "UA-54-020": {
+      "answer": 1,
+      "page": 11
+    },
+    "UA-54-021": {
+      "answer": 4,
+      "page": 11
+    },
+    "UA-54-022": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-54-023": {
+      "answer": 2,
+      "page": 11
+    },
+    "UA-54-024": {
+      "answer": 1,
+      "page": 11
+    },
+    "UA-54-025": {
+      "answer": 2,
+      "page": 11
+    },
+    "UA-54-026": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-54-027": {
+      "answer": 1,
+      "page": 11
+    },
+    "UA-54-028": {
+      "answer": 4,
+      "page": 11
+    },
+    "UA-54-029": {
+      "answer": 1,
+      "page": 11
+    },
+    "UA-54-030": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-54-031": {
+      "answer": 2,
+      "page": 11
+    },
+    "UA-54-032": {
+      "answer": 4,
+      "page": 11
+    },
+    "UA-54-033": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-54-034": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-54-035": {
+      "answer": 2,
+      "page": 11
+    },
+    "UA-54-036": {
+      "answer": 4,
+      "page": 11
+    },
+    "UA-55-001": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-55-002": {
+      "answer": 2,
+      "page": 11
+    },
+    "UA-55-003": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-55-004": {
+      "answer": 2,
+      "page": 11
+    },
+    "UA-55-005": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-55-006": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-55-007": {
+      "answer": 4,
+      "page": 11
+    },
+    "UA-55-008": {
+      "answer": 1,
+      "page": 11
+    },
+    "UA-55-009": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-55-010": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-55-011": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-55-012": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-55-013": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-55-014": {
+      "answer": 2,
+      "page": 11
+    },
+    "UA-55-015": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-55-016": {
+      "answer": 1,
+      "page": 11
+    },
+    "UA-55-017": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-55-018": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-55-019": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-55-020": {
+      "answer": 4,
+      "page": 11
+    },
+    "UA-55-021": {
+      "answer": 4,
+      "page": 11
+    },
+    "UA-55-022": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-55-023": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-55-024": {
+      "answer": 2,
+      "page": 11
+    },
+    "UA-55-025": {
+      "answer": 2,
+      "page": 11
+    },
+    "UA-55-026": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-55-027": {
+      "answer": 2,
+      "page": 11
+    },
+    "UA-55-028": {
+      "answer": 4,
+      "page": 11
+    },
+    "UA-55-029": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-55-030": {
+      "answer": 2,
+      "page": 11
+    },
+    "UA-56-001": {
+      "answer": 2,
+      "page": 11
+    },
+    "UA-56-002": {
+      "answer": 5,
+      "page": 11
+    },
+    "UA-56-003": {
+      "answer": 1,
+      "page": 11
+    },
+    "UA-56-004": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-56-005": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-56-006": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-56-007": {
+      "answer": 2,
+      "page": 11
+    },
+    "UA-56-008": {
+      "answer": 2,
+      "page": 11
+    },
+    "UA-56-009": {
+      "answer": 2,
+      "page": 11
+    },
+    "UA-56-010": {
+      "answer": 2,
+      "page": 11
+    },
+    "UA-56-011": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-56-012": {
+      "answer": 2,
+      "page": 11
+    },
+    "UA-56-013": {
+      "answer": 2,
+      "page": 11
+    },
+    "UA-56-014": {
+      "answer": 2,
+      "page": 11
+    },
+    "UA-56-015": {
+      "answer": 1,
+      "page": 11
+    },
+    "UA-56-016": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-56-017": {
+      "answer": 1,
+      "page": 11
+    },
+    "UA-56-018": {
+      "answer": 2,
+      "page": 11
+    },
+    "UA-56-019": {
+      "answer": 2,
+      "page": 11
+    },
+    "UA-56-020": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-56-021": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-57-001": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-57-002": {
+      "answer": 1,
+      "page": 11
+    },
+    "UA-57-003": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-57-004": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-57-005": {
+      "answer": 2,
+      "page": 11
+    },
+    "UA-58-001": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-58-002": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-58-003": {
+      "answer": 2,
+      "page": 11
+    },
+    "UA-59-001": {
+      "answer": 2,
+      "page": 11
+    },
+    "UA-59-002": {
+      "answer": 1,
+      "page": 11
+    },
+    "UA-59-003": {
+      "answer": 1,
+      "page": 11
+    },
+    "UA-59-004": {
+      "answer": 1,
+      "page": 11
+    },
+    "UA-59-005": {
+      "answer": 2,
+      "page": 11
+    },
+    "UA-59-006": {
+      "answer": 4,
+      "page": 11
+    },
+    "UA-59-007": {
+      "answer": 1,
+      "page": 11
+    },
+    "UA-59-008": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-59-009": {
+      "answer": 1,
+      "page": 11
+    },
+    "UA-59-010": {
+      "answer": 1,
+      "page": 11
+    },
+    "UA-59-011": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-59-012": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-59-013": {
+      "answer": 2,
+      "page": 11
+    },
+    "UA-59-014": {
+      "answer": 1,
+      "page": 11
+    },
+    "UA-59-015": {
+      "answer": 1,
+      "page": 11
+    },
+    "UA-60-001": {
+      "answer": 2,
+      "page": 11
+    },
+    "UA-60-002": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-60-003": {
+      "answer": 4,
+      "page": 11
+    },
+    "UA-60-004": {
+      "answer": 2,
+      "page": 11
+    },
+    "UA-60-005": {
+      "answer": 4,
+      "page": 11
+    },
+    "UA-60-006": {
+      "answer": 1,
+      "page": 11
+    },
+    "UA-60-007": {
+      "answer": 1,
+      "page": 11
+    },
+    "UA-60-008": {
+      "answer": 1,
+      "page": 11
+    },
+    "UA-60-009": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-60-010": {
+      "answer": 4,
+      "page": 11
+    },
+    "UA-60-011": {
+      "answer": 1,
+      "page": 11
+    },
+    "UA-60-012": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-60-013": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-60-014": {
+      "answer": 1,
+      "page": 11
+    },
+    "UA-60-015": {
+      "answer": 1,
+      "page": 11
+    },
+    "UA-60-016": {
+      "answer": 4,
+      "page": 11
+    },
+    "UA-60-017": {
+      "answer": 4,
+      "page": 11
+    },
+    "UA-60-018": {
+      "answer": 4,
+      "page": 11
+    },
+    "UA-61-001": {
+      "answer": 1,
+      "page": 11
+    },
+    "UA-61-002": {
+      "answer": 1,
+      "page": 11
+    },
+    "UA-61-003": {
+      "answer": 1,
+      "page": 11
+    },
+    "UA-61-004": {
+      "answer": 2,
+      "page": 11
+    },
+    "UA-61-005": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-61-006": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-61-007": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-62-001": {
+      "answer": 1,
+      "page": 11
+    },
+    "UA-62-002": {
+      "answer": 1,
+      "page": 11
+    },
+    "UA-62-003": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-62-004": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-62-005": {
+      "answer": 4,
+      "page": 11
+    },
+    "UA-62-006": {
+      "answer": 4,
+      "page": 11
+    },
+    "UA-62-007": {
+      "answer": 2,
+      "page": 11
+    },
+    "UA-62-008": {
+      "answer": 2,
+      "page": 11
+    },
+    "UA-62-009": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-62-010": {
+      "answer": 1,
+      "page": 11
+    },
+    "UA-62-011": {
+      "answer": 1,
+      "page": 11
+    },
+    "UA-62-012": {
+      "answer": 4,
+      "page": 11
+    },
+    "UA-62-013": {
+      "answer": 4,
+      "page": 11
+    },
+    "UA-62-014": {
+      "answer": 1,
+      "page": 11
+    },
+    "UA-62-015": {
+      "answer": 1,
+      "page": 11
+    },
+    "UA-62-016": {
+      "answer": 1,
+      "page": 11
+    },
+    "UA-63-001": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-63-002": {
+      "answer": 4,
+      "page": 11
+    },
+    "UA-63-003": {
+      "answer": 4,
+      "page": 11
+    },
+    "UA-63-004": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-63-005": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-63-006": {
+      "answer": 2,
+      "page": 11
+    },
+    "UA-63-007": {
+      "answer": 1,
+      "page": 11
+    },
+    "UA-63-008": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-63-009": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-63-010": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-63-011": {
+      "answer": 3,
+      "page": 11
+    },
+    "UA-63-012": {
+      "answer": 2,
+      "page": 11
+    }
+  },
+  "pending": [
+    {
+      "id": "UA-53-039",
+      "current_answer": 4,
+      "page": 11,
+      "reason": "Faint cell; external corroboration only. Obtain a clearer copy or official confirmation."
+    }
+  ],
+  "limitations": [
+    "Does not validate legal correctness against current regulations beyond the published answer key.",
+    "Rights clearance and real-device PWA checks outstanding.",
+    "No change to source question text, UI, original SDrive code, SW or award logic."
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "image_moves": [
+    {
+      "from": "UA-10-014",
+      "to": "UA-10-015",
+      "page": 95,
+      "file": "images/3e88015f905c7552ff079bdc.jpg"
+    },
+    {
+      "from": "UA-10-025",
+      "to": "UA-10-026",
+      "page": 98,
+      "file": "images/cc38215b95a0db158472537c.jpg"
+    },
+    {
+      "from": "UA-15-005",
+      "to": "UA-15-006",
+      "page": 154,
+      "file": "images/c47b4e1d1919c1c1cf067db1.jpg"
+    },
+    {
+      "from": "UA-15-010",
+      "to": "UA-15-011",
+      "page": 156,
+      "file": "images/80a65bd8f077fb812f6eb1af.jpg"
+    },
+    {
+      "from": "UA-15-029",
+      "to": "UA-15-030",
+      "page": 163,
+      "file": "images/303359ce9f92b0ae6fd5c55d.jpg"
+    },
+    {
+      "from": "UA-16.2-106",
+      "to": "UA-16.2-107",
+      "page": 229,
+      "file": "images/b39897dd7985a01f4b76b0cc.jpg"
+    },
+    {
+      "from": "UA-33-008",
+      "to": "UA-33-009",
+      "page": 279,
+      "file": "images/4d823f9c52775b238096f513.jpg"
+    },
+    {
+      "from": "UA-33-025",
+      "to": "UA-33-026",
+      "page": 283,
+      "file": "images/e8cdfbe02988fe71e15fc54b.jpg"
+    },
+    {
+      "from": "UA-33-082",
+      "to": "UA-33-083",
+      "page": 301,
+      "file": "images/dccddd87616e7e0f8d6233e3.jpg"
+    },
+    {
+      "from": "UA-33-100",
+      "to": "UA-33-101",
+      "page": 305,
+      "file": "images/07ba47ef2e932d1113de91d5.png"
+    },
+    {
+      "from": "UA-33-115",
+      "to": "UA-33-116",
+      "page": 308,
+      "file": "images/c78ac6fdd193d285849fbc51.jpg"
+    },
+    {
+      "from": "UA-33-134",
+      "to": "UA-33-135",
+      "page": 313,
+      "file": "images/fc4cecc9864399fa4f8784cf.jpg"
+    },
+    {
+      "from": "UA-33-218",
+      "to": "UA-33-219",
+      "page": 334,
+      "file": "images/28e6c56fa476b05059427384.jpg"
+    },
+    {
+      "from": "UA-33-258",
+      "to": "UA-33-259",
+      "page": 343,
+      "file": "images/89fa5e752eab1b61ff87c6ed.jpg"
+    },
+    {
+      "from": "UA-33-297",
+      "to": "UA-33-298",
+      "page": 356,
+      "file": "images/d6f0ed27cad1b471ec172097.jpg"
+    },
+    {
+      "from": "UA-33-353",
+      "to": "UA-33-354",
+      "page": 370,
+      "file": "images/5f542a5b7974792838ef15d0.jpg"
+    },
+    {
+      "from": "UA-35-093",
+      "to": "UA-35-094",
+      "page": 401,
+      "file": "images/a9361f1d33d4546843e3f8b1.jpg"
+    },
+    {
+      "from": "UA-35-111",
+      "to": "UA-35-112",
+      "page": 407,
+      "file": "images/913fcbeb168c1ac592fedae9.jpg"
+    },
+    {
+      "from": "UA-37-060",
+      "to": "UA-38-001",
+      "page": 438,
+      "file": "images/c43536e0be66e13047bf8e7e.jpg"
+    }
+  ],
+  "image_pairs_compared": 1168,
+  "image_pair_score_method": "mean absolute RGB difference after resizing to 32x32, threshold 0.05; not proof of correctness",
+  "pairs_over_threshold": [
+    {
+      "id": "UA-48-029",
+      "score": 0.15992264093137257,
+      "uk": "images/0659484c651421e86c2e7992.jpg",
+      "en": "images/2944868ba535341403d0d91f.png",
+      "review": "source pages visually checked; matching sign/illustration content, different image crop/encoding"
+    },
+    {
+      "id": "UA-48-030",
+      "score": 0.28086192810457516,
+      "uk": "images/0b4edeb139a2f62e92e53a61.jpg",
+      "en": "images/090469722d52b5ba7afd9de7.jpg",
+      "review": "source pages visually checked; matching sign/illustration content, different image crop/encoding"
+    },
+    {
+      "id": "UA-48-031",
+      "score": 0.10264629289215686,
+      "uk": "images/a4340973857af33c39d39688.jpg",
+      "en": "images/221e90e18d387005c07447c3.jpg",
+      "review": "source pages visually checked; matching sign/illustration content, different image crop/encoding"
+    }
+  ],
+  "duplicate_text_answer_conflicts": [],
+  "answer_review": "all keys valid; independent transcription review outstanding",
+  "image_redistribution": "not cleared; official documents exception exists but separate photos/illustrations rights not confirmed",
+  "official_source": "https://hsc.gov.ua/index/poslugi/vidacha-posvidchennya-vodiya/pitannya-ta-ispit-z-pdr/"
+}
