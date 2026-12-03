@@ -1,7 +1,7 @@
 'use strict';
 // One application, one selected locale. Language changes reload only this shared entry point.
 (()=>{
- const key='sunlight-driving-language-v1',revision='128-rc10',supportedIds=['en','ru'];
+ const key='sunlight-driving-language-v1',revision='128-rc11',supportedIds=['en','ru'];
  const url=new URL(location.href);let saved=null;try{saved=localStorage.getItem(key)}catch{}
  const valid=id=>supportedIds.includes(id);
  const explicit=url.searchParams.get('lang'),current=valid(explicit)?explicit:valid(saved)?saved:'en';
