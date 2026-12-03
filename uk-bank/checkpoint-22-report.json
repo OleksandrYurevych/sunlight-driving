@@ -1,0 +1,287 @@
+{
+  "questions": 1172,
+  "addedQuestions": 38,
+  "illustratedQuestions": 270,
+  "categoryAvailability": {
+    "A": 750,
+    "B": 825,
+    "C": 910,
+    "D": 848
+  },
+  "topics": {
+    "road-use": 22,
+    "overtaking": 16,
+    "roundabouts": 11,
+    "lights": 13,
+    "motorway": 31,
+    "lane-control": 18,
+    "police-signals": 5,
+    "road-markings": 16,
+    "vehicle-signals": 13,
+    "road-signs": 273,
+    "motorcycle": 81,
+    "lorry": 12,
+    "bus": 9,
+    "weather": 26,
+    "junctions": 16,
+    "pedestrian-crossings": 15,
+    "reversing": 5,
+    "following-distance": 4,
+    "parking": 26,
+    "vulnerable-users": 56,
+    "breakdowns": 18,
+    "incidents": 11,
+    "driver-fitness": 21,
+    "vehicle-checks": 39,
+    "towing": 21,
+    "vehicle-control": 24,
+    "environment": 8,
+    "first-aid": 18,
+    "commercial-checks": 55,
+    "bus-checks": 44,
+    "load-security": 84,
+    "professional-hours": 26,
+    "passenger-safety": 25,
+    "speed-limits": 16,
+    "driver-distraction": 8,
+    "country-roads": 7,
+    "road-works": 11,
+    "level-crossings": 13,
+    "tramways": 8,
+    "licensing-documents": 27,
+    "insurance": 4,
+    "learner-drivers": 12,
+    "vehicle-security": 4
+  },
+  "newTopics": {
+    "motorcycle": 8,
+    "vehicle-control": 10,
+    "load-security": 12,
+    "passenger-safety": 8
+  },
+  "newCategoryAvailability": {
+    "A": 8,
+    "B": 10,
+    "C": 13,
+    "D": 9
+  },
+  "newAnswerDistribution": {
+    "2": 9,
+    "0": 10,
+    "3": 9,
+    "1": 10
+  },
+  "checks": [
+    "1134 prior records and English strings unchanged",
+    "All new IDs unique and consecutive; four unique choices, valid answer index, explanation and source link for each new question",
+    "Normalised exact text check against earlier records and new records; token-sort wording comparison against earlier records, including newly added records",
+    "Two candidate questions excluded before final numbering to avoid overlapping concepts",
+    "Existing archive entries other than the two question files preserved; exam configuration unchanged",
+    "Archive CRC verified after writing"
+  ],
+  "limitations": [
+    "Original educational drafts based on official guidance; not official DVSA questions; independent expert verification pending",
+    "English only; new questions are text only",
+    "Exam disabled; integration, hazard perception, full semantic duplicate audit and current sign review pending",
+    "Motorcycle practical test procedure questions are study material, not a claim about the DVSA theory question distribution"
+  ],
+  "sources": {
+    "m1": "https://www.gov.uk/motorcycle-test/module-1-offroad-test",
+    "m2": "https://www.gov.uk/motorcycle-test/module-2-onroad-test",
+    "r2": "https://www.gov.uk/guidance/national-standard-for-driving-cars-and-light-vans-category-b/role-2-guide-and-control-the-vehicle",
+    "loads": "https://www.gov.uk/guidance/securing-loads-on-hgvs-and-goods-vehicles/6-how-to-carry-different-types-of-load-in-hgvs-and-goods-vehicles",
+    "bus": "https://www.gov.uk/government/publications/bus-and-coach-security-recommended-best-practice/bus-and-coach-security"
+  },
+  "nearWordingScreen": [
+    {
+      "id": "gb-1135",
+      "nearestEarlierId": "gb-0714",
+      "tokenSortRatio": 56.9
+    },
+    {
+      "id": "gb-1136",
+      "nearestEarlierId": "gb-1000",
+      "tokenSortRatio": 56.8
+    },
+    {
+      "id": "gb-1137",
+      "nearestEarlierId": "gb-1094",
+      "tokenSortRatio": 53.0
+    },
+    {
+      "id": "gb-1138",
+      "nearestEarlierId": "gb-0955",
+      "tokenSortRatio": 59.9
+    },
+    {
+      "id": "gb-1139",
+      "nearestEarlierId": "gb-1138",
+      "tokenSortRatio": 60.3
+    },
+    {
+      "id": "gb-1140",
+      "nearestEarlierId": "gb-1136",
+      "tokenSortRatio": 67.9
+    },
+    {
+      "id": "gb-1141",
+      "nearestEarlierId": "gb-1137",
+      "tokenSortRatio": 59.0
+    },
+    {
+      "id": "gb-1142",
+      "nearestEarlierId": "gb-1137",
+      "tokenSortRatio": 64.1
+    },
+    {
+      "id": "gb-1143",
+      "nearestEarlierId": "gb-0028",
+      "tokenSortRatio": 54.8
+    },
+    {
+      "id": "gb-1144",
+      "nearestEarlierId": "gb-0714",
+      "tokenSortRatio": 58.1
+    },
+    {
+      "id": "gb-1145",
+      "nearestEarlierId": "gb-0449",
+      "tokenSortRatio": 60.2
+    },
+    {
+      "id": "gb-1146",
+      "nearestEarlierId": "gb-0768",
+      "tokenSortRatio": 61.3
+    },
+    {
+      "id": "gb-1147",
+      "nearestEarlierId": "gb-0115",
+      "tokenSortRatio": 58.4
+    },
+    {
+      "id": "gb-1148",
+      "nearestEarlierId": "gb-0669",
+      "tokenSortRatio": 60.7
+    },
+    {
+      "id": "gb-1149",
+      "nearestEarlierId": "gb-0701",
+      "tokenSortRatio": 55.0
+    },
+    {
+      "id": "gb-1150",
+      "nearestEarlierId": "gb-0090",
+      "tokenSortRatio": 62.1
+    },
+    {
+      "id": "gb-1151",
+      "nearestEarlierId": "gb-0186",
+      "tokenSortRatio": 64.4
+    },
+    {
+      "id": "gb-1152",
+      "nearestEarlierId": "gb-0936",
+      "tokenSortRatio": 58.4
+    },
+    {
+      "id": "gb-1153",
+      "nearestEarlierId": "gb-0269",
+      "tokenSortRatio": 53.5
+    },
+    {
+      "id": "gb-1154",
+      "nearestEarlierId": "gb-0622",
+      "tokenSortRatio": 53.1
+    },
+    {
+      "id": "gb-1155",
+      "nearestEarlierId": "gb-1040",
+      "tokenSortRatio": 53.1
+    },
+    {
+      "id": "gb-1156",
+      "nearestEarlierId": "gb-0790",
+      "tokenSortRatio": 56.9
+    },
+    {
+      "id": "gb-1157",
+      "nearestEarlierId": "gb-1133",
+      "tokenSortRatio": 60.2
+    },
+    {
+      "id": "gb-1158",
+      "nearestEarlierId": "gb-1033",
+      "tokenSortRatio": 63.3
+    },
+    {
+      "id": "gb-1159",
+      "nearestEarlierId": "gb-1133",
+      "tokenSortRatio": 58.4
+    },
+    {
+      "id": "gb-1160",
+      "nearestEarlierId": "gb-0968",
+      "tokenSortRatio": 58.4
+    },
+    {
+      "id": "gb-1161",
+      "nearestEarlierId": "gb-1157",
+      "tokenSortRatio": 60.9
+    },
+    {
+      "id": "gb-1162",
+      "nearestEarlierId": "gb-0881",
+      "tokenSortRatio": 56.4
+    },
+    {
+      "id": "gb-1163",
+      "nearestEarlierId": "gb-1161",
+      "tokenSortRatio": 53.6
+    },
+    {
+      "id": "gb-1164",
+      "nearestEarlierId": "gb-0886",
+      "tokenSortRatio": 58.0
+    },
+    {
+      "id": "gb-1165",
+      "nearestEarlierId": "gb-0253",
+      "tokenSortRatio": 58.9
+    },
+    {
+      "id": "gb-1166",
+      "nearestEarlierId": "gb-0164",
+      "tokenSortRatio": 51.8
+    },
+    {
+      "id": "gb-1167",
+      "nearestEarlierId": "gb-0169",
+      "tokenSortRatio": 63.3
+    },
+    {
+      "id": "gb-1168",
+      "nearestEarlierId": "gb-0161",
+      "tokenSortRatio": 57.9
+    },
+    {
+      "id": "gb-1169",
+      "nearestEarlierId": "gb-0552",
+      "tokenSortRatio": 59.6
+    },
+    {
+      "id": "gb-1170",
+      "nearestEarlierId": "gb-0612",
+      "tokenSortRatio": 58.0
+    },
+    {
+      "id": "gb-1171",
+      "nearestEarlierId": "gb-1170",
+      "tokenSortRatio": 54.4
+    },
+    {
+      "id": "gb-1172",
+      "nearestEarlierId": "gb-1170",
+      "tokenSortRatio": 61.0
+    }
+  ]
+}

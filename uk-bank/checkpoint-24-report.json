@@ -1,0 +1,257 @@
+{
+  "questions": 1226,
+  "addedQuestions": 24,
+  "illustratedQuestions": 270,
+  "categoryAvailability": {
+    "A": 765,
+    "B": 848,
+    "C": 931,
+    "D": 868
+  },
+  "topics": {
+    "road-use": 22,
+    "overtaking": 16,
+    "roundabouts": 11,
+    "lights": 13,
+    "motorway": 31,
+    "lane-control": 18,
+    "police-signals": 5,
+    "road-markings": 16,
+    "vehicle-signals": 13,
+    "road-signs": 273,
+    "motorcycle": 90,
+    "lorry": 12,
+    "bus": 9,
+    "weather": 26,
+    "junctions": 16,
+    "pedestrian-crossings": 15,
+    "reversing": 5,
+    "following-distance": 4,
+    "parking": 26,
+    "vulnerable-users": 56,
+    "breakdowns": 18,
+    "incidents": 11,
+    "driver-fitness": 23,
+    "vehicle-checks": 45,
+    "towing": 21,
+    "vehicle-control": 32,
+    "environment": 11,
+    "first-aid": 18,
+    "commercial-checks": 55,
+    "bus-checks": 44,
+    "load-security": 84,
+    "professional-hours": 40,
+    "passenger-safety": 28,
+    "speed-limits": 16,
+    "driver-distraction": 8,
+    "country-roads": 7,
+    "road-works": 11,
+    "level-crossings": 13,
+    "tramways": 8,
+    "licensing-documents": 31,
+    "insurance": 5,
+    "learner-drivers": 12,
+    "vehicle-security": 8
+  },
+  "newTopics": {
+    "vehicle-checks": 6,
+    "licensing-documents": 4,
+    "insurance": 1,
+    "environment": 3,
+    "driver-fitness": 2,
+    "passenger-safety": 3,
+    "motorcycle": 1,
+    "vehicle-security": 4
+  },
+  "newCategoryAvailability": {
+    "A": 7,
+    "B": 15,
+    "C": 7,
+    "D": 7
+  },
+  "newAnswerDistribution": {
+    "1": 6,
+    "3": 6,
+    "2": 6,
+    "0": 6
+  },
+  "checks": [
+    "Previous question records and English strings unchanged",
+    "Consecutive unique IDs; four distinct options for new records; valid answer indices",
+    "Normalised exact and token-sort question comparison, with selected semantic overlaps excluded",
+    "All archive entries except questions.json and lang/en-GB.json preserved byte for byte; exam config unchanged",
+    "Archive CRC and JSON re-read checked after writing"
+  ],
+  "limitations": [
+    "Draft original educational questions, not official DVSA bank; independent expert review pending",
+    "English only, no new illustrations",
+    "Full semantic duplicate review, translations, hazard perception and integration pending; exam disabled",
+    "MOT questions limited to cars and motorcycles in Great Britain; UK-bound security scenarios specific to goods vehicles"
+  ],
+  "sources": {
+    "mot": "https://www.gov.uk/getting-an-mot/after-the-test",
+    "unins": "https://www.gov.uk/vehicle-insurance/driving-without-insurance",
+    "sorn": "https://www.gov.uk/sorn-statutory-off-road-notification/overview",
+    "appeal": "https://www.gov.uk/getting-an-mot/problems-with-your-test-result",
+    "prep": "https://www.gov.uk/guidance/learning-to-drive-a-car-syllabus/unit-1-preparing-a-vehicle-and-its-occupants-for-a-journey",
+    "plan": "https://www.gov.uk/guidance/national-standard-for-driving-cars-and-light-vans-category-b/role-1-prepare-yourself-the-vehicle-and-its-passengers-for-a-journey",
+    "annex": "https://www.gov.uk/guidance/the-highway-code/annex-6-vehicle-maintenance-safety-and-security",
+    "border": "https://www.gov.uk/government/publications/clandestine-entrant-penalty-scheme-check-and-secure-your-vehicle/clandestine-entrant-penalty-scheme-check-and-secure-your-vehicle",
+    "checklist": "https://www.gov.uk/government/publications/vehicle-security-checklist-road-transport-companies-and-drivers",
+    "pcv": "https://www.gov.uk/government/publications/guidance-for-vocational-drivers/guidance-for-drivers-passenger-carrying-vehicles-pcvs",
+    "cbt": "https://www.gov.uk/guidance/compulsory-basic-training-cbt-syllabus-and-guidance-notes/element-b-practical-on-site-training",
+    "belts": "https://www.think.gov.uk/law/seat-belts/"
+  },
+  "nearWordingScreen": [
+    {
+      "id": "gb-1203",
+      "nearestEarlierId": "gb-0680",
+      "tokenSortRatio": 60.3
+    },
+    {
+      "id": "gb-1204",
+      "nearestEarlierId": "gb-0953",
+      "tokenSortRatio": 60.5
+    },
+    {
+      "id": "gb-1205",
+      "nearestEarlierId": "gb-1203",
+      "tokenSortRatio": 61.3
+    },
+    {
+      "id": "gb-1206",
+      "nearestEarlierId": "gb-1170",
+      "tokenSortRatio": 57.0
+    },
+    {
+      "id": "gb-1207",
+      "nearestEarlierId": "gb-0094",
+      "tokenSortRatio": 61.9
+    },
+    {
+      "id": "gb-1208",
+      "nearestEarlierId": "gb-0950",
+      "tokenSortRatio": 54.0
+    },
+    {
+      "id": "gb-1209",
+      "nearestEarlierId": "gb-1084",
+      "tokenSortRatio": 57.3
+    },
+    {
+      "id": "gb-1210",
+      "nearestEarlierId": "gb-0844",
+      "tokenSortRatio": 61.3
+    },
+    {
+      "id": "gb-1211",
+      "nearestEarlierId": "gb-0462",
+      "tokenSortRatio": 56.9
+    },
+    {
+      "id": "gb-1212",
+      "nearestEarlierId": "gb-0665",
+      "tokenSortRatio": 66.0
+    },
+    {
+      "id": "gb-1213",
+      "nearestEarlierId": "gb-1158",
+      "tokenSortRatio": 57.7
+    },
+    {
+      "id": "gb-1214",
+      "nearestEarlierId": "gb-0814",
+      "tokenSortRatio": 60.4
+    },
+    {
+      "id": "gb-1215",
+      "nearestEarlierId": "gb-0730",
+      "tokenSortRatio": 59.4
+    },
+    {
+      "id": "gb-1216",
+      "nearestEarlierId": "gb-0553",
+      "tokenSortRatio": 67.7
+    },
+    {
+      "id": "gb-1217",
+      "nearestEarlierId": "gb-0936",
+      "tokenSortRatio": 74.3
+    },
+    {
+      "id": "gb-1218",
+      "nearestEarlierId": "gb-0551",
+      "tokenSortRatio": 62.0
+    },
+    {
+      "id": "gb-1219",
+      "nearestEarlierId": "gb-0798",
+      "tokenSortRatio": 54.5
+    },
+    {
+      "id": "gb-1220",
+      "nearestEarlierId": "gb-1008",
+      "tokenSortRatio": 60.2
+    },
+    {
+      "id": "gb-1221",
+      "nearestEarlierId": "gb-1124",
+      "tokenSortRatio": 56.6
+    },
+    {
+      "id": "gb-1222",
+      "nearestEarlierId": "gb-1019",
+      "tokenSortRatio": 63.2
+    },
+    {
+      "id": "gb-1223",
+      "nearestEarlierId": "gb-1169",
+      "tokenSortRatio": 60.7
+    },
+    {
+      "id": "gb-1224",
+      "nearestEarlierId": "gb-0206",
+      "tokenSortRatio": 56.8
+    },
+    {
+      "id": "gb-1225",
+      "nearestEarlierId": "gb-0547",
+      "tokenSortRatio": 57.5
+    },
+    {
+      "id": "gb-1226",
+      "nearestEarlierId": "gb-0805",
+      "tokenSortRatio": 52.8
+    }
+  ],
+  "excludedCandidates": [
+    {
+      "question": "A registered car is uninsured and will be stored permanently in a private garage. What declaration normally makes keeping it uninsured lawful?",
+      "reason": "SORN overlaps gb-0611"
+    },
+    {
+      "question": "A temporary wrist injury prevents you from operating your car’s controls reliably. What should you do?",
+      "reason": "Temporary injury overlaps gb-1080"
+    },
+    {
+      "question": "You accidentally spill fuel on a filling station forecourt. What should you do immediately?",
+      "reason": "Fuel spill duplicates gb-0633"
+    },
+    {
+      "question": "On a motorcycle equipped with a manual fuel tap, what is its function?",
+      "reason": "Fuel tap duplicates gb-1000"
+    },
+    {
+      "question": "What does the throttle primarily control on a conventional motorcycle?",
+      "reason": "Throttle duplicates gb-0936"
+    },
+    {
+      "question": "A motorcycle has a manual clutch. Why does a rider operate it when changing gear?",
+      "reason": "Clutch overlaps gb-0939"
+    },
+    {
+      "question": "You cannot inspect the interior of a temperature-controlled trailer because the load must remain sealed. How should you account for this?",
+      "reason": "Inspection limitation overlaps new customs-seal scenario"
+    }
+  ]
+}

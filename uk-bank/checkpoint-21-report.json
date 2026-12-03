@@ -1,0 +1,316 @@
+{
+  "questions": 1134,
+  "addedQuestions": 42,
+  "illustratedQuestions": 270,
+  "categoryAvailability": {
+    "A": 742,
+    "B": 815,
+    "C": 897,
+    "D": 839
+  },
+  "topics": {
+    "road-use": 22,
+    "overtaking": 16,
+    "roundabouts": 11,
+    "lights": 13,
+    "motorway": 31,
+    "lane-control": 18,
+    "police-signals": 5,
+    "road-markings": 16,
+    "vehicle-signals": 13,
+    "road-signs": 273,
+    "motorcycle": 73,
+    "lorry": 12,
+    "bus": 9,
+    "weather": 26,
+    "junctions": 16,
+    "pedestrian-crossings": 15,
+    "reversing": 5,
+    "following-distance": 4,
+    "parking": 26,
+    "vulnerable-users": 56,
+    "breakdowns": 18,
+    "incidents": 11,
+    "driver-fitness": 21,
+    "vehicle-checks": 39,
+    "towing": 21,
+    "vehicle-control": 14,
+    "environment": 8,
+    "first-aid": 18,
+    "commercial-checks": 55,
+    "bus-checks": 44,
+    "load-security": 72,
+    "professional-hours": 26,
+    "passenger-safety": 17,
+    "speed-limits": 16,
+    "driver-distraction": 8,
+    "country-roads": 7,
+    "road-works": 11,
+    "level-crossings": 13,
+    "tramways": 8,
+    "licensing-documents": 27,
+    "insurance": 4,
+    "learner-drivers": 12,
+    "vehicle-security": 4
+  },
+  "newTopics": {
+    "motorcycle": 8,
+    "speed-limits": 3,
+    "licensing-documents": 2,
+    "load-security": 11,
+    "driver-fitness": 1,
+    "vehicle-control": 1,
+    "road-use": 1,
+    "commercial-checks": 12,
+    "professional-hours": 2,
+    "bus-checks": 1
+  },
+  "newCategoryAvailability": {
+    "A": 8,
+    "B": 12,
+    "C": 21,
+    "D": 13
+  },
+  "newAnswerDistribution": {
+    "0": 11,
+    "1": 11,
+    "2": 10,
+    "3": 10
+  },
+  "checks": [
+    "1092 prior records and English strings unchanged",
+    "Sequential unique IDs, four distinct options and valid answer indices for all new questions",
+    "Normalised exact question text checked against all previous and new questions",
+    "Token-sort wording screening of each new question against prior questions; two close concepts excluded before final numbering",
+    "All archive entries except the two question data files copied unchanged; exam configuration unchanged",
+    "Archive CRC verified after writing"
+  ],
+  "limitations": [
+    "Original educational drafts, not official DVSA questions; independent expert verification pending",
+    "English only; new questions text only",
+    "Exam disabled; integration, hazard perception, full semantic duplicate audit and current sign review pending"
+  ],
+  "sources": {
+    "cbte": "https://www.gov.uk/guidance/compulsory-basic-training-cbt-syllabus-and-guidance-notes/element-e-practical-on-road-riding",
+    "cbtc": "https://www.gov.uk/guidance/compulsory-basic-training-cbt-syllabus-and-guidance-notes/element-c-practical-on-site-riding",
+    "cbtb": "https://www.gov.uk/guidance/compulsory-basic-training-cbt-syllabus-and-guidance-notes/element-b-practical-on-site-training",
+    "van": "https://www.gov.uk/guidance/driving-a-van",
+    "role5": "https://www.gov.uk/guidance/national-standard-for-driving-cars-and-light-vans-category-b/role-5-review-and-adjust-driving-behaviour-over-lifetime",
+    "roadcheck": "https://www.gov.uk/roadside-vehicle-checks-for-commercial-drivers/checks-on-your-vehicle",
+    "prohib": "https://www.gov.uk/roadside-vehicle-checks-for-commercial-drivers/roadside-prohibitions",
+    "maint": "https://www.gov.uk/government/publications/guide-to-maintaining-roadworthiness/guide-to-maintaining-roadworthiness-commercial-goods-and-passenger-carrying-vehicles",
+    "hse": "https://www.hse.gov.uk/workplacetransport/factsheets/loading.htm"
+  },
+  "nearWordingScreen": [
+    {
+      "id": "gb-1093",
+      "nearestPriorId": "gb-0537",
+      "tokenSortRatio": 56.5
+    },
+    {
+      "id": "gb-1094",
+      "nearestPriorId": "gb-0023",
+      "tokenSortRatio": 59.6
+    },
+    {
+      "id": "gb-1095",
+      "nearestPriorId": "gb-0941",
+      "tokenSortRatio": 59.2
+    },
+    {
+      "id": "gb-1096",
+      "nearestPriorId": "gb-0639",
+      "tokenSortRatio": 54.7
+    },
+    {
+      "id": "gb-1097",
+      "nearestPriorId": "gb-0465",
+      "tokenSortRatio": 60.1
+    },
+    {
+      "id": "gb-1098",
+      "nearestPriorId": "gb-0936",
+      "tokenSortRatio": 61.6
+    },
+    {
+      "id": "gb-1099",
+      "nearestPriorId": "gb-1039",
+      "tokenSortRatio": 58.9
+    },
+    {
+      "id": "gb-1100",
+      "nearestPriorId": "gb-0946",
+      "tokenSortRatio": 64.5
+    },
+    {
+      "id": "gb-1101",
+      "nearestPriorId": "gb-0537",
+      "tokenSortRatio": 67.6
+    },
+    {
+      "id": "gb-1102",
+      "nearestPriorId": "gb-0542",
+      "tokenSortRatio": 64.9
+    },
+    {
+      "id": "gb-1103",
+      "nearestPriorId": "gb-0539",
+      "tokenSortRatio": 70.4
+    },
+    {
+      "id": "gb-1104",
+      "nearestPriorId": "gb-0605",
+      "tokenSortRatio": 57.9
+    },
+    {
+      "id": "gb-1105",
+      "nearestPriorId": "gb-1085",
+      "tokenSortRatio": 60.8
+    },
+    {
+      "id": "gb-1106",
+      "nearestPriorId": "gb-0462",
+      "tokenSortRatio": 56.1
+    },
+    {
+      "id": "gb-1107",
+      "nearestPriorId": "gb-0935",
+      "tokenSortRatio": 57.3
+    },
+    {
+      "id": "gb-1108",
+      "nearestPriorId": "gb-0108",
+      "tokenSortRatio": 56.3
+    },
+    {
+      "id": "gb-1109",
+      "nearestPriorId": "gb-0626",
+      "tokenSortRatio": 55.8
+    },
+    {
+      "id": "gb-1110",
+      "nearestPriorId": "gb-0623",
+      "tokenSortRatio": 59.4
+    },
+    {
+      "id": "gb-1111",
+      "nearestPriorId": "gb-1088",
+      "tokenSortRatio": 60.9
+    },
+    {
+      "id": "gb-1112",
+      "nearestPriorId": "gb-0075",
+      "tokenSortRatio": 63.2
+    },
+    {
+      "id": "gb-1113",
+      "nearestPriorId": "gb-0480",
+      "tokenSortRatio": 55.5
+    },
+    {
+      "id": "gb-1114",
+      "nearestPriorId": "gb-1028",
+      "tokenSortRatio": 52.4
+    },
+    {
+      "id": "gb-1115",
+      "nearestPriorId": "gb-1031",
+      "tokenSortRatio": 56.9
+    },
+    {
+      "id": "gb-1116",
+      "nearestPriorId": "gb-0608",
+      "tokenSortRatio": 59.2
+    },
+    {
+      "id": "gb-1117",
+      "nearestPriorId": "gb-0564",
+      "tokenSortRatio": 56.5
+    },
+    {
+      "id": "gb-1118",
+      "nearestPriorId": "gb-0446",
+      "tokenSortRatio": 60.2
+    },
+    {
+      "id": "gb-1119",
+      "nearestPriorId": "gb-0608",
+      "tokenSortRatio": 55.3
+    },
+    {
+      "id": "gb-1120",
+      "nearestPriorId": "gb-0603",
+      "tokenSortRatio": 59.3
+    },
+    {
+      "id": "gb-1121",
+      "nearestPriorId": "gb-1028",
+      "tokenSortRatio": 57.0
+    },
+    {
+      "id": "gb-1122",
+      "nearestPriorId": "gb-0120",
+      "tokenSortRatio": 57.0
+    },
+    {
+      "id": "gb-1123",
+      "nearestPriorId": "gb-0354",
+      "tokenSortRatio": 54.5
+    },
+    {
+      "id": "gb-1124",
+      "nearestPriorId": "gb-0914",
+      "tokenSortRatio": 63.5
+    },
+    {
+      "id": "gb-1125",
+      "nearestPriorId": "gb-1025",
+      "tokenSortRatio": 56.5
+    },
+    {
+      "id": "gb-1126",
+      "nearestPriorId": "gb-1023",
+      "tokenSortRatio": 57.1
+    },
+    {
+      "id": "gb-1127",
+      "nearestPriorId": "gb-1043",
+      "tokenSortRatio": 56.4
+    },
+    {
+      "id": "gb-1128",
+      "nearestPriorId": "gb-1083",
+      "tokenSortRatio": 58.1
+    },
+    {
+      "id": "gb-1129",
+      "nearestPriorId": "gb-0725",
+      "tokenSortRatio": 61.9
+    },
+    {
+      "id": "gb-1130",
+      "nearestPriorId": "gb-0649",
+      "tokenSortRatio": 58.1
+    },
+    {
+      "id": "gb-1131",
+      "nearestPriorId": "gb-0941",
+      "tokenSortRatio": 58.8
+    },
+    {
+      "id": "gb-1132",
+      "nearestPriorId": "gb-0531",
+      "tokenSortRatio": 55.8
+    },
+    {
+      "id": "gb-1133",
+      "nearestPriorId": "gb-1069",
+      "tokenSortRatio": 57.3
+    },
+    {
+      "id": "gb-1134",
+      "nearestPriorId": "gb-1071",
+      "tokenSortRatio": 50.8
+    }
+  ]
+}

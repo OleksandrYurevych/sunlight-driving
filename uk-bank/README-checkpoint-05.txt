@@ -1,0 +1,1 @@
+British Left-Hand — checkpoint 05. Cumulative development draft. Do not deploy. New original questions cover fitness, maintenance, incidents, first aid, towing and signs. Source facts: GOV.UK Highway Code, Crown copyright under OGL v3 except as stated. Sign images: Crown copyright, Department for Transport. Independent review, translation and integration pending.

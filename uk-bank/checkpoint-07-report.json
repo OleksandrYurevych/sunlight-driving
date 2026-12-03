@@ -1,0 +1,68 @@
+{
+  "questions": 351,
+  "addedQuestions": 62,
+  "illustratedQuestions": 99,
+  "categoryAvailability": {
+    "A": 259,
+    "B": 265,
+    "C": 305,
+    "D": 294
+  },
+  "topics": {
+    "road-use": 5,
+    "overtaking": 5,
+    "roundabouts": 5,
+    "lights": 6,
+    "motorway": 16,
+    "lane-control": 8,
+    "police-signals": 2,
+    "road-markings": 11,
+    "vehicle-signals": 7,
+    "road-signs": 102,
+    "motorcycle": 19,
+    "lorry": 9,
+    "bus": 8,
+    "weather": 11,
+    "junctions": 6,
+    "pedestrian-crossings": 5,
+    "reversing": 5,
+    "following-distance": 3,
+    "parking": 8,
+    "vulnerable-users": 15,
+    "breakdowns": 10,
+    "incidents": 5,
+    "driver-fitness": 6,
+    "vehicle-checks": 10,
+    "towing": 4,
+    "vehicle-control": 4,
+    "environment": 1,
+    "first-aid": 7,
+    "commercial-checks": 16,
+    "bus-checks": 14,
+    "load-security": 13,
+    "professional-hours": 3,
+    "passenger-safety": 2
+  },
+  "newIllustratedByCategory": {
+    "warning-signs": 34,
+    "regulatory-signs": 13,
+    "speed-limit-signs": 5,
+    "low-bridge-signs": 3,
+    "level-crossing-signs": 7
+  },
+  "checks": [
+    "all prior records unchanged",
+    "unique IDs and question/image pairs",
+    "distinct options and answer index validity",
+    "new images visually inspected and distinct by SHA-256",
+    "image paths present",
+    "archive CRC verified"
+  ],
+  "limitations": [
+    "draft; independent expert review pending",
+    "English only",
+    "exam disabled",
+    "no app integration",
+    "not official DVSA question bank; legacy sign illustrations need current design review"
+  ]
+}

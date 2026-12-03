@@ -1,0 +1,38 @@
+{
+  "questions": 36,
+  "categoryAvailability": {
+    "A": 30,
+    "B": 27,
+    "C": 30,
+    "D": 30
+  },
+  "topics": {
+    "road-use": 2,
+    "overtaking": 2,
+    "roundabouts": 4,
+    "lights": 6,
+    "motorway": 1,
+    "lane-control": 2,
+    "police-signals": 2,
+    "road-markings": 3,
+    "vehicle-signals": 2,
+    "road-signs": 3,
+    "motorcycle": 3,
+    "lorry": 3,
+    "bus": 3
+  },
+  "checks": [
+    "unique IDs",
+    "unique question wording",
+    "four distinct options",
+    "answer index in range",
+    "matching translation IDs"
+  ],
+  "limitations": [
+    "No independent expert review",
+    "No questions linked to sign images yet",
+    "English only",
+    "No application integration or browser testing",
+    "No official exam simulation enabled"
+  ]
+}

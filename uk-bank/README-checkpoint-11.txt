@@ -1,0 +1,2 @@
+64 new original text questions, 597 total. Training draft only. No publication.
+Contains public sector information licensed under the Open Government Licence v3.0: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/; source: Department for Transport, The Highway Code.

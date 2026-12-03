@@ -1,0 +1,67 @@
+{
+  "questions": 471,
+  "addedQuestions": 72,
+  "illustratedQuestions": 208,
+  "categoryAvailability": {
+    "A": 377,
+    "B": 385,
+    "C": 425,
+    "D": 414
+  },
+  "topics": {
+    "road-use": 5,
+    "overtaking": 5,
+    "roundabouts": 5,
+    "lights": 6,
+    "motorway": 19,
+    "lane-control": 10,
+    "police-signals": 2,
+    "road-markings": 11,
+    "vehicle-signals": 7,
+    "road-signs": 211,
+    "motorcycle": 19,
+    "lorry": 9,
+    "bus": 8,
+    "weather": 11,
+    "junctions": 6,
+    "pedestrian-crossings": 5,
+    "reversing": 5,
+    "following-distance": 3,
+    "parking": 14,
+    "vulnerable-users": 15,
+    "breakdowns": 10,
+    "incidents": 5,
+    "driver-fitness": 6,
+    "vehicle-checks": 10,
+    "towing": 4,
+    "vehicle-control": 4,
+    "environment": 1,
+    "first-aid": 7,
+    "commercial-checks": 16,
+    "bus-checks": 14,
+    "load-security": 13,
+    "professional-hours": 3,
+    "passenger-safety": 2
+  },
+  "newIllustratedByCategory": {
+    "motorway-signs": 20,
+    "information-signs": 17,
+    "on-street-parking": 24
+  },
+  "duplicateImagePathsSkipped": [],
+  "checks": [
+    "previous questions unchanged",
+    "unique IDs and exact prompt wording",
+    "four distinct options and valid answer indexes",
+    "linked image files present",
+    "new images visually inspected",
+    "new image SHA256 not previously used"
+  ],
+  "limitations": [
+    "draft, no independent expert review",
+    "English only",
+    "older sign variants require current legal validation",
+    "exam disabled",
+    "no app integration or browser testing"
+  ]
+}

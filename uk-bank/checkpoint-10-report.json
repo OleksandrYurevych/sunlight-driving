@@ -1,0 +1,68 @@
+{
+  "questions": 533,
+  "addedQuestions": 62,
+  "illustratedQuestions": 270,
+  "categoryAvailability": {
+    "A": 439,
+    "B": 447,
+    "C": 487,
+    "D": 476
+  },
+  "topics": {
+    "road-use": 5,
+    "overtaking": 5,
+    "roundabouts": 5,
+    "lights": 6,
+    "motorway": 19,
+    "lane-control": 10,
+    "police-signals": 2,
+    "road-markings": 11,
+    "vehicle-signals": 7,
+    "road-signs": 273,
+    "motorcycle": 19,
+    "lorry": 9,
+    "bus": 8,
+    "weather": 11,
+    "junctions": 6,
+    "pedestrian-crossings": 5,
+    "reversing": 5,
+    "following-distance": 3,
+    "parking": 14,
+    "vulnerable-users": 15,
+    "breakdowns": 10,
+    "incidents": 5,
+    "driver-fitness": 6,
+    "vehicle-checks": 10,
+    "towing": 4,
+    "vehicle-control": 4,
+    "environment": 1,
+    "first-aid": 7,
+    "commercial-checks": 16,
+    "bus-checks": 14,
+    "load-security": 13,
+    "professional-hours": 3,
+    "passenger-safety": 2
+  },
+  "newIllustratedByCategory": {
+    "direction-and-tourist-signs": 43,
+    "signs-for-cyclists-and-pedestrians": 8,
+    "tram-signs": 5,
+    "tidal-flow-lane-control": 6
+  },
+  "checks": [
+    "prior records and translations unchanged",
+    "unique IDs and exact prompts",
+    "four distinct options and valid answer indices",
+    "all image paths present",
+    "new sign images inspected; unique image SHA-256 across prior and new illustrated items for catalogue assets",
+    "archive CRC checked"
+  ],
+  "limitations": [
+    "draft, independent expert review pending",
+    "English only",
+    "legacy artwork requires current-design and regulatory validation",
+    "exam disabled",
+    "not integrated or browser-tested",
+    "original educational questions, not official DVSA exam bank"
+  ]
+}

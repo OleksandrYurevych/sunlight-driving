@@ -1,0 +1,61 @@
+{
+  "jurisdiction": "Great Britain (England, Scotland, Wales)",
+  "trafficSide": "left",
+  "status": "draft_not_for_publication",
+  "sourceType": "original educational questions; not official DVSA bank",
+  "multipleChoice": {
+    "A": {
+      "questions": 50,
+      "pass": 43,
+      "durationSeconds": 3420,
+      "enabled": false
+    },
+    "B": {
+      "questions": 50,
+      "pass": 43,
+      "durationSeconds": 3420,
+      "enabled": false
+    },
+    "C": {
+      "questions": 100,
+      "pass": 85,
+      "durationSeconds": 6900,
+      "enabled": false
+    },
+    "D": {
+      "questions": 100,
+      "pass": 85,
+      "durationSeconds": 6900,
+      "enabled": false
+    }
+  },
+  "hazardPerception": {
+    "A": {
+      "max": 75,
+      "pass": 44,
+      "implemented": false
+    },
+    "B": {
+      "max": 75,
+      "pass": 44,
+      "implemented": false
+    },
+    "C": {
+      "max": 100,
+      "pass": 67,
+      "implemented": false
+    },
+    "D": {
+      "max": 100,
+      "pass": 67,
+      "implemented": false
+    }
+  },
+  "sources": [
+    "https://www.gov.uk/theory-test/pass-mark-and-result",
+    "https://www.gov.uk/theory-test/multiple-choice-questions",
+    "https://www.gov.uk/motorcycle-theory-test/pass-mark-and-result",
+    "https://www.gov.uk/motorcycle-theory-test/multiple-choice-questions",
+    "https://www.gov.uk/become-lorry-bus-driver/driver-cpc-part-1-theory-test"
+  ]
+}

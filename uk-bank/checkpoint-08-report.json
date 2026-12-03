@@ -1,0 +1,72 @@
+{
+  "questions": 399,
+  "addedQuestions": 48,
+  "illustratedQuestions": 147,
+  "categoryAvailability": {
+    "A": 307,
+    "B": 313,
+    "C": 353,
+    "D": 342
+  },
+  "topics": {
+    "road-use": 5,
+    "overtaking": 5,
+    "roundabouts": 5,
+    "lights": 6,
+    "motorway": 16,
+    "lane-control": 8,
+    "police-signals": 2,
+    "road-markings": 11,
+    "vehicle-signals": 7,
+    "road-signs": 150,
+    "motorcycle": 19,
+    "lorry": 9,
+    "bus": 8,
+    "weather": 11,
+    "junctions": 6,
+    "pedestrian-crossings": 5,
+    "reversing": 5,
+    "following-distance": 3,
+    "parking": 8,
+    "vulnerable-users": 15,
+    "breakdowns": 10,
+    "incidents": 5,
+    "driver-fitness": 6,
+    "vehicle-checks": 10,
+    "towing": 4,
+    "vehicle-control": 4,
+    "environment": 1,
+    "first-aid": 7,
+    "commercial-checks": 16,
+    "bus-checks": 14,
+    "load-security": 13,
+    "professional-hours": 3,
+    "passenger-safety": 2
+  },
+  "newIllustratedByCategory": {
+    "bus-and-cycle-signs": 22,
+    "road-works-and-temporary": 21,
+    "traffic-calming": 5
+  },
+  "duplicateImagePathsSkipped": [
+    "images/traffic-calming/615.jpg",
+    "images/traffic-calming/674.jpg"
+  ],
+  "checks": [
+    "all prior records unchanged",
+    "unique IDs and question/image pairs",
+    "four distinct answer options",
+    "valid answer indices",
+    "image paths exist",
+    "new images inspected on contact sheets; duplicate hashes skipped",
+    "archive CRC checked"
+  ],
+  "limitations": [
+    "draft, not independently expert reviewed",
+    "legacy sign artwork requires current-design review",
+    "English only",
+    "exam disabled",
+    "no application integration or browser testing",
+    "original educational questions, not official DVSA exam bank"
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "status": "English content freeze; standalone draft training preview; not official exam or integrated main app",
+  "total": 1240,
+  "added": 14,
+  "illustrated": 270,
+  "categories": {
+    "A": 774,
+    "B": 861,
+    "C": 945,
+    "D": 882
+  },
+  "topics": {
+    "road-use": 23,
+    "overtaking": 16,
+    "roundabouts": 13,
+    "lights": 13,
+    "motorway": 32,
+    "lane-control": 19,
+    "police-signals": 5,
+    "road-markings": 16,
+    "vehicle-signals": 13,
+    "road-signs": 273,
+    "motorcycle": 90,
+    "lorry": 12,
+    "bus": 9,
+    "weather": 29,
+    "junctions": 17,
+    "pedestrian-crossings": 15,
+    "reversing": 5,
+    "following-distance": 4,
+    "parking": 29,
+    "vulnerable-users": 58,
+    "breakdowns": 18,
+    "incidents": 11,
+    "driver-fitness": 23,
+    "vehicle-checks": 45,
+    "towing": 21,
+    "vehicle-control": 32,
+    "environment": 11,
+    "first-aid": 18,
+    "commercial-checks": 55,
+    "bus-checks": 44,
+    "load-security": 84,
+    "professional-hours": 40,
+    "passenger-safety": 28,
+    "speed-limits": 16,
+    "driver-distraction": 8,
+    "country-roads": 7,
+    "road-works": 11,
+    "level-crossings": 13,
+    "tramways": 8,
+    "licensing-documents": 31,
+    "insurance": 5,
+    "learner-drivers": 12,
+    "vehicle-security": 8
+  },
+  "exact_duplicate_question_groups": [
+    [
+      "gb-0037",
+      "gb-0038",
+      "gb-0039",
+      "gb-0040",
+      "gb-0041",
+      "gb-0042",
+      "gb-0043",
+      "gb-0044",
+      "gb-0045",
+      "gb-0046",
+      "gb-0047",
+      "gb-0048",
+      "gb-0049",
+      "gb-0050",
+      "gb-0051",
+      "gb-0052",
+      "gb-0053",
+      "gb-0054",
+      "gb-0055",
+      "gb-0056"
+    ],
+    [
+      "gb-0218",
+      "gb-0219",
+      "gb-0220",
+      "gb-0221",
+      "gb-0222",
+      "gb-0223",
+      "gb-0224",
+      "gb-0225",
+      "gb-0226",
+      "gb-0227",
+      "gb-0228",
+      "gb-0229",
+      "gb-0230",
+      "gb-0231",
+      "gb-0232",
+      "gb-0233",
+      "gb-0234"
+    ],
+    [
+      "gb-0290",
+      "gb-0291",
+      "gb-0292",
+      "gb-0293",
+      "gb-0294",
+      "gb-0295",
+      "gb-0296",
+      "gb-0297",
+      "gb-0298",
+      "gb-0299",
+      "gb-0300",
+      "gb-0301",
+      "gb-0302",
+      "gb-0303",
+      "gb-0304",
+      "gb-0305",
+      "gb-0306",
+      "gb-0307",
+      "gb-0308",
+      "gb-0309",
+      "gb-0310",
+      "gb-0311",
+      "gb-0312",
+      "gb-0313",
+      "gb-0314",
+      "gb-0315",
+      "gb-0316",
+      "gb-0317",
+      "gb-0318",
+      "gb-0319",
+      "gb-0320",
+      "gb-0321",
+      "gb-0322",
+      "gb-0323",
+      "gb-0324",
+      "gb-0325",
+      "gb-0326",
+      "gb-0327",
+      "gb-0328",
+      "gb-0329",
+      "gb-0330",
+      "gb-0331",
+      "gb-0332",
+      "gb-0333",
+      "gb-0334",
+      "gb-0335",
+      "gb-0336",
+      "gb-0337",
+      "gb-0338",
+      "gb-0339",
+      "gb-0340",
+      "gb-0341",
+      "gb-0342",
+      "gb-0343",
+      "gb-0344",
+      "gb-0345",
+      "gb-0346",
+      "gb-0347",
+      "gb-0348",
+      "gb-0349",
+      "gb-0350",
+      "gb-0351"
+    ]
+  ],
+  "new_wording_screen": [
+    {
+      "id": "gb-1227",
+      "nearest": "gb-0081",
+      "ratio": 62.1
+    },
+    {
+      "id": "gb-1228",
+      "nearest": "gb-0830",
+      "ratio": 59.5
+    },
+    {
+      "id": "gb-1229",
+      "nearest": "gb-0724",
+      "ratio": 61.8
+    },
+    {
+      "id": "gb-1230",
+      "nearest": "gb-0070",
+      "ratio": 59.5
+    },
+    {
+      "id": "gb-1231",
+      "nearest": "gb-0382",
+      "ratio": 65.1
+    },
+    {
+      "id": "gb-1232",
+      "nearest": "gb-0577",
+      "ratio": 63.5
+    },
+    {
+      "id": "gb-1233",
+      "nearest": "gb-0465",
+      "ratio": 58.4
+    },
+    {
+      "id": "gb-1234",
+      "nearest": "gb-0277",
+      "ratio": 58.1
+    },
+    {
+      "id": "gb-1235",
+      "nearest": "gb-0062",
+      "ratio": 62.0
+    },
+    {
+      "id": "gb-1236",
+      "nearest": "gb-0688",
+      "ratio": 53.6
+    },
+    {
+      "id": "gb-1237",
+      "nearest": "gb-0665",
+      "ratio": 57.3
+    },
+    {
+      "id": "gb-1238",
+      "nearest": "gb-0805",
+      "ratio": 57.0
+    },
+    {
+      "id": "gb-1239",
+      "nearest": "gb-0846",
+      "ratio": 69.3
+    },
+    {
+      "id": "gb-1240",
+      "nearest": "gb-0105",
+      "ratio": 58.0
+    }
+  ],
+  "skipped_candidates": [],
+  "limitations": [
+    "Independent subject-matter review and full semantic deduplication pending.",
+    "Only A/B/C/D broad categories. Great Britain, not Northern Ireland or all left-driving countries.",
+    "Hazard perception, formal exam and certificates disabled. No shared SunPoints/progress integration.",
+    "English only; existing image meaning review pending."
+  ]
+}

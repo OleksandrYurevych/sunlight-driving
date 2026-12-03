@@ -1,0 +1,1 @@
+Checkpoint 03: cumulative draft bank; not for publication. 20 original DfT sign JPEGs linked after visual inspection. See checkpoint-03-report.json. Source links and Crown copyright attribution included per illustrated question. No existing application files changed. The image field is a relative path from uk-bank/.

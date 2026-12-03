@@ -1,0 +1,248 @@
+{
+  "questions": 1202,
+  "addedQuestions": 30,
+  "illustratedQuestions": 270,
+  "categoryAvailability": {
+    "A": 758,
+    "B": 833,
+    "C": 924,
+    "D": 861
+  },
+  "topics": {
+    "road-use": 22,
+    "overtaking": 16,
+    "roundabouts": 11,
+    "lights": 13,
+    "motorway": 31,
+    "lane-control": 18,
+    "police-signals": 5,
+    "road-markings": 16,
+    "vehicle-signals": 13,
+    "road-signs": 273,
+    "motorcycle": 89,
+    "lorry": 12,
+    "bus": 9,
+    "weather": 26,
+    "junctions": 16,
+    "pedestrian-crossings": 15,
+    "reversing": 5,
+    "following-distance": 4,
+    "parking": 26,
+    "vulnerable-users": 56,
+    "breakdowns": 18,
+    "incidents": 11,
+    "driver-fitness": 21,
+    "vehicle-checks": 39,
+    "towing": 21,
+    "vehicle-control": 32,
+    "environment": 8,
+    "first-aid": 18,
+    "commercial-checks": 55,
+    "bus-checks": 44,
+    "load-security": 84,
+    "professional-hours": 40,
+    "passenger-safety": 25,
+    "speed-limits": 16,
+    "driver-distraction": 8,
+    "country-roads": 7,
+    "road-works": 11,
+    "level-crossings": 13,
+    "tramways": 8,
+    "licensing-documents": 27,
+    "insurance": 4,
+    "learner-drivers": 12,
+    "vehicle-security": 4
+  },
+  "newTopics": {
+    "motorcycle": 8,
+    "professional-hours": 14,
+    "vehicle-control": 8
+  },
+  "newCategoryAvailability": {
+    "A": 8,
+    "C": 14,
+    "D": 13,
+    "B": 8
+  },
+  "newAnswerDistribution": {
+    "0": 8,
+    "1": 8,
+    "2": 7,
+    "3": 7
+  },
+  "checks": [
+    "Prior records and English strings unchanged",
+    "Unique consecutive IDs, four distinct options and valid answer indices for new questions",
+    "Normalised exact and token-sort wording comparison against earlier and newly added records",
+    "All old archive entries other than two question files preserved; exam config unchanged",
+    "Archive CRC checked after writing"
+  ],
+  "limitations": [
+    "Original draft educational material, not DVSA official questions; independent expert review pending",
+    "English text only; no new images",
+    "Full semantic duplicate audit, translations, hazard perception and integration pending; exam remains disabled",
+    "Shared C/D tachograph questions relate to common record-keeping principles; check passenger-specific exemptions before release"
+  ],
+  "sources": {
+    "helmet": "https://sharp.dft.gov.uk/helmet-care/",
+    "stars": "https://sharp.dft.gov.uk/frequently-asked-questions/explaining-the-star-ratings/",
+    "tach-c": "https://www.gov.uk/guidance/drivers-hours-goods-vehicles/4-tachograph-rules",
+    "tach-d": "https://www.gov.uk/guidance/drivers-hours-passenger-vehicles/4-tachograph-rules",
+    "assist": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158",
+    "review": "https://www.gov.uk/guidance/national-standard-for-driving-cars-and-light-vans-category-b/role-5-review-and-adjust-driving-behaviour-over-lifetime",
+    "safe": "https://www.gov.uk/guidance/national-standard-for-driving-cars-and-light-vans-category-b/role-4-drive-safely-and-responsibly-in-the-traffic-system"
+  },
+  "nearWordingScreen": [
+    {
+      "id": "gb-1173",
+      "nearestEarlierId": "gb-0150",
+      "tokenSortRatio": 58.1
+    },
+    {
+      "id": "gb-1174",
+      "nearestEarlierId": "gb-0273",
+      "tokenSortRatio": 58.0
+    },
+    {
+      "id": "gb-1175",
+      "nearestEarlierId": "gb-0552",
+      "tokenSortRatio": 62.9
+    },
+    {
+      "id": "gb-1176",
+      "nearestEarlierId": "gb-0838",
+      "tokenSortRatio": 57.3
+    },
+    {
+      "id": "gb-1177",
+      "nearestEarlierId": "gb-0008",
+      "tokenSortRatio": 56.0
+    },
+    {
+      "id": "gb-1178",
+      "nearestEarlierId": "gb-0851",
+      "tokenSortRatio": 52.0
+    },
+    {
+      "id": "gb-1179",
+      "nearestEarlierId": "gb-0013",
+      "tokenSortRatio": 55.3
+    },
+    {
+      "id": "gb-1180",
+      "nearestEarlierId": "gb-0254",
+      "tokenSortRatio": 57.9
+    },
+    {
+      "id": "gb-1181",
+      "nearestEarlierId": "gb-0789",
+      "tokenSortRatio": 51.1
+    },
+    {
+      "id": "gb-1182",
+      "nearestEarlierId": "gb-0804",
+      "tokenSortRatio": 56.4
+    },
+    {
+      "id": "gb-1183",
+      "nearestEarlierId": "gb-1005",
+      "tokenSortRatio": 55.3
+    },
+    {
+      "id": "gb-1184",
+      "nearestEarlierId": "gb-0740",
+      "tokenSortRatio": 59.1
+    },
+    {
+      "id": "gb-1185",
+      "nearestEarlierId": "gb-1184",
+      "tokenSortRatio": 62.0
+    },
+    {
+      "id": "gb-1186",
+      "nearestEarlierId": "gb-1091",
+      "tokenSortRatio": 53.6
+    },
+    {
+      "id": "gb-1187",
+      "nearestEarlierId": "gb-1023",
+      "tokenSortRatio": 58.8
+    },
+    {
+      "id": "gb-1188",
+      "nearestEarlierId": "gb-0404",
+      "tokenSortRatio": 55.8
+    },
+    {
+      "id": "gb-1189",
+      "nearestEarlierId": "gb-1181",
+      "tokenSortRatio": 58.3
+    },
+    {
+      "id": "gb-1190",
+      "nearestEarlierId": "gb-1189",
+      "tokenSortRatio": 66.4
+    },
+    {
+      "id": "gb-1191",
+      "nearestEarlierId": "gb-1184",
+      "tokenSortRatio": 61.0
+    },
+    {
+      "id": "gb-1192",
+      "nearestEarlierId": "gb-0285",
+      "tokenSortRatio": 60.7
+    },
+    {
+      "id": "gb-1193",
+      "nearestEarlierId": "gb-1101",
+      "tokenSortRatio": 53.0
+    },
+    {
+      "id": "gb-1194",
+      "nearestEarlierId": "gb-1058",
+      "tokenSortRatio": 57.6
+    },
+    {
+      "id": "gb-1195",
+      "nearestEarlierId": "gb-0667",
+      "tokenSortRatio": 68.1
+    },
+    {
+      "id": "gb-1196",
+      "nearestEarlierId": "gb-0068",
+      "tokenSortRatio": 58.7
+    },
+    {
+      "id": "gb-1197",
+      "nearestEarlierId": "gb-0680",
+      "tokenSortRatio": 61.0
+    },
+    {
+      "id": "gb-1198",
+      "nearestEarlierId": "gb-0911",
+      "tokenSortRatio": 61.8
+    },
+    {
+      "id": "gb-1199",
+      "nearestEarlierId": "gb-0135",
+      "tokenSortRatio": 54.1
+    },
+    {
+      "id": "gb-1200",
+      "nearestEarlierId": "gb-0095",
+      "tokenSortRatio": 64.3
+    },
+    {
+      "id": "gb-1201",
+      "nearestEarlierId": "gb-1130",
+      "tokenSortRatio": 53.9
+    },
+    {
+      "id": "gb-1202",
+      "nearestEarlierId": "gb-1083",
+      "tokenSortRatio": 58.1
+    }
+  ],
+  "excludedCandidates": []
+}

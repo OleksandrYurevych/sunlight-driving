@@ -1,0 +1,1 @@
+British Left-Hand: cumulative draft. Original English learning questions, not the official DVSA question bank. Exam remains disabled. Independent expert review and app integration pending. See checkpoint-17-report.json for checks and sources.

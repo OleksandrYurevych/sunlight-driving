@@ -1,0 +1,56 @@
+{
+  "questions": 234,
+  "addedQuestions": 71,
+  "illustratedQuestions": 37,
+  "categoryAvailability": {
+    "A": 190,
+    "B": 203,
+    "C": 211,
+    "D": 210
+  },
+  "topics": {
+    "road-use": 5,
+    "overtaking": 5,
+    "roundabouts": 5,
+    "lights": 6,
+    "motorway": 16,
+    "lane-control": 8,
+    "police-signals": 2,
+    "road-markings": 11,
+    "vehicle-signals": 7,
+    "road-signs": 40,
+    "motorcycle": 12,
+    "lorry": 9,
+    "bus": 8,
+    "weather": 11,
+    "junctions": 6,
+    "pedestrian-crossings": 5,
+    "reversing": 5,
+    "following-distance": 3,
+    "parking": 8,
+    "vulnerable-users": 15,
+    "breakdowns": 10,
+    "incidents": 5,
+    "driver-fitness": 6,
+    "vehicle-checks": 10,
+    "towing": 4,
+    "vehicle-control": 4,
+    "environment": 1,
+    "first-aid": 7
+  },
+  "checks": [
+    "prior questions and translations unchanged",
+    "unique IDs and prompt/image pairs",
+    "four distinct options and valid answer indexes",
+    "image paths exist",
+    "archive CRC checked"
+  ],
+  "limitations": [
+    "original draft questions; not official DVSA question bank",
+    "independent expert review pending",
+    "English only",
+    "exam disabled",
+    "not integrated into app",
+    "warning sign artwork from original catalogue; current design review pending"
+  ]
+}

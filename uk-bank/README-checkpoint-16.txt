@@ -1,0 +1,1 @@
+British Left-Hand checkpoint 16: 875 questions, 56 added. Draft; not for public deployment. English only; exam disabled. See checkpoint-16-report.json. New prompts authored using GOV.UK guidance (Crown copyright, Open Government Licence v3.0 where applicable). Not an official DVSA bank.

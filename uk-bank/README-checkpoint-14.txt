@@ -1,0 +1,1 @@
+Checkpoint 14: 766 questions, 58 added. Original educational drafts based on linked official guidance; not official DVSA questions. Great Britain only. English only. Not for public deployment; exam disabled. Prior records retained. No new illustrations.

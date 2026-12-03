@@ -1,0 +1,1 @@
+Checkpoint 12: 653 original English draft questions, 56 added. Training data only; independent review and integration pending. Exam disabled. Do not publish as a verified bank. See checkpoint-12-report.json.

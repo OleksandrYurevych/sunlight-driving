@@ -1,0 +1,47 @@
+{
+  "questions": 163,
+  "addedQuestions": 88,
+  "illustratedQuestions": 20,
+  "categoryAvailability": {
+    "A": 139,
+    "B": 135,
+    "C": 142,
+    "D": 141
+  },
+  "topics": {
+    "road-use": 5,
+    "overtaking": 5,
+    "roundabouts": 5,
+    "lights": 6,
+    "motorway": 16,
+    "lane-control": 8,
+    "police-signals": 2,
+    "road-markings": 11,
+    "vehicle-signals": 5,
+    "road-signs": 23,
+    "motorcycle": 12,
+    "lorry": 8,
+    "bus": 7,
+    "weather": 11,
+    "junctions": 6,
+    "pedestrian-crossings": 5,
+    "reversing": 5,
+    "following-distance": 3,
+    "parking": 8,
+    "vulnerable-users": 12
+  },
+  "checks": [
+    "unique IDs and question/image pairs",
+    "four distinct options per question",
+    "answer index and language coverage",
+    "existing bank entries retained",
+    "archive CRC verified"
+  ],
+  "limitations": [
+    "draft, not independently expert reviewed",
+    "English only",
+    "no additional image mapping in this checkpoint",
+    "exam disabled",
+    "no app integration or runtime test"
+  ]
+}

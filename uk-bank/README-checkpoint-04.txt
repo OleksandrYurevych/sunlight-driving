@@ -1,0 +1,1 @@
+Draft only. 88 new original practice questions. Highway Code references and DVSA standards included. Contains public sector information licensed under the Open Government Licence v3.0 where applicable. Crown copyright. Not an official DVSA question bank. No existing application files changed. Exam disabled pending review.

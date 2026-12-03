@@ -1,0 +1,41 @@
+{
+  "questions": 75,
+  "addedQuestions": 39,
+  "illustratedQuestions": 20,
+  "categoryAvailability": {
+    "A": 69,
+    "B": 66,
+    "C": 69,
+    "D": 69
+  },
+  "topics": {
+    "road-use": 4,
+    "overtaking": 5,
+    "roundabouts": 4,
+    "lights": 6,
+    "motorway": 1,
+    "lane-control": 2,
+    "police-signals": 2,
+    "road-markings": 3,
+    "vehicle-signals": 5,
+    "road-signs": 23,
+    "motorcycle": 3,
+    "lorry": 3,
+    "bus": 3,
+    "weather": 11
+  },
+  "checks": [
+    "unique IDs and question/image pairs",
+    "four distinct options and valid answer indexes",
+    "language IDs match",
+    "all linked image paths present",
+    "20 sign images visually inspected and matched against GOV.UK descriptions"
+  ],
+  "limitations": [
+    "draft only; no independent expert review",
+    "English only",
+    "existing images retain original bytes; only selected signs mapped",
+    "exam simulation remains disabled",
+    "no application integration or runtime testing"
+  ]
+}

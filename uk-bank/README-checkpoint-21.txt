@@ -1,0 +1,2 @@
+Sunlight Driving — British Left-Hand — checkpoint 21
+Added 42 original English educational draft questions, gb-1093 through gb-1134. Prior question content, images and exam configuration unchanged. Sources and screening details are recorded in checkpoint-21-report.json. GOV.UK information: Crown copyright, Open Government Licence v3.0 where applicable. Not official DVSA questions. Not for public release; review, translation and integration pending.

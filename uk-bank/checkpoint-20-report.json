@@ -1,0 +1,103 @@
+{
+  "questions": 1092,
+  "addedQuestions": 50,
+  "illustratedQuestions": 270,
+  "categoryAvailability": {
+    "A": 734,
+    "B": 803,
+    "C": 876,
+    "D": 826
+  },
+  "topics": {
+    "road-use": 21,
+    "overtaking": 16,
+    "roundabouts": 11,
+    "lights": 13,
+    "motorway": 31,
+    "lane-control": 18,
+    "police-signals": 5,
+    "road-markings": 16,
+    "vehicle-signals": 13,
+    "road-signs": 273,
+    "motorcycle": 65,
+    "lorry": 12,
+    "bus": 9,
+    "weather": 26,
+    "junctions": 16,
+    "pedestrian-crossings": 15,
+    "reversing": 5,
+    "following-distance": 4,
+    "parking": 26,
+    "vulnerable-users": 56,
+    "breakdowns": 18,
+    "incidents": 11,
+    "driver-fitness": 20,
+    "vehicle-checks": 39,
+    "towing": 21,
+    "vehicle-control": 13,
+    "environment": 8,
+    "first-aid": 18,
+    "commercial-checks": 43,
+    "bus-checks": 43,
+    "load-security": 61,
+    "professional-hours": 24,
+    "passenger-safety": 17,
+    "speed-limits": 13,
+    "driver-distraction": 8,
+    "country-roads": 7,
+    "road-works": 11,
+    "level-crossings": 13,
+    "tramways": 8,
+    "licensing-documents": 25,
+    "insurance": 4,
+    "learner-drivers": 12,
+    "vehicle-security": 4
+  },
+  "newTopics": {
+    "passenger-safety": 7,
+    "bus-checks": 5,
+    "professional-hours": 9,
+    "load-security": 14,
+    "driver-distraction": 2,
+    "vehicle-control": 2,
+    "driver-fitness": 3,
+    "learner-drivers": 1,
+    "vulnerable-users": 1,
+    "road-use": 2,
+    "motorcycle": 4
+  },
+  "newCategoryAvailability": {
+    "D": 22,
+    "C": 11,
+    "B": 15,
+    "A": 5
+  },
+  "newAnswerDistribution": {
+    "2": 12,
+    "1": 13,
+    "3": 12,
+    "0": 13
+  },
+  "checks": [
+    "1042 previous question records and English strings preserved",
+    "Unique IDs; new normalised question text distinct from all prior text; four distinct options and valid answer index",
+    "All referenced illustrations exist; exam config unchanged",
+    "Near-wording screening of new questions against prior bank; two candidates removed",
+    "Archive CRC verified after writing"
+  ],
+  "limitations": [
+    "Original educational drafts; independent expert review pending",
+    "English only; new questions text only",
+    "Exam remains disabled; integration and browser testing pending",
+    "Full semantic duplicate audit and current sign review pending"
+  ],
+  "sources": {
+    "access": "https://www.gov.uk/government/publications/buses-and-coaches-features-and-help-for-disabled-people/buses-and-coaches-features-and-help-for-disabled-people",
+    "hours": "https://www.gov.uk/guidance/drivers-hours-passenger-vehicles/1-assimilated-and-aetr-rules-on-drivers-hours",
+    "loads5": "https://www.gov.uk/guidance/securing-loads-on-hgvs-and-goods-vehicles/5-how-to-load-different-hgvs-light-goods-vehicles-small-vans-and-cars",
+    "syll1": "https://www.gov.uk/guidance/learning-to-drive-a-car-syllabus/unit-1-preparing-a-vehicle-and-its-occupants-for-a-journey",
+    "syll2": "https://www.gov.uk/guidance/learning-to-drive-a-car-syllabus/unit-2-guide-and-control-a-vehicle",
+    "syll4": "https://www.gov.uk/guidance/learning-to-drive-a-car-syllabus/unit-4-drive-safely-and-efficiently",
+    "moto": "https://www.gov.uk/guidance/the-highway-code/rules-for-motorcyclists-83-to-88"
+  }
+}
