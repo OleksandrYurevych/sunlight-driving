@@ -1,7 +1,7 @@
 'use strict';
 // One application, one selected locale. Language changes reload only this shared entry point.
 (()=>{
- const key='sunlight-driving-language-v1',revision='128-rc9',supportedIds=['en','ru'];
+ const key='sunlight-driving-language-v1',revision='128-rc10',supportedIds=['en','ru'];
  const url=new URL(location.href);let saved=null;try{saved=localStorage.getItem(key)}catch{}
  const valid=id=>supportedIds.includes(id);
  const explicit=url.searchParams.get('lang'),current=valid(explicit)?explicit:valid(saved)?saved:'en';
@@ -10,7 +10,7 @@
  if(url.searchParams.has('lang')){url.searchParams.delete('lang');try{history.replaceState(history.state,'',url.href)}catch{}}
  const dictionaries=Object.create(null);
  const api={get:()=>current,revision,supported:valid,
-  options:()=>[{id:'en',label:'English',ready:true},{id:'ru',label:'Русский',ready:true}],
+  options:()=>[{id:'en',label:'English',flag:'gb',ready:true},{id:'ru',label:'Русский',flag:'ru',ready:true}],
   questionLanguages:()=>current==='en'?['en','uk']:[current],
   questionLanguage:pref=>current==='en'&&pref==='uk'?'uk':current,
   britishLanguage:()=>current==='en'?'en-GB':current,
