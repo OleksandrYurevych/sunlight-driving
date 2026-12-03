@@ -3,7 +3,7 @@
  const KEY='sunlight-driving-ua-preview-progress-v1';
  const cats=['A1','A','B1','B','C1','C','D1','D','BE','C1E','CE','D1E','DE','T'];
  const langs=['uk','en'];
- const blank=()=>({version:1,lang:'uk',cat:'B',done:[],exams:{}});
+ const blank=()=>({version:1,lang:'en',cat:'B',done:[],exams:{}});
  const count=v=>Number.isSafeInteger(v)&&v>=0?v:0;
  function sanitize(raw){const s=blank();if(!raw||raw.version!==1)return s;
  if(langs.includes(raw.lang))s.lang=raw.lang;if(cats.includes(raw.cat))s.cat=raw.cat;
