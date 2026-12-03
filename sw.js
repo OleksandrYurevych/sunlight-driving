@@ -1,8 +1,8 @@
 'use strict';
-// Sunlight Driving v1.26 public training beta.
-const CACHE='sunlight-driving-v126-beta1';
+// Sunlight Driving v1.27 public training beta.
+const CACHE='sunlight-driving-v127-beta1';
 const BASE=new URL('./',self.location.href);
-const CORE=['./','./index.html','./ua-engine.js','./ua-progress.js','./ua-preview.js','./ua-bank-draft/uk.json','./ua-bank-draft/en.json','./ua-bank-draft/answers.json','./ua-bank-draft/exam-config.json'];
+const CORE=['./','./index.html','./ua-engine.js','./ua-progress.js','./ua-preview.js','./ua-bank-draft/uk.json','./ua-bank-draft/en.json','./ua-bank-draft/answers.json','./ua-bank-draft/exam-config.json','./uk-integrated.js','./uk-bank/questions.json','./uk-bank/lang/en-GB.json'];
 const OPTIONAL=["./certificate-template-v55.png", "./manifest.json", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png", "./horn.mp3", "./engine-start-v93.mp3", "./left-v50.mp3", "./right.mp3", "./og-image.jpg", "./og-image.jpg?v=34", "./premium-banner-v79.webp", "./premium-banner-road-v120.webp", "./certificate-road-v120.png", "./garage-mercedes-v120.webp", "./garage-bmw-v120.webp", "./garage-audi-v120.webp", "./garage-trailer-v120.webp", "./garage-electric-v120.webp", "./garage-pickup-v120.webp", "./garage-van-v120.webp", "./garage-bus-v120.webp", "./garage-truck-v120.webp", "./garage-scooter-v120.webp", "./garage-motorcycle-v120.webp", "./garage-lamborghini-v120.webp", "./garage-ferrari-v120.webp", "./garage-toyota-v120.webp", "./garage-porsche-v120.webp", "./wheel-clean-v42.webp", "./signs.webp", "./lights.webp", "./junctions.webp", "./markings.webp", "./aid.webp", "./hazards.webp", "./reg89-up-front.webp", "./reg89-up-back.svg", "./reg89-up-left.svg", "./reg89-up-right.svg", "./reg89-wide-front.svg", "./reg89-wide-back.webp", "./reg89-wide-left.svg", "./reg89-wide-right.svg", "./reg89-forward-front.webp", "./reg89-forward-back.svg", "./reg89-forward-left.svg", "./reg89-forward-right.svg", "./reg89-uk-stop.svg", "./racing-heart-v98.webp", "./racing-kiss-v98.webp", "./racing-flag-v98.webp"];
 function allowed(request){const u=new URL(request.url);return request.method==='GET'&&u.origin===BASE.origin&&u.pathname.startsWith(BASE.pathname)&&!u.pathname.slice(BASE.pathname.length).split('/').some(p=>p.startsWith('.'))&& !u.pathname.endsWith('/sw.js');}
 {
