@@ -94,13 +94,6 @@ const FREE_REWARD_IDS=new Set(["signal103-1", "signal103-4", "signal103-5", "sig
 const SIGNAL_ICONS={"signal103-1": "💡", "signal103-2": "💡", "signal103-3": "💡", "signal103-4": "💡", "signal103-5": "💡", "signal103-6": "💡", "signal103-7": "💡", "signal103-8": "💡", "signal103-9": "💡", "signal103-10": "💡", "signal103-11": "💡", "signal103-12": "💡", "signal103-13": "💡", "signal103-14": "💡", "signal103-15": "💡", "signal103-16": "✋", "signal103-17": "✋", "signal103-18": "✋", "signal103-19": "✋", "signal103-20": "✋", "signal103-21": "✋", "signal103-22": "✋", "signal103-23": "✋", "signal103-24": "✋", "signal103-25": "✋", "signal103-26": "🚛", "signal103-27": "🚛", "signal103-28": "🚛", "signal103-29": "🚛", "signal103-30": "🚛", "signal103-31": "🚛", "signal103-32": "🚛", "signal103-33": "🚛", "signal103-34": "🏍️", "signal103-35": "🏍️", "signal103-36": "🏍️", "signal103-37": "🏍️", "signal103-38": "🏍️", "signal103-39": "🏍️", "signal103-40": "🏍️", "signal103-41": "🏍️", "signal103-42": "🌍", "signal103-43": "🌍", "signal103-44": "🌍", "signal103-45": "🌍", "signal103-46": "🌍", "signal103-47": "🌍", "signal103-48": "🌍", "signal103-49": "🌍", "signal103-50": "🌍"};
 const REWARD_PRICE=150, REWARD_KEY='sunlight-driving-rewards-v1';
 function rewardState(){return window.lpDrivingRewards.state('article','');}
-function earnedPoints(){const ids=new Set();try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(!/^sunlight-driving-done(?:$|-)/.test(k))continue;try{const a=JSON.parse(localStorage.getItem(k));if(Array.isArray(a))a.forEach(id=>{if(typeof id==='string')ids.add(id)});}catch{}}}catch{}return ids.size*10;}
-const BONUS_KEY='sunlight-driving-code-bonus-v1';
-const DAILY_CODE_KEY='sunlight-driving-daily-code-v1';
-function dailyCodeDate(now=new Date()){const d=String(now.getDate()).padStart(2,'0'),m=String(now.getMonth()+1).padStart(2,'0'),y=String(now.getFullYear());return {code:d+m+y,day:y+'-'+m+'-'+d};}
-function dailyCodeState(){const raw=localStorage.getItem(DAILY_CODE_KEY);if(!raw)return {day:'',points:0};const state=JSON.parse(raw);if(typeof state.day!=='string'||!Number.isSafeInteger(state.points)||state.points<0)throw Error('Invalid daily state');return state;}
-function regularBonusPoints(){try{const n=Number(localStorage.getItem(BONUS_KEY)||0);return Number.isSafeInteger(n)&&n>=0?n:0}catch{return 0}}
-function bonusPoints(){try{return regularBonusPoints()+dailyCodeState().points}catch{return regularBonusPoints()}}
 function redeemSecretCode(){return {error:'Secret codes are disabled'};}
 
 const CULTURE_KEY="sunlight-driving-culture-v1", CULTURE_PRICE=500;
