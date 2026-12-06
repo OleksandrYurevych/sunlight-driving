@@ -13,3 +13,5 @@ jobs:
       - uses: actions/checkout@v4
       - name: Validate JavaScript
         run: node scripts/check-sunpoints.mjs
+      - name: Validate wallet behavior
+        run: node scripts/check-wallet-behavior.mjs
