@@ -11,9 +11,10 @@
  const dictionaries=Object.create(null);
  const api={get:()=>current,revision,supported:valid,
   options:()=>[{id:'en',label:'English',flag:'gb',ready:true},{id:'ru',label:'Русский',flag:'ru',ready:true}],
-  questionLanguages:()=>current==='en'?['en','uk']:[current],
-  questionLanguage:pref=>current==='en'&&pref==='uk'?'uk':current,
-  britishLanguage:()=>current==='en'?'en-GB':current,
+  questionLanguages:()=>['en','uk','ru'],
+  questionLanguage:pref=>{let v;try{v=localStorage.getItem('sd-course-language-eu')}catch{}return ['en','uk','ru'].includes(v)?v:['en','uk','ru'].includes(pref)?pref:current;},
+  britishLanguage:()=>{let v;try{v=localStorage.getItem('sd-course-language-gb')}catch{}return ['en-GB','ru'].includes(v)?v:current==='ru'?'ru':'en-GB';},
+  setCourseLanguage(program,id){const gb=program==='uk-left';if(!(gb?['en-GB','ru']:['en','uk','ru']).includes(id))return false;if(window.UAPreview?.hasSession?.()||window.SunlightPrograms?.hasSession?.()){if(!confirm(current==='ru'?'Завершить текущий тест?':'End the current test?'))return false;}try{localStorage.setItem(gb?'sd-course-language-gb':'sd-course-language-eu',id);sessionStorage.setItem('sd-education-reopen','1')}catch{}location.reload();return true;},
   register(id,dict){if(!valid(id)||!dict||typeof dict!=='object')throw Error('Invalid locale '+id);dictionaries[id]=Object.freeze(dict);},
   t(id){const d=dictionaries[current];if(!d||!Object.hasOwn(d,id))throw Error('Missing translation '+current+': '+id);return d[id];},
   applyStatic(){for(const el of document.querySelectorAll('[data-sd-i18n]')){const spec=JSON.parse(el.dataset.sdI18n);for(const [attr,id] of Object.entries(spec.attrs||{}))el.setAttribute(attr,api.t(id));const nodes=[...el.childNodes].filter(n=>n.nodeType===3&&n.nodeValue.trim());for(const [slot,id] of Object.entries(spec.text||{})){if(!nodes[slot])throw Error('Missing static text node '+id);nodes[slot].nodeValue=api.t(id);}}},
