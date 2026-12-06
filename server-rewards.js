@@ -17,7 +17,7 @@ async function refresh(){
  balance=n;owned=new Set((o.data||[]).map(x=>x.reward_id));ready=true;emit();return true;
  }catch{if(e===epoch&&seq===sequence){ready=false;balance=null;emit();}return false;}
 }
-function sync(s){const next=s?.user?.id||null;if(next!==uid){reset(next);checkAdmin();if(next)setTimeout(refresh,0);}}
+function sync(s){const next=s?.user?.id||null;if(next!==uid){reset(next);restoreButton.hidden=true;const e=epoch;setTimeout(()=>{if(e!==epoch)return;checkAdmin();if(next)refresh();},0);}}
 async function purchase(id){
  if(!client||!uid)return 'guest';if(busy)return 'busy';
  const e=epoch,u=uid;busy=true;
