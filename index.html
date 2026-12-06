@@ -210,6 +210,8 @@ function render(s){session=s;for(const b of buttons){const label=b.querySelector
 try{client=window.supabase.createClient('https://dodueoapkduhgwtuanrq.supabase.co','sb_publishable_lzA5o1eHgEETOHnxuTFAsw_zymDAsip',{auth:{flowType:'pkce',persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});client.auth.onAuthStateChange((_event,s)=>render(s));
 window.lpDrivingRewards.attach(client);
 window.lpCoins?.attach(client);
+{const badgeClient=client,badgeButtons=buttons;const attachBadges=()=>window.lpAccountBadges?.attach(badgeClient,badgeButtons);if(window.lpAccountBadges)attachBadges();else{const script=document.createElement('script');script.src='https://oleksandryurevych.github.io/sunlight-points/account-badges.js?v=1';script.onload=attachBadges;document.head.append(script);}}
+
 const chatEntry=document.createElement('a');chatEntry.id='lp-chat-entry';chatEntry.href='https://oleksandryurevych.github.io/sunlight-points/chat.html?from=sunlight-driving';chatEntry.textContent='💬 Chat';chatEntry.hidden=true;chatEntry.setAttribute('aria-label','Open LightPoint Chat');chatEntry.style.cssText='position:fixed;right:12px;bottom:80px;z-index:1000;padding:8px 13px;border:1px solid #d5ad55;border-radius:999px;background:#18251f;color:#ffdf88;font:700 14px system-ui;text-decoration:none;box-shadow:0 2px 12px #0006';const chatStyle=document.createElement('style');chatStyle.textContent='#lp-chat-entry[hidden]{display:none!important}';document.head.append(chatStyle);document.body.append(chatEntry);client.auth.onAuthStateChange((_event,s)=>{chatEntry.hidden=!s;});
 
 function attachLightpointWallet(){
