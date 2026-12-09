@@ -23,7 +23,7 @@
   set(id){if(!valid(id))return false;if(id===current)return true;
    const lesson=document.getElementById('lesson');const active=!!(lesson&&!lesson.classList.contains('hidden'))||!!window.UAPreview?.hasSession?.()||!!window.SunlightPrograms?.hasSession?.();
    if(active&&!confirm(current==='ru'?'Сменить язык? Незавершённое занятие или экзамен будет закрыт. Сохранённый прогресс и покупки останутся.':'Change language? Any unfinished practice or exam will end. Saved progress and purchases will remain.'))return false;
-   try{localStorage.setItem(key,id)}catch{}
+   try{localStorage.setItem(key,id);window.SLGlobalLanguage?.set(id)}catch{}
    const next=new URL('./index.html',location.href);next.searchParams.set('lang',id);next.searchParams.set('v',revision);location.replace(next);return true;}
  };
  window.SunlightLanguage=Object.freeze(api);window.SDT=id=>api.t(id);window.SD_LOCALE=current;
