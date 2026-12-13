@@ -324,8 +324,8 @@ function init(){
  const light=document.createElement("button");light.type="button";light.className="sd-scene-lights";light.setAttribute("aria-pressed","false");light.setAttribute("aria-label","Headlights — demonstration");light.title="Headlights";light.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M13 4C7 4 5 8 5 12s2 8 8 8zM16 6l6 2m-6 4h6m-6 6 6-2"/></svg>';
  light.addEventListener("click",()=>{const on=light.getAttribute("aria-pressed")!=="true";light.setAttribute("aria-pressed",String(on));scene.classList.toggle("sd-lights-on",on)});
  const start=document.createElement("button");start.type="button";start.className="sd-scene-engine";start.setAttribute("aria-label",engine?.getAttribute("aria-label")||"Start engine");start.title=engine?.title||"Start engine";start.addEventListener("click",()=>{if(engine)engine.click();else sweep()});
- scene.append(image,start,light);for(let i=0;i<2;i++){let lamp=document.createElement("span");lamp.className="sd-lamp";lamp.setAttribute("aria-hidden","true");scene.append(lamp)}
- const brand=document.createElement("div");brand.className="sd-cockpit-name";brand.hidden=true;brand.innerHTML="SUNLIGHT DRIVING<small>SUNLIGHT EDUCATION</small>";promo.append(brand);promo.before(scene);image.addEventListener("load",()=>{scene.classList.add("sd-ready");brand.hidden=false;document.documentElement.classList.add("sd-adrenaline-ready")},{once:true});image.src="./adrenaline-background.webp";
+ const photo=document.createElement("div");photo.className="sd-adrenaline-photo";photo.append(image,start,light);for(let i=0;i<2;i++){let lamp=document.createElement("span");lamp.className="sd-lamp";lamp.setAttribute("aria-hidden","true");photo.append(lamp)}scene.append(photo);
+ const brand=document.createElement("div");brand.className="sd-cockpit-name";brand.hidden=true;brand.innerHTML="SUNLIGHT DRIVING<small>SUNLIGHT EDUCATION</small>";promo.append(brand);promo.before(scene);image.addEventListener("load",()=>{scene.classList.add("sd-ready");const menu=document.querySelector(".driving-header .sd-extra-toolbar");if(menu)scene.prepend(menu);scene.insertBefore(promo,photo);brand.hidden=true;document.documentElement.classList.add("sd-adrenaline-ready")},{once:true});image.src="./adrenaline-background.webp";
  const rack=document.createElement("div");rack.className="sd-instrument-rack";rack.setAttribute("aria-hidden","true"); 
  const point=(r,a)=>[Math.sin(a*Math.PI/180)*r,-Math.cos(a*Math.PI/180)*r];
  const fmt=n=>n.toFixed(2);
@@ -397,6 +397,61 @@ html.sd-adrenaline-ready .sd-instrument-bank{border-radius:15px}
 @media(max-width:1199px),(max-height:559px),(pointer:coarse){html.sd-adrenaline-ready .sd-instrument-rack{display:grid;grid-template-columns:1fr 1fr;width:min(100%,290px);margin:8px auto}html.sd-adrenaline-ready .sd-instrument-bank{position:relative;inset:auto;width:100%;max-height:none}html.sd-adrenaline-ready main:has(#home.hidden) .sd-instrument-rack,html.sd-adrenaline-ready main:has(#home[hidden]) .sd-instrument-rack{display:none}}
 @media(max-width:480px){html.sd-adrenaline-ready body>main{border-radius:14px!important;padding-inline:9px!important}html.sd-adrenaline-ready .driving-header .promo-live{min-height:58px;padding:4px 7px;gap:4px}html.sd-adrenaline-ready .driving-header .promo-live .sd-cockpit-name{font-size:13px;letter-spacing:.025em}html.sd-adrenaline-ready .driving-header .promo-live .sd-cockpit-name small{font-size:8px;letter-spacing:.04em}html.sd-adrenaline-ready .sd-instrument-rack{width:min(100%,244px);gap:6px}html.sd-adrenaline-ready .driving-header .sd-extra-toolbar .sd-medallion-art{width:53px;height:53px}html.sd-adrenaline-ready #home #tiles .tile{min-height:86px;padding:7px!important}html.sd-adrenaline-ready .driving-header .gem-toolbar :is(#language-toggle,#gem-toggle,#spark-toggle,#pwa-install,#telegram-chat,#garage-toggle,#program-toggle){font-size:11px!important;padding:4px 7px!important}}
 @media(prefers-reduced-motion:reduce){html.sd-adrenaline-ready #home #tiles .tile,html.sd-adrenaline-ready .driving-header .sd-extra-toolbar .sd-medallion-art{transition:none;transform:none!important}}
+</style>
+
+
+<style id="sd-adrenaline-open-scene-v3">
+/* One open panorama, no legacy green application shell. */
+html.sd-adrenaline-ready{background:#080e17!important}
+html.sd-adrenaline-ready body,html.sd-adrenaline-ready[data-gem] body{background:linear-gradient(180deg,#090f18,#101925 50%,#070b12) fixed!important}
+html.sd-adrenaline-ready body>main{width:100%!important;max-width:none!important;margin:0 auto!important;padding:0 0 24px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;isolation:isolate}
+html.sd-adrenaline-ready body>main::before,html.sd-adrenaline-ready #sd-perimeter-glint{display:none!important}
+html.sd-adrenaline-ready body>main>.driving-header{width:100%;max-width:none;margin:0;padding:0;background:transparent!important}
+html.sd-adrenaline-ready body>main>.driving-header>.gem-toolbar{width:100%!important;max-width:none!important;min-width:0!important;margin:0!important;padding:6px clamp(5px,2vw,24px)!important;border:0!important;border-radius:0!important;background:#080e18a8!important;box-shadow:none!important}
+html.sd-adrenaline-ready .driving-header .sl-weather-brandline{width:min(100%,900px);margin:7px auto 5px;background:transparent!important}
+html.sd-adrenaline-ready .driving-header .ornament{display:none}
+html.sd-adrenaline-ready .sd-adrenaline-scene{width:100%;max-width:none;min-width:0;position:relative;display:flex;flex-direction:column;justify-content:flex-end;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;background:linear-gradient(180deg,#09101b,#162334 70%,#0a111a)!important;overflow:visible;isolation:isolate;line-height:normal}
+html.sd-adrenaline-ready .sd-adrenaline-photo{position:relative;z-index:0;width:100%;line-height:0}
+html.sd-adrenaline-ready .sd-adrenaline-photo>img{display:block;width:100%;height:auto;aspect-ratio:2048/682;object-fit:contain;border-radius:0}
+html.sd-adrenaline-ready .sd-adrenaline-scene>.sd-extra-toolbar{position:absolute;z-index:5;inset:9% 3% auto;width:94%;max-width:1400px;margin:0 auto!important;padding:0!important;display:grid!important;grid-template-columns:repeat(8,minmax(0,1fr));gap:clamp(4px,1.3vw,22px)!important;align-items:start!important;justify-content:center!important;overflow:visible!important;background:transparent!important;box-shadow:none!important;border:0!important}
+html.sd-adrenaline-ready .sd-adrenaline-scene>.sd-extra-toolbar>.sd-medallion-action{display:flex!important;flex-direction:column;align-items:center;justify-content:flex-start;width:100%!important;min-width:0!important;max-width:none!important;min-height:0!important;padding:0!important;margin:0!important;gap:5px!important;background:transparent!important;border:0!important;box-shadow:none!important;color:#ffebbd!important;white-space:normal;text-shadow:0 1px 4px #000,0 1px 9px #000}
+html.sd-adrenaline-ready .sd-adrenaline-scene .sd-medallion-action .sd-medallion-art{width:clamp(43px,5.4vw,88px)!important;height:clamp(43px,5.4vw,88px)!important;flex:0 0 auto;border:1.5px solid #d7ba81!important;background:radial-gradient(circle at 32% 22%,#53616c99,#101824ca 65%,#050a12e6)!important;box-shadow:0 3px 10px #0009,inset 0 0 7px #e9cd8c30!important}
+html.sd-adrenaline-ready .sd-adrenaline-scene .sd-medallion-action .sd-medallion-label{display:block;width:100%;min-width:0;font:650 clamp(10px,1.15vw,15px)/1.2 system-ui,sans-serif!important;white-space:normal;overflow-wrap:anywhere;text-align:center}
+html.sd-adrenaline-ready .sd-adrenaline-scene .sd-medallion-action:is(:hover,[aria-expanded=true]) .sd-medallion-art{border-color:#fff1ba!important;box-shadow:0 0 16px #f1d083a0,inset 0 0 10px #e9cd8c50!important;transform:scale(1.06)}
+html.sd-adrenaline-ready .driving-header .sd-adrenaline-scene>.promo-live{position:absolute;inset:35% 4% auto;z-index:3;display:flex;justify-content:space-between;align-items:center;width:92%;max-width:none!important;min-height:0!important;margin:0!important;padding:0!important;gap:0;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;overflow:visible;pointer-events:none}
+html.sd-adrenaline-ready .sd-adrenaline-scene .promo-live .promo-art,html.sd-adrenaline-ready .sd-adrenaline-scene .promo-live .sd-cockpit-name{display:none!important}
+html.sd-adrenaline-ready .driving-header .sd-adrenaline-scene .promo-live .wheel-horn{position:relative;inset:auto;transform:none;width:clamp(55px,7.5vw,115px);height:auto;aspect-ratio:1;margin:0;pointer-events:auto}
+html.sd-adrenaline-ready .driving-header .sd-adrenaline-scene .promo-live .engine-start{position:relative;inset:auto;width:clamp(72px,12vw,185px);height:clamp(49px,7vw,108px);margin:0;pointer-events:auto}
+html.sd-adrenaline-ready .sd-adrenaline-scene .sd-scene-engine{inset:51% 44% 7% 39%}
+html.sd-adrenaline-ready .sd-adrenaline-scene .sd-scene-lights{bottom:8%;right:1.5%}
+html.sd-adrenaline-ready .sd-adrenaline-scene .sd-scene-lights svg{display:block}
+html.sd-adrenaline-ready body>main>section,html.sd-adrenaline-ready body>main>footer,html.sd-adrenaline-ready .driving-header>section{box-sizing:border-box;width:min(calc(100% - 24px),860px);max-width:860px;margin-inline:auto}
+html.sd-adrenaline-ready .driving-header .sd-education-options{background:transparent!important}
+html.sd-adrenaline-ready .driving-header #sd-course-language,html.sd-adrenaline-ready .driving-header #program-toggle{background:#101923!important;color:#ffe8bb!important;border-color:#aa9369!important}
+html.sd-adrenaline-ready :is(#sd-safety-article,#sd-radar-panel,#sd-projects-panel,#sd-blog-panel,.panel,.reward-card,.drivers-community){background:linear-gradient(150deg,#1d2733e8,#0b121de8)!important;border-color:#a58b5b!important;color:#f5e6c7!important;box-shadow:0 3px 15px #0005!important}
+html.sd-adrenaline-ready :is(#sd-safety-article,#sd-radar-panel,#sd-projects-panel,#sd-blog-panel,.panel) :is(h2,h3){color:#f6d99b}
+html.sd-adrenaline-ready :is(.tile,.reward-tile){background:linear-gradient(150deg,#293340,#0b131e)!important;border-color:#a58b5b!important;color:#f8e9c8!important}
+html.sd-adrenaline-ready .sd-instrument-rack{display:flex;position:relative;justify-content:space-between;gap:12px;width:min(calc(100% - 24px),1080px);max-width:none;margin:9px auto 0;pointer-events:none}
+html.sd-adrenaline-ready .sd-instrument-rack .sd-instrument-bank{position:relative;inset:auto;width:clamp(100px,12vw,164px);max-height:none;pointer-events:auto}
+html.sd-adrenaline-ready main:has(#home.hidden) .sd-instrument-rack,html.sd-adrenaline-ready main:has(#home[hidden]) .sd-instrument-rack{display:none}
+@media(min-width:1200px) and (min-height:560px) and (hover:hover) and (pointer:fine){
+html.sd-adrenaline-ready .sd-instrument-rack{width:calc(100% - 28px);max-width:none;height:0;margin:0}
+html.sd-adrenaline-ready .sd-instrument-rack .sd-instrument-bank{position:absolute;top:12px;width:min(180px,calc((100vw - 860px)/2 - 30px));max-height:none}
+html.sd-adrenaline-ready .sd-instrument-rack .sd-bank-left{left:0}html.sd-adrenaline-ready .sd-instrument-rack .sd-bank-right{right:0}
+}
+@media(max-width:820px){
+html.sd-adrenaline-ready .sd-adrenaline-scene{padding:7px 0 0!important;background:linear-gradient(#09101c,#132233 70%,#0a131e)!important}
+html.sd-adrenaline-ready .sd-adrenaline-scene>.sd-extra-toolbar{position:relative;inset:auto;width:calc(100% - 12px);grid-template-columns:repeat(4,minmax(0,1fr));gap:9px 3px!important;max-width:560px}
+html.sd-adrenaline-ready .sd-adrenaline-scene .sd-medallion-action .sd-medallion-art{width:clamp(43px,9vw,60px)!important;height:clamp(43px,9vw,60px)!important}
+html.sd-adrenaline-ready .sd-adrenaline-scene .sd-medallion-action .sd-medallion-label{font-size:11px!important}
+html.sd-adrenaline-ready .driving-header .sd-adrenaline-scene>.promo-live{position:relative;inset:auto;width:90%;min-height:0;margin:3px auto 0!important}
+html.sd-adrenaline-ready .driving-header .sd-adrenaline-scene .promo-live .wheel-horn{width:52px}
+html.sd-adrenaline-ready .driving-header .sd-adrenaline-scene .promo-live .engine-start{width:85px;height:51px}
+html.sd-adrenaline-ready .sd-adrenaline-scene .sd-scene-lights{width:30px;height:30px;bottom:6%;right:1%}
+html.sd-adrenaline-ready .sd-instrument-rack{width:min(calc(100% - 24px),250px);gap:8px}
+html.sd-adrenaline-ready .sd-instrument-rack .sd-instrument-bank{width:calc(50% - 4px)}
+}
+@media(prefers-reduced-motion:reduce){html.sd-adrenaline-ready .sd-adrenaline-scene .sd-medallion-action .sd-medallion-art{transform:none!important}}
 </style>
 
 </html>
