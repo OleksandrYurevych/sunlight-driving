@@ -330,7 +330,7 @@ function init(){
  function placeRacingGirls(){if(!effects)return;const mode=document.documentElement.dataset.sdBgMode;const show=scene.classList.contains("sd-ready")&&["heart","kiss","flag"].includes(mode);if(show){if(effects.parentElement!==photoCrop)photoCrop.append(effects);effects.classList.add("sd-racing-foreground");photoCrop.classList.add("sd-racing-active")}else{effects.classList.remove("sd-racing-foreground");photoCrop.classList.remove("sd-racing-active");if(effectHome.parentNode&&effects.parentNode!==effectHome.parentNode)effectHome.after(effects)}}
  function fitRacingGirls(){if(!photoCrop.classList.contains("sd-racing-active"))return;const menu=scene.querySelector(".sd-extra-toolbar"),rect=photoCrop.getBoundingClientRect();const clearance=menu?Math.max(0,menu.getBoundingClientRect().bottom-rect.top+14):0;photoCrop.style.setProperty("--sd-racing-clearance",clearance+"px")}
  window.addEventListener("sd-bg-mode-change",()=>{placeRacingGirls();fitRacingGirls()});window.addEventListener("resize",fitRacingGirls,{passive:true});if(typeof ResizeObserver==="function"){const observer=new ResizeObserver(fitRacingGirls);observer.observe(photoCrop);const nav=document.querySelector(".sd-extra-toolbar");if(nav)observer.observe(nav)}
- const brand=document.createElement("div");brand.className="sd-cockpit-name";brand.hidden=true;brand.innerHTML="SUNLIGHT DRIVING<small>SUNLIGHT EDUCATION</small>";promo.append(brand);promo.before(scene);image.addEventListener("load",()=>{scene.classList.add("sd-ready");const menu=document.querySelector(".driving-header .sd-extra-toolbar");if(menu)scene.prepend(menu);scene.insertBefore(promo,topRibbon);const wheel=document.getElementById("wheel-horn"),title=document.querySelector(".driving-header [data-sl-weather-title]");if(wheel&&title){title.append(wheel);title.classList.add("sd-title-with-wheel")}brand.hidden=true;document.documentElement.classList.add("sd-adrenaline-ready");placeRacingGirls();fitRacingGirls()},{once:true});image.src="./adrenaline-background.webp";
+ const brand=document.createElement("div");brand.className="sd-cockpit-name";brand.hidden=true;brand.innerHTML="SUNLIGHT DRIVING<small>SUNLIGHT EDUCATION</small>";promo.append(brand);promo.before(scene);image.addEventListener("load",()=>{scene.classList.add("sd-ready");const menu=document.querySelector(".driving-header .sd-extra-toolbar");if(menu)scene.prepend(menu);scene.insertBefore(promo,topRibbon);const wheel=document.getElementById("wheel-horn"),title=document.querySelector(".driving-header [data-sl-weather-title]");if(wheel&&title){title.append(wheel);title.classList.add("sd-title-with-wheel")}brand.hidden=true;const telegram=document.getElementById("sl-official-telegram");if(engine&&telegram){const holder=document.createElement("div");holder.id="sd-bottom-car";telegram.after(holder);holder.append(engine);promo.classList.add("sd-promo-controls-moved")}document.documentElement.classList.add("sd-adrenaline-ready");placeRacingGirls();fitRacingGirls()},{once:true});image.src="./adrenaline-background.webp";
  const rack=document.createElement("div");rack.className="sd-instrument-rack";rack.setAttribute("aria-hidden","true"); 
  const point=(r,a)=>[Math.sin(a*Math.PI/180)*r,-Math.cos(a*Math.PI/180)*r];
  const fmt=n=>n.toFixed(2);
@@ -559,4 +559,13 @@ new MutationObserver(mount).observe(panel,{childList:true,attributes:true,attrib
 })();
 </script>
 
+
+<style id="sd-bottom-car-v10">
+html.sd-adrenaline-ready .driving-header .sd-adrenaline-scene>.promo-live.sd-promo-controls-moved{display:none!important}
+html.sd-adrenaline-ready #sd-bottom-car{display:flex;justify-content:center;align-items:center;width:100%;margin:8px auto 2px;padding:4px 0;box-sizing:border-box}
+html.sd-adrenaline-ready #sd-bottom-car>#engine-start{display:block;position:relative;inset:auto;width:clamp(100px,18vw,230px);height:auto;min-height:0;aspect-ratio:2/1;padding:0!important;margin:0!important;border:0!important;border-radius:10px;background:transparent!important;box-shadow:none!important;overflow:visible;cursor:pointer;touch-action:manipulation}
+html.sd-adrenaline-ready #sd-bottom-car #garage-vehicle{display:block;width:100%;height:100%;max-width:100%;object-fit:contain;filter:drop-shadow(0 4px 8px #0008)}
+html.sd-adrenaline-ready #sd-bottom-car>#engine-start:hover #garage-vehicle{filter:drop-shadow(0 0 7px #c9a46577)}
+@media(max-width:480px){html.sd-adrenaline-ready #sd-bottom-car>#engine-start{width:clamp(105px,38vw,150px)}}
+</style>
 </html>
