@@ -68,6 +68,16 @@ function sdVehicleAnatomyName(){const names={"en":"Vehicle anatomy","ru":"Стр
 function sdCarBrandsName(){const names={"en":"Car brands","ru":"Марки автомобилей","uk":"Марки автомобілів","pl":"Marki samochodów","ro":"Mărci auto","de":"Automarken","fr":"Marques automobiles","es":"Marcas de automóviles","it":"Marche automobilistiche","pt":"Marcas de automóveis","nl":"Automerken","sv":"Bilmärken","no":"Bilmerker","da":"Bilmærker","fi":"Automerkit","cs":"Značky automobilů","sk":"Značky automobilov","hu":"Autómárkák","bg":"Автомобилни марки","el":"Μάρκες αυτοκινήτων","tr":"Otomobil markaları","ar":"ماركات السيارات","he":"מותגי רכב","fa":"برندهای خودرو","hy":"Ավտոմեքենաների մակնիշներ","ka":"ავტომობილის მარკები","az":"Avtomobil markaları","kk":"Автокөлік маркалары","zh":"汽车品牌","ja":"自動車ブランド","ko":"자동차 브랜드","hi":"कार ब्रांड","bn":"গাড়ির ব্র্যান্ড","ur":"گاڑیوں کے برانڈز","id":"Merek mobil","vi":"Thương hiệu ô tô","th":"ยี่ห้อรถยนต์","fil":"Mga tatak ng kotse","sw":"Chapa za magari","sr":"Marke automobila"};return names[(window.SunlightLanguage?.get?.()||document.documentElement.lang||'en').split('-')[0]]||names.en;}
 // Vehicle anatomy: exact, language-independent educational photo matches.
 const SD_VEHICLE_PHOTOS=Object.freeze({
+ 'tip104-1':["2011-01-30 Covered car in parking deck (far).jpg","Ildar Sagdejev (Specious)","by-sa/4.0"],
+ 'tip106-21':["Car universal holder for smartphones and phablets, Oude Pekela (2018) 02.jpg","Donald Trung Quoc Don","by-sa/4.0"],
+ 'tip105-10':["Car parking ticket vending machine in Copenhagen.jpg","User:heb","by-sa/3.0"],
+ 'tip104-10':["Close-up of an electric car charging station with a car plugged in.jpg","Ivan Radic","by/2.0"],
+ 'tip106-2':["Car Keys.jpg","Mpelletier1","by-sa/3.0"],
+ 'tip104-2':["Car seat belt.jpg","Santeri Viinamäki","by-sa/4.0"],
+ 'signal103-9':["Traffic Queue.jpg","DoulosBen","by/4.0"],
+ 'tip104-9':["EV Type2 Charging Cable.jpg","Pamsimhaho","zero/1.0"],
+ 'tip104-29':["Snow brush for car.jpg","Santeri Viinamäki","by-sa/4.0"],
+ 'tip105-2':["VIN - IMG 0467.JPG","Hans Haase","by-sa/3.0"],
  'wave':["Driver hand waving.jpg","Love Krittaya","public-domain"],
  'tip102-insects':["Front of car covered in dead love bugs.jpg","Whiskey5jda","by/3.0"],
  'signal103-38':["Placements groupe moto.svg","La Cigale","by-sa/3.0"],
