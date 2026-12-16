@@ -68,6 +68,13 @@ function sdVehicleAnatomyName(){const names={"en":"Vehicle anatomy","ru":"Стр
 function sdCarBrandsName(){const names={"en":"Car brands","ru":"Марки автомобилей","uk":"Марки автомобілів","pl":"Marki samochodów","ro":"Mărci auto","de":"Automarken","fr":"Marques automobiles","es":"Marcas de automóviles","it":"Marche automobilistiche","pt":"Marcas de automóveis","nl":"Automerken","sv":"Bilmärken","no":"Bilmerker","da":"Bilmærker","fi":"Automerkit","cs":"Značky automobilů","sk":"Značky automobilov","hu":"Autómárkák","bg":"Автомобилни марки","el":"Μάρκες αυτοκινήτων","tr":"Otomobil markaları","ar":"ماركات السيارات","he":"מותגי רכב","fa":"برندهای خودرو","hy":"Ավտոմեքենաների մակնիշներ","ka":"ავტომობილის მარკები","az":"Avtomobil markaları","kk":"Автокөлік маркалары","zh":"汽车品牌","ja":"自動車ブランド","ko":"자동차 브랜드","hi":"कार ब्रांड","bn":"গাড়ির ব্র্যান্ড","ur":"گاڑیوں کے برانڈز","id":"Merek mobil","vi":"Thương hiệu ô tô","th":"ยี่ห้อรถยนต์","fil":"Mga tatak ng kotse","sw":"Chapa za magari","sr":"Marke automobila"};return names[(window.SunlightLanguage?.get?.()||document.documentElement.lang||'en').split('-')[0]]||names.en;}
 // Vehicle anatomy: exact, language-independent educational photo matches.
 const SD_VEHICLE_PHOTOS=Object.freeze({
+ 'lock':["Ice on frozen car door - This photo has been released into the public domain. There are no copyrights you can use and modify this photo without asking, and without attribution.JPG","Kiwiev","zero/1.0"],
+ 'tip102-clothseat':["2020 Toyota Yaris 1.5 G 19.jpg","Bindydad123","by-sa/4.0"],
+ 'tip102-petfur':["Dog inside a car.jpg","www.Pixel.la Free Stock Photos","zero/1.0"],
+ 'tip102-storage':["Tire storage.jpg","Bavow","by-sa/4.0"],
+ 'tip101-parkingnote':["Interior view of The Brook Multi-Storey Car Park showing parking level and signage.jpg","OathOn","by-sa/4.0"],
+ 'tip102-shampoo':["Car wash specialist.jpg","Blackgirlmighty","zero/1.0"],
+ 'signal103-44':["Peleliu promotes rider safety 140520-N-HU377-063.jpg","Dustin Knight / U.S. Navy","public-domain"],
  'signal103-4':["Brake lights.jpg","Harrikkamies","public-domain"],
  'signal103-5':["Reversing Lamps.jpg","Ehsnils","by-sa/3.0"],
  'signal103-7':["Car blinker.gif","TEy at Japanese Wikipedia","by-sa/3.0"],
