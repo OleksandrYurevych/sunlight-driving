@@ -68,6 +68,14 @@ function sdVehicleAnatomyName(){const names={"en":"Vehicle anatomy","ru":"Стр
 function sdCarBrandsName(){const names={"en":"Car brands","ru":"Марки автомобилей","uk":"Марки автомобілів","pl":"Marki samochodów","ro":"Mărci auto","de":"Automarken","fr":"Marques automobiles","es":"Marcas de automóviles","it":"Marche automobilistiche","pt":"Marcas de automóveis","nl":"Automerken","sv":"Bilmärken","no":"Bilmerker","da":"Bilmærker","fi":"Automerkit","cs":"Značky automobilů","sk":"Značky automobilov","hu":"Autómárkák","bg":"Автомобилни марки","el":"Μάρκες αυτοκινήτων","tr":"Otomobil markaları","ar":"ماركات السيارات","he":"מותגי רכב","fa":"برندهای خودرو","hy":"Ավտոմեքենաների մակնիշներ","ka":"ავტომობილის მარკები","az":"Avtomobil markaları","kk":"Автокөлік маркалары","zh":"汽车品牌","ja":"自動車ブランド","ko":"자동차 브랜드","hi":"कार ब्रांड","bn":"গাড়ির ব্র্যান্ড","ur":"گاڑیوں کے برانڈز","id":"Merek mobil","vi":"Thương hiệu ô tô","th":"ยี่ห้อรถยนต์","fil":"Mga tatak ng kotse","sw":"Chapa za magari","sr":"Marke automobila"};return names[(window.SunlightLanguage?.get?.()||document.documentElement.lang||'en').split('-')[0]]||names.en;}
 // Vehicle anatomy: exact, language-independent educational photo matches.
 const SD_VEHICLE_PHOTOS=Object.freeze({
+ 'cover':["Frost on car windshield.jpg","Kotivalo","by-sa/3.0"],
+ 'tip101-leather':["Car front seats.jpg","Gmail56789","by-sa/4.0"],
+ 'tip101-trunk':["A Neatly Packed Car Boot for Holiday.jpg","Familydestinationsguide.com Images","by/2.0"],
+ 'tip101-shade':["Musu Tree shades a Car.jpg","Abbie David","by-sa/4.0"],
+ 'tip102-brushwheel':["Car Washer Cleaning Tires.jpg","Johnnybam","by-sa/4.0"],
+ 'tip102-prewash':["A woman is using a pressure washer to clean a car in an outdoor car wash.jpg","Nenad Stojković / Shixart1985","by/2.0"],
+ 'tip101-washshade':["A car is being detailed with high-pressure water spray at a car wash location. The weather is rainy, creating a wet environment that enhances the washing process.jpg","Nenad Stojković / Shixart1985","by/2.0"],
+ 'tip101-screens':["OSMAnd map on the screen of the infotainment system of an Opel car-110954367.jpg","© Raimond Spekking","by-sa/4.0"],
  'washer':["Man pouring windshield washer fluid.jpg","Hamedog","by-sa/3.0"],
  'clean':["Dynamic Car Vac.jpg","MichaelCousins1","by-sa/4.0"],
  'tip101-microfiber':["Folded microfiber cloth.jpg","Corn cheese","by-sa/4.0"],
