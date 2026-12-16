@@ -68,6 +68,18 @@ function sdVehicleAnatomyName(){const names={"en":"Vehicle anatomy","ru":"Стр
 function sdCarBrandsName(){const names={"en":"Car brands","ru":"Марки автомобилей","uk":"Марки автомобілів","pl":"Marki samochodów","ro":"Mărci auto","de":"Automarken","fr":"Marques automobiles","es":"Marcas de automóviles","it":"Marche automobilistiche","pt":"Marcas de automóveis","nl":"Automerken","sv":"Bilmärken","no":"Bilmerker","da":"Bilmærker","fi":"Automerkit","cs":"Značky automobilů","sk":"Značky automobilov","hu":"Autómárkák","bg":"Автомобилни марки","el":"Μάρκες αυτοκινήτων","tr":"Otomobil markaları","ar":"ماركات السيارات","he":"מותגי רכב","fa":"برندهای خودرو","hy":"Ավտոմեքենաների մակնիշներ","ka":"ავტომობილის მარკები","az":"Avtomobil markaları","kk":"Автокөлік маркалары","zh":"汽车品牌","ja":"自動車ブランド","ko":"자동차 브랜드","hi":"कार ब्रांड","bn":"গাড়ির ব্র্যান্ড","ur":"گاڑیوں کے برانڈز","id":"Merek mobil","vi":"Thương hiệu ô tô","th":"ยี่ห้อรถยนต์","fil":"Mga tatak ng kotse","sw":"Chapa za magari","sr":"Marke automobila"};return names[(window.SunlightLanguage?.get?.()||document.documentElement.lang||'en').split('-')[0]]||names.en;}
 // Vehicle anatomy: exact, language-independent educational photo matches.
 const SD_VEHICLE_PHOTOS=Object.freeze({
+ 'tip104-21':["Установка антигравийной пленки на капот.jpg","Dmitry757","by-sa/4.0"],
+ 'tip104-22':["Polestar 1 in matte gold dllu.jpg","Dllu","by-sa/4.0"],
+ 'tip106-26':["Alcantara giallo dettaglio.jpg","Antonella Palombizio","by-sa/4.0"],
+ 'tip106-18':["PG Damsterdiep parkeerbon (2019) 01.jpg","Donald Trung Quoc Don (徵國單)","by-sa/4.0"],
+ 'tip106-41':["BMW i3 charging CRI 11 2021 2068.jpg","Mariordo (Mario Roberto Durán Ortiz)","by-sa/4.0"],
+ 'tip106-9':["Close view of worn tire showing tread patterns and dirt in a garage setting.jpg","Nenad Stojković / Shixart1985","by/2.0"],
+ 'tip106-38':["Damage to a silver car caused by an accident while parked in a garage.jpg","Shixart1985","by/2.0"],
+ 'tip106-5':["Old car raised on car lift for diagnostics in workshop.jpg","Nenad Stojković / Shixart1985","by/2.0"],
+ 'tip106-37':["Car repair in an auto shop with tools and equipment present on the floor and a partially disassembled vehicle on a lift.jpg","Shixart1985","by/2.0"],
+ 'signal103-48':["Left hand traffic vs right hand traffic.jpg","49206c696b6520747261696e73","by-sa/4.0"],
+ 'tip106-44':["Cargador vehiculo electrico.jpg","Rabbitweb","by-sa/4.0"],
+ 'tip106-43':["Person charging an electric vehicle at a charging station on a busy street.jpg","Nenad Stojković / Shixart1985","by/2.0"],
  'tip104-4':["Car windshield wiper displayed.jpg","Nenad Stojković / Shixart1985","by/2.0"],
  'tip104-8':["Rolled-rubber-car-boot-liners.jpg","Keystones","by-sa/3.0"],
  'tip104-15':["Car's trip meter.jpg","Santeri Viinamäki","by-sa/4.0"],
