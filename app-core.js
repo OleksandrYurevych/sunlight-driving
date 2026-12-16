@@ -68,6 +68,22 @@ function sdVehicleAnatomyName(){const names={"en":"Vehicle anatomy","ru":"Стр
 function sdCarBrandsName(){const names={"en":"Car brands","ru":"Марки автомобилей","uk":"Марки автомобілів","pl":"Marki samochodów","ro":"Mărci auto","de":"Automarken","fr":"Marques automobiles","es":"Marcas de automóviles","it":"Marche automobilistiche","pt":"Marcas de automóveis","nl":"Automerken","sv":"Bilmärken","no":"Bilmerker","da":"Bilmærker","fi":"Automerkit","cs":"Značky automobilů","sk":"Značky automobilov","hu":"Autómárkák","bg":"Автомобилни марки","el":"Μάρκες αυτοκινήτων","tr":"Otomobil markaları","ar":"ماركات السيارات","he":"מותגי רכב","fa":"برندهای خودرو","hy":"Ավտոմեքենաների մակնիշներ","ka":"ავტომობილის მარკები","az":"Avtomobil markaları","kk":"Автокөлік маркалары","zh":"汽车品牌","ja":"自動車ブランド","ko":"자동차 브랜드","hi":"कार ब्रांड","bn":"গাড়ির ব্র্যান্ড","ur":"گاڑیوں کے برانڈز","id":"Merek mobil","vi":"Thương hiệu ô tô","th":"ยี่ห้อรถยนต์","fil":"Mga tatak ng kotse","sw":"Chapa za magari","sr":"Marke automobila"};return names[(window.SunlightLanguage?.get?.()||document.documentElement.lang||'en').split('-')[0]]||names.en;}
 // Vehicle anatomy: exact, language-independent educational photo matches.
 const SD_VEHICLE_PHOTOS=Object.freeze({
+ 'part-0-0':["18XER engine block.jpg","VX1NG","by-sa/4.0"],
+ 'part-0-1':["1DK disassembled 12.jpg","Савин Игорь Игоревич","by-sa/3.0"],
+ 'part-0-2':["Internal combustion engine pistons of partial cross-sectional view.jpg","Mj-bird","by-sa/3.0"],
+ 'part-0-4':["Connecting rod of an engine.jpg","Seedlesslime","by-sa/4.0"],
+ 'part-0-5':["1DK disassembled 02.jpg","Савин Игорь Игоревич","by-sa/3.0"],
+ 'part-0-6':["XK engine camshafts-2824.jpg","HReuter","by-sa/4.0"],
+ 'part-0-8':["Toothed rubber timing belt.jpg","Logansenf","by-sa/4.0"],
+ 'part-1-1':["Opel Blazer 1996 Fuel Pump.jpg","Sutanandika","by-sa/3.0"],
+ 'part-1-3':["Changing a fuel injector while performing maintenance on a car engine.jpg","Shixart1985 / Nenad Stojković","by/2.0"],
+ 'part-1-4':["Air filter for Toyota 1KR-FE.jpg","Ilya Plekhanov","by-sa/3.0"],
+ 'part-1-7':["Engine spark plugs.jpg","Brassmonger","by-sa/4.0"],
+ 'part-1-10':["Turbocharger-1-.jpg","Bobbobson","by/3.0"],
+ 'part-2-3':["Radiatore.jpg","A7N8X","by-sa/3.0"],
+ 'part-2-4':["Replacement Thermostat.jpg","Hoikka1","by-sa/3.0"],
+ 'part-4-0':["Clutch disc 1.jpg","Amuzujoe","by-sa/4.0"],
+ 'part-7-5':["Brake pads.JPG","Amm105","by-sa/3.0"],
  'part-8-0':['Starterbatterie 12 V 50 AH.JPG','4028mdk09','by-sa/3.0'],
  'part-4-2':['Automatic transmission cut.jpg','Silverxxx','by-sa/3.0'],
  'part-5-1':['Close-up of a car mechanic holding a shock absorber.jpg','Shixart1985 / Nenad Stojković','by/2.0'],
@@ -82,7 +98,7 @@ function sdVehiclePhotoURL(file,width){return 'https://commons.wikimedia.org/wik
 function sdVehiclePhotoPage(file){return 'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(file.replace(/ /g,'_'));}
 function sdVehiclePhotoCredit(data){const c=document.createElement('figcaption');c.style.cssText='font-size:11px;line-height:1.4;text-align:center;overflow-wrap:anywhere;opacity:.85;margin-top:5px';const link=document.createElement('a');link.href=sdVehiclePhotoPage(data[0]);link.target='_blank';link.rel='noopener noreferrer';link.textContent=data[1]+' · Wikimedia Commons';const lic=document.createElement('a');lic.href='https://creativecommons.org/'+(data[2].startsWith('zero/')?'publicdomain/':'licenses/')+data[2]+'/';lic.target='_blank';lic.rel='noopener noreferrer';lic.textContent=data[2].startsWith('zero/')?'CC0 1.0':'CC '+data[2].replace('/',' ').toUpperCase();c.append(link,document.createTextNode(' · '),lic);return c;}
 function sdVehiclePhotoFigure(data,title){const fig=document.createElement('figure');fig.style.cssText='margin:8px auto 14px;width:100%;max-width:740px;min-width:0';const a=document.createElement('a');a.href=sdVehiclePhotoPage(data[0]);a.target='_blank';a.rel='noopener noreferrer';a.style.cssText='display:block';const img=document.createElement('img');img.alt=title;img.decoding='async';img.loading='lazy';img.referrerPolicy='no-referrer';img.style.cssText='display:block;width:100%;max-height:500px;object-fit:contain;border-radius:10px;background:#101720;border:1px solid #8b7653;box-sizing:border-box';img.addEventListener('error',()=>fig.remove(),{once:true});img.src=sdVehiclePhotoURL(data[0],960);a.append(img);fig.append(a,sdVehiclePhotoCredit(data));return fig;}
-function sdVehiclePhotoThumb(thumb,data){if(!thumb||!data)return;const img=document.createElement('img');img.alt='';img.loading='eager';img.decoding='async';img.referrerPolicy='no-referrer';img.style.cssText='width:100%;height:100%;object-fit:contain;border-radius:5px;display:block';img.addEventListener('load',()=>thumb.replaceChildren(img),{once:true});img.src=sdVehiclePhotoURL(data[0],160);}
+function sdVehiclePhotoThumb(thumb,data){if(!thumb||!data)return;const img=document.createElement('img');img.alt='';img.loading='lazy';img.decoding='async';img.referrerPolicy='no-referrer';thumb.style.position='relative';img.style.cssText='position:absolute;inset:0;width:100%;height:100%;object-fit:contain;border-radius:5px;opacity:0;pointer-events:none';img.addEventListener('load',()=>{thumb.replaceChildren(img);img.style.opacity='1';},{once:true});img.addEventListener('error',()=>img.remove(),{once:true});thumb.append(img);img.src=sdVehiclePhotoURL(data[0],160);}
 function renderFlatVehicleCatalogue(root){
  const art=window.SunlightRewardArt;
  const entries=REWARD_ITEMS.filter(r=>r[1]!=='brands').map(r=>({id:r[0],title:r[2],body:r[4],source:r[5],art:art?.rewardKey(r[0])}));
