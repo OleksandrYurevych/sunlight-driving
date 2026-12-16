@@ -68,6 +68,27 @@ function sdVehicleAnatomyName(){const names={"en":"Vehicle anatomy","ru":"Стр
 function sdCarBrandsName(){const names={"en":"Car brands","ru":"Марки автомобилей","uk":"Марки автомобілів","pl":"Marki samochodów","ro":"Mărci auto","de":"Automarken","fr":"Marques automobiles","es":"Marcas de automóviles","it":"Marche automobilistiche","pt":"Marcas de automóveis","nl":"Automerken","sv":"Bilmärken","no":"Bilmerker","da":"Bilmærker","fi":"Automerkit","cs":"Značky automobilů","sk":"Značky automobilov","hu":"Autómárkák","bg":"Автомобилни марки","el":"Μάρκες αυτοκινήτων","tr":"Otomobil markaları","ar":"ماركات السيارات","he":"מותגי רכב","fa":"برندهای خودرو","hy":"Ավտոմեքենաների մակնիշներ","ka":"ავტომობილის მარკები","az":"Avtomobil markaları","kk":"Автокөлік маркалары","zh":"汽车品牌","ja":"自動車ブランド","ko":"자동차 브랜드","hi":"कार ब्रांड","bn":"গাড়ির ব্র্যান্ড","ur":"گاڑیوں کے برانڈز","id":"Merek mobil","vi":"Thương hiệu ô tô","th":"ยี่ห้อรถยนต์","fil":"Mga tatak ng kotse","sw":"Chapa za magari","sr":"Marke automobila"};return names[(window.SunlightLanguage?.get?.()||document.documentElement.lang||'en').split('-')[0]]||names.en;}
 // Vehicle anatomy: exact, language-independent educational photo matches.
 const SD_VEHICLE_PHOTOS=Object.freeze({
+ 'part-0-3':["Piston with rings.jpg","Anoopfrancis","by-sa/4.0"],
+ 'part-0-9':["Zweimassenschwungrad und kupplung aufgeschnitten.jpg","Cschirp","by-sa/3.0"],
+ 'part-0-10':["Head gasket on block.jpg","Lewis Collard","attribution"],
+ 'part-0-11':["Motor Mount.JPG","Dhesley1519","by-sa/3.0"],
+ 'part-1-0':["Automobile Fuel tank cutaway.JPG","Cschirp","by-sa/3.0"],
+ 'part-1-2':["Car fuel pre-filter.jpg","Shixart1985","by/2.0"],
+ 'part-1-5':["Car engine part shows details of throttle body and surrounding components during a repair in a garage.jpg","Shixart1985","by/2.0"],
+ 'part-1-6':["Clogged EGR Valve Intake manifold.jpg","Moosealope","by/2.0"],
+ 'part-1-8':["Ignition coil.jpg","aresauburn™","by-sa/2.0"],
+ 'part-1-9':["Glow plug.JPG","Donar Reiskoffer","by/3.0"],
+ 'part-2-5':["Automotive coolant pump 6C1Q-8K500-AF - opened-3867.jpg","Raimond Spekking","by-sa/4.0"],
+ 'part-2-6':["Car cooling fan removed from a vehicle in a workshop during repair work.jpg","Nenad Stojković / Shixart1985","by/2.0"],
+ 'part-3-0':["Exhaust manifold.jpg","Zircotec","attribution"],
+ 'part-3-1':["Catalytic converter 20230510.jpg","Santeri Viinamäki","by-sa/4.0"],
+ 'part-4-1':["Manual synchronized gearbox.jpg","Oldřich Lebeda","by-sa/3.0"],
+ 'part-4-3':["Bauma 2007 ZF Drehmomentwandler.jpg","Aconcagua","by-sa/3.0"],
+ 'part-4-5':["Differential Gear Box Model.jpg","Felixaraj","by-sa/4.0"],
+ 'part-4-7':["Cv joint large.png","Anrp","by/2.5"],
+ 'part-5-0':["Federbein.JPG","Bukk","public-domain"],
+ 'part-5-3':["VW suspension and steering (8716611295).jpg","Phil Parker","by/2.0"],
+ 'part-12-2':["Renault Laguna 01 airbag by-dpc.jpg","David Pérez (DPC)","by-sa/4.0"],
  'part-0-0':["18XER engine block.jpg","VX1NG","by-sa/4.0"],
  'part-0-1':["1DK disassembled 12.jpg","Савин Игорь Игоревич","by-sa/3.0"],
  'part-0-2':["Internal combustion engine pistons of partial cross-sectional view.jpg","Mj-bird","by-sa/3.0"],
@@ -96,7 +117,7 @@ const SD_VEHICLE_PHOTOS=Object.freeze({
 const SD_HAZARD_PHOTO=['Hazard warning flasher button.jpg','Santeri Viinamäki','by-sa/4.0'];
 function sdVehiclePhotoURL(file,width){return 'https://commons.wikimedia.org/wiki/Special:FilePath/'+encodeURIComponent(file.replace(/ /g,'_'))+'?width='+width;}
 function sdVehiclePhotoPage(file){return 'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(file.replace(/ /g,'_'));}
-function sdVehiclePhotoCredit(data){const c=document.createElement('figcaption');c.style.cssText='font-size:11px;line-height:1.4;text-align:center;overflow-wrap:anywhere;opacity:.85;margin-top:5px';const link=document.createElement('a');link.href=sdVehiclePhotoPage(data[0]);link.target='_blank';link.rel='noopener noreferrer';link.textContent=data[1]+' · Wikimedia Commons';const lic=document.createElement('a');lic.href='https://creativecommons.org/'+(data[2].startsWith('zero/')?'publicdomain/':'licenses/')+data[2]+'/';lic.target='_blank';lic.rel='noopener noreferrer';lic.textContent=data[2].startsWith('zero/')?'CC0 1.0':'CC '+data[2].replace('/',' ').toUpperCase();c.append(link,document.createTextNode(' · '),lic);return c;}
+function sdVehiclePhotoCredit(data){const c=document.createElement('figcaption');c.style.cssText='font-size:11px;line-height:1.4;text-align:center;overflow-wrap:anywhere;opacity:.85;margin-top:5px';const link=document.createElement('a');link.href=sdVehiclePhotoPage(data[0]);link.target='_blank';link.rel='noopener noreferrer';link.textContent=data[1]+' · Wikimedia Commons';const lic=document.createElement('a');lic.href=['attribution','public-domain'].includes(data[2])?sdVehiclePhotoPage(data[0]):'https://creativecommons.org/'+(data[2].startsWith('zero/')?'publicdomain/':'licenses/')+data[2]+'/';lic.target='_blank';lic.rel='noopener noreferrer';lic.textContent=data[2]==='attribution'?'Attribution required':data[2]==='public-domain'?'Public domain':data[2].startsWith('zero/')?'CC0 1.0':'CC '+data[2].replace('/',' ').toUpperCase();c.append(link,document.createTextNode(' · '),lic);return c;}
 function sdVehiclePhotoFigure(data,title){const fig=document.createElement('figure');fig.style.cssText='margin:8px auto 14px;width:100%;max-width:740px;min-width:0';const a=document.createElement('a');a.href=sdVehiclePhotoPage(data[0]);a.target='_blank';a.rel='noopener noreferrer';a.style.cssText='display:block';const img=document.createElement('img');img.alt=title;img.decoding='async';img.loading='lazy';img.referrerPolicy='no-referrer';img.style.cssText='display:block;width:100%;max-height:500px;object-fit:contain;border-radius:10px;background:#101720;border:1px solid #8b7653;box-sizing:border-box';img.addEventListener('error',()=>fig.remove(),{once:true});img.src=sdVehiclePhotoURL(data[0],960);a.append(img);fig.append(a,sdVehiclePhotoCredit(data));return fig;}
 function sdVehiclePhotoThumb(thumb,data){if(!thumb||!data)return;const img=document.createElement('img');img.alt='';img.loading='lazy';img.decoding='async';img.referrerPolicy='no-referrer';thumb.style.position='relative';img.style.cssText='position:absolute;inset:0;width:100%;height:100%;object-fit:contain;border-radius:5px;opacity:0;pointer-events:none';img.addEventListener('load',()=>{thumb.replaceChildren(img);img.style.opacity='1';},{once:true});img.addEventListener('error',()=>img.remove(),{once:true});thumb.append(img);img.src=sdVehiclePhotoURL(data[0],160);}
 function renderFlatVehicleCatalogue(root){
