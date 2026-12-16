@@ -68,6 +68,20 @@ function sdVehicleAnatomyName(){const names={"en":"Vehicle anatomy","ru":"Стр
 function sdCarBrandsName(){const names={"en":"Car brands","ru":"Марки автомобилей","uk":"Марки автомобілів","pl":"Marki samochodów","ro":"Mărci auto","de":"Automarken","fr":"Marques automobiles","es":"Marcas de automóviles","it":"Marche automobilistiche","pt":"Marcas de automóveis","nl":"Automerken","sv":"Bilmärken","no":"Bilmerker","da":"Bilmærker","fi":"Automerkit","cs":"Značky automobilů","sk":"Značky automobilov","hu":"Autómárkák","bg":"Автомобилни марки","el":"Μάρκες αυτοκινήτων","tr":"Otomobil markaları","ar":"ماركات السيارات","he":"מותגי רכב","fa":"برندهای خودرو","hy":"Ավտոմեքենաների մակնիշներ","ka":"ავტომობილის მარკები","az":"Avtomobil markaları","kk":"Автокөлік маркалары","zh":"汽车品牌","ja":"自動車ブランド","ko":"자동차 브랜드","hi":"कार ब्रांड","bn":"গাড়ির ব্র্যান্ড","ur":"گاڑیوں کے برانڈز","id":"Merek mobil","vi":"Thương hiệu ô tô","th":"ยี่ห้อรถยนต์","fil":"Mga tatak ng kotse","sw":"Chapa za magari","sr":"Marke automobila"};return names[(window.SunlightLanguage?.get?.()||document.documentElement.lang||'en').split('-')[0]]||names.en;}
 // Vehicle anatomy: exact, language-independent educational photo matches.
 const SD_VEHICLE_PHOTOS=Object.freeze({
+ 'part-0-7':["Bent Valves.jpg","Andrew Fogg","by/2.0"],
+ 'part-2-2':["Oil pan.jpg","Suazar2024","by-sa/4.0"],
+ 'part-2-7':["Caterham Roadsport building - 058 - Coolant expansion tank, oil breather catch tank and radiator - Flickr - exfordy.jpg","Brian Snelson","by/2.0"],
+ 'part-5-2':["Suspension.jpg","Sonett72 / MH","public-domain"],
+ 'part-5-9':["Red Volvo S40 car alloy wheel.jpg","Santeri Viinamäki","by-sa/4.0"],
+ 'part-7-9':["Pomiar prędkości.png","AgataOst","by-sa/4.0"],
+ 'part-8-7':["Bosch Mass Air Flow Sensor location in the engine bay (Opel Antara 2.0 CDTI).jpg","Antonín Ryska","by-sa/4.0"],
+ 'part-8-10':["Car headlamp.JPG","Prabhupuducherry","by-sa/3.0"],
+ 'part-9-5':["Windshield with wipers.jpg","Campani and derivative author (see source)","by-sa/3.0"],
+ 'part-9-6':["Car windshield wiper displayed.jpg","Shixart1985 / Nenad Stojković","by/2.0"],
+ 'part-9-7':["Car seat.JPG","Mkamara9540","by-sa/4.0"],
+ 'part-10-0':["Wankel-Airco.jpg","HDP","by-sa/2.5"],
+ 'part-10-1':["Radiatori auto e climatizzatore.jpg","A7N8X","by-sa/4.0"],
+ 'part-12-0':["Car seat belt.jpg","Santeri Viinamäki","by-sa/4.0"],
  'part-1-11':["Turbo Intercooler.jpg","Johannes740","by-sa/3.0"],
  'part-2-0':["7M-GTE oil pump.jpg","Neodarkshadow","by-sa/3.0"],
  'part-3-2':["Lambda sond till volvo240 etc.jpg","Martin Olsson (Mnemo)","by-sa/3.0"],
