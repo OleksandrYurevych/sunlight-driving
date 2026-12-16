@@ -68,6 +68,12 @@ function sdVehicleAnatomyName(){const names={"en":"Vehicle anatomy","ru":"Стр
 function sdCarBrandsName(){const names={"en":"Car brands","ru":"Марки автомобилей","uk":"Марки автомобілів","pl":"Marki samochodów","ro":"Mărci auto","de":"Automarken","fr":"Marques automobiles","es":"Marcas de automóviles","it":"Marche automobilistiche","pt":"Marcas de automóveis","nl":"Automerken","sv":"Bilmärken","no":"Bilmerker","da":"Bilmærker","fi":"Automerkit","cs":"Značky automobilů","sk":"Značky automobilov","hu":"Autómárkák","bg":"Автомобилни марки","el":"Μάρκες αυτοκινήτων","tr":"Otomobil markaları","ar":"ماركات السيارات","he":"מותגי רכב","fa":"برندهای خودرو","hy":"Ավտոմեքենաների մակնիշներ","ka":"ავტომობილის მარკები","az":"Avtomobil markaları","kk":"Автокөлік маркалары","zh":"汽车品牌","ja":"自動車ブランド","ko":"자동차 브랜드","hi":"कार ब्रांड","bn":"গাড়ির ব্র্যান্ড","ur":"گاڑیوں کے برانڈز","id":"Merek mobil","vi":"Thương hiệu ô tô","th":"ยี่ห้อรถยนต์","fil":"Mga tatak ng kotse","sw":"Chapa za magari","sr":"Marke automobila"};return names[(window.SunlightLanguage?.get?.()||document.documentElement.lang||'en').split('-')[0]]||names.en;}
 // Vehicle anatomy: exact, language-independent educational photo matches.
 const SD_VEHICLE_PHOTOS=Object.freeze({
+ 'signal103-43':["Hampshire Police officer directing traffic through Newport High Street.JPG","Editor5807","by/3.0"],
+ 'signal103-36':["USAG Rheinland-Pfalz community refresh their safety skills with fall motorcycle safety ride (9962264).jpg","Jeff McCain / U.S. Army","public-domain"],
+ 'signal103-33':["Trucks parking.jpg","Mrbobax","by-sa/4.0"],
+ 'signal103-32':["Truck backs up to loading dock (42111562102).jpg","Eric Fischer","by/2.0"],
+ 'signal103-40':["Filling fuel at the fuel station.jpg","DaSupremo","by-sa/4.0"],
+ 'signal103-47':["Palanca Grenzübergang MD-UKR 20230316 111019cr.jpg","Zenwort","by-sa/4.0"],
  'part-10-5':["M21i engine bay original parts.jpg","DL24","zero/1.0",[54.37499999999999,0.20833333333333334,13.515625,13.333333333333334]],
  'tip102-chrome':["Chromed car parts.jpg","kitmasterbloke","by/2.0"],
  'signal103-14':["Hella Supertones 85115 horns front.jpeg","Zuzu","by-sa/3.0"],
