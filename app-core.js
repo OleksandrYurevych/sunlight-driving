@@ -68,6 +68,13 @@ function sdVehicleAnatomyName(){const names={"en":"Vehicle anatomy","ru":"Стр
 function sdCarBrandsName(){const names={"en":"Car brands","ru":"Марки автомобилей","uk":"Марки автомобілів","pl":"Marki samochodów","ro":"Mărci auto","de":"Automarken","fr":"Marques automobiles","es":"Marcas de automóviles","it":"Marche automobilistiche","pt":"Marcas de automóveis","nl":"Automerken","sv":"Bilmärken","no":"Bilmerker","da":"Bilmærker","fi":"Automerkit","cs":"Značky automobilů","sk":"Značky automobilov","hu":"Autómárkák","bg":"Автомобилни марки","el":"Μάρκες αυτοκινήτων","tr":"Otomobil markaları","ar":"ماركات السيارات","he":"מותגי רכב","fa":"برندهای خودرو","hy":"Ավտոմեքենաների մակնիշներ","ka":"ავტომობილის მარკები","az":"Avtomobil markaları","kk":"Автокөлік маркалары","zh":"汽车品牌","ja":"自動車ブランド","ko":"자동차 브랜드","hi":"कार ब्रांड","bn":"গাড়ির ব্র্যান্ড","ur":"گاڑیوں کے برانڈز","id":"Merek mobil","vi":"Thương hiệu ô tô","th":"ยี่ห้อรถยนต์","fil":"Mga tatak ng kotse","sw":"Chapa za magari","sr":"Marke automobila"};return names[(window.SunlightLanguage?.get?.()||document.documentElement.lang||'en').split('-')[0]]||names.en;}
 // Vehicle anatomy: exact, language-independent educational photo matches.
 const SD_VEHICLE_PHOTOS=Object.freeze({
+ 'paint':["Close view of rusty car hinge with peeling paint at an outdoor location.jpg","Nenad Stojković / Shixart1985","by/2.0"],
+ 'signal103-1':["Scheme of high beam headlights.svg","Mercury","zero/1.0"],
+ 'signal103-13':["Ambulance with lights flashing at night.jpg","Kurt Kaiser","zero/1.0"],
+ 'signal103-24':["JugendstilBikes BicycleHandSignals Left.svg","JugendstilBikes","by-sa/4.0"],
+ 'signal103-29':["Precision Turning.jpg","Can Pac Swire","by-sa/2.0"],
+ 'signal103-30':["2007-12-06 Hand-held citizens' band (CB) radio.jpg","Gophi","by-sa/4.0"],
+ 'flash':["Autoscheinwerfer beleuchtet Straße bei Nacht.jpg","Almanta","by-sa/4.0"],
  'lock':["Ice on frozen car door - This photo has been released into the public domain. There are no copyrights you can use and modify this photo without asking, and without attribution.JPG","Kiwiev","zero/1.0"],
  'tip102-clothseat':["2020 Toyota Yaris 1.5 G 19.jpg","Bindydad123","by-sa/4.0"],
  'tip102-petfur':["Dog inside a car.jpg","www.Pixel.la Free Stock Photos","zero/1.0"],
