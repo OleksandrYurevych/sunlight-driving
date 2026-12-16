@@ -68,6 +68,22 @@ function sdVehicleAnatomyName(){const names={"en":"Vehicle anatomy","ru":"Стр
 function sdCarBrandsName(){const names={"en":"Car brands","ru":"Марки автомобилей","uk":"Марки автомобілів","pl":"Marki samochodów","ro":"Mărci auto","de":"Automarken","fr":"Marques automobiles","es":"Marcas de automóviles","it":"Marche automobilistiche","pt":"Marcas de automóveis","nl":"Automerken","sv":"Bilmärken","no":"Bilmerker","da":"Bilmærker","fi":"Automerkit","cs":"Značky automobilů","sk":"Značky automobilov","hu":"Autómárkák","bg":"Автомобилни марки","el":"Μάρκες αυτοκινήτων","tr":"Otomobil markaları","ar":"ماركات السيارات","he":"מותגי רכב","fa":"برندهای خودرو","hy":"Ավտոմեքենաների մակնիշներ","ka":"ავტომობილის მარკები","az":"Avtomobil markaları","kk":"Автокөлік маркалары","zh":"汽车品牌","ja":"自動車ブランド","ko":"자동차 브랜드","hi":"कार ब्रांड","bn":"গাড়ির ব্র্যান্ড","ur":"گاڑیوں کے برانڈز","id":"Merek mobil","vi":"Thương hiệu ô tô","th":"ยี่ห้อรถยนต์","fil":"Mga tatak ng kotse","sw":"Chapa za magari","sr":"Marke automobila"};return names[(window.SunlightLanguage?.get?.()||document.documentElement.lang||'en').split('-')[0]]||names.en;}
 // Vehicle anatomy: exact, language-independent educational photo matches.
 const SD_VEHICLE_PHOTOS=Object.freeze({
+ 'part-3-6':["Diesel technology - SCR.svg","Cjp24","by-sa/4.0"],
+ 'part-4-8':["Схеми півосей.png","Olexos","by-sa/4.0"],
+ 'part-5-7':["Axle bearings.jpg","Leeyo007","by-sa/4.0"],
+ 'part-6-5':["Электроусилитель рулевого управления автомобиля Suzuki Wagon R.jpg","Andshel","by-sa/4.0"],
+ 'part-6-6':["Jeep 2.5 liter 4-cylinder engine chromed h.jpg","CZmarlin","public-domain"],
+ 'part-7-0':["Car pedals 20180814.jpg","Santeri Viinamäki","by-sa/4.0"],
+ 'part-9-2':["VectraFrontSubframeBMuseum.JPG","Simon Speed","public-domain"],
+ 'part-9-3':["Car body with rear bumper.jpg","S-Themis","by-sa/4.0"],
+ 'part-9-4':["Bonnet raised Saab 9-5.JPG","Ballista","by-sa/3.0"],
+ 'part-10-3':["HeaterCore1.jpg","Curtman","by-sa/3.0"],
+ 'part-11-3':["InnoTeg.png","H fiyouz","by-sa/4.0"],
+ 'part-11-4':["Aisin Xin1 Electric Drive Unit.jpg","TTTNIS","zero/1.0"],
+ 'part-11-5':["DC-DC converter.jpg","Ben sayer","by-sa/4.0"],
+ 'part-12-1':["Gurtstraffer.gif","DerManu","public-domain"],
+ 'part-12-6':["Lane Assist.jpg","Nozilla","by-sa/3.0"],
+ 'part-12-7':["Strefa zgniotu w tescie zderzeniowym.jpg","U.S. Navy","public-domain"],
  'part-4-4':["Extroid CVT.jpg","Yones","public-domain"],
  'part-4-6':["2010 FPV GT (FG) Boss 335 sedan (2010-10-16) 05.jpg","OSX","public-domain"],
  'part-4-9':["Раздаточная коробка ВАЗ-2121, экземпляр музея АвтоВАЗ.jpg","U51N433","by/4.0"],
