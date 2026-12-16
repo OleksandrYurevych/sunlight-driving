@@ -68,6 +68,11 @@ function sdVehicleAnatomyName(){const names={"en":"Vehicle anatomy","ru":"Стр
 function sdCarBrandsName(){const names={"en":"Car brands","ru":"Марки автомобилей","uk":"Марки автомобілів","pl":"Marki samochodów","ro":"Mărci auto","de":"Automarken","fr":"Marques automobiles","es":"Marcas de automóviles","it":"Marche automobilistiche","pt":"Marcas de automóveis","nl":"Automerken","sv":"Bilmärken","no":"Bilmerker","da":"Bilmærker","fi":"Automerkit","cs":"Značky automobilů","sk":"Značky automobilov","hu":"Autómárkák","bg":"Автомобилни марки","el":"Μάρκες αυτοκινήτων","tr":"Otomobil markaları","ar":"ماركات السيارات","he":"מותגי רכב","fa":"برندهای خودرو","hy":"Ավտոմեքենաների մակնիշներ","ka":"ავტომობილის მარკები","az":"Avtomobil markaları","kk":"Автокөлік маркалары","zh":"汽车品牌","ja":"自動車ブランド","ko":"자동차 브랜드","hi":"कार ब्रांड","bn":"গাড়ির ব্র্যান্ড","ur":"گاڑیوں کے برانڈز","id":"Merek mobil","vi":"Thương hiệu ô tô","th":"ยี่ห้อรถยนต์","fil":"Mga tatak ng kotse","sw":"Chapa za magari","sr":"Marke automobila"};return names[(window.SunlightLanguage?.get?.()||document.documentElement.lang||'en').split('-')[0]]||names.en;}
 // Vehicle anatomy: exact, language-independent educational photo matches.
 const SD_VEHICLE_PHOTOS=Object.freeze({
+ 'part-5-4':["Honda trailing arm bushing tool hack - new bushing in place.JPG","Muundahweed","zero/1.0"],
+ 'part-9-1':["Automobile bare chassis frame.jpg","CZmarlin (Christopher Ziemnowicz)","by-sa/3.0"],
+ 'part-10-2':["Climatizacao-automotiva-air-conditioning.jpg","Elilopes","by-sa/4.0"],
+ 'part-11-7':["Tesla heat pump 01.jpg","Votpuske","by/4.0"],
+ 'part-12-4':["Overstuur2.svg","Hubert Crhistiaen","by/3.0"],
  'part-3-6':["Diesel technology - SCR.svg","Cjp24","by-sa/4.0"],
  'part-4-8':["Схеми півосей.png","Olexos","by-sa/4.0"],
  'part-5-7':["Axle bearings.jpg","Leeyo007","by-sa/4.0"],
