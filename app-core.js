@@ -68,6 +68,12 @@ function sdVehicleAnatomyName(){const names={"en":"Vehicle anatomy","ru":"Стр
 function sdCarBrandsName(){const names={"en":"Car brands","ru":"Марки автомобилей","uk":"Марки автомобілів","pl":"Marki samochodów","ro":"Mărci auto","de":"Automarken","fr":"Marques automobiles","es":"Marcas de automóviles","it":"Marche automobilistiche","pt":"Marcas de automóveis","nl":"Automerken","sv":"Bilmärken","no":"Bilmerker","da":"Bilmærker","fi":"Automerkit","cs":"Značky automobilů","sk":"Značky automobilov","hu":"Autómárkák","bg":"Автомобилни марки","el":"Μάρκες αυτοκινήτων","tr":"Otomobil markaları","ar":"ماركات السيارات","he":"מותגי רכב","fa":"برندهای خودرو","hy":"Ավտոմեքենաների մակնիշներ","ka":"ავტომობილის მარკები","az":"Avtomobil markaları","kk":"Автокөлік маркалары","zh":"汽车品牌","ja":"自動車ブランド","ko":"자동차 브랜드","hi":"कार ब्रांड","bn":"গাড়ির ব্র্যান্ড","ur":"گاڑیوں کے برانڈز","id":"Merek mobil","vi":"Thương hiệu ô tô","th":"ยี่ห้อรถยนต์","fil":"Mga tatak ng kotse","sw":"Chapa za magari","sr":"Marke automobila"};return names[(window.SunlightLanguage?.get?.()||document.documentElement.lang||'en').split('-')[0]]||names.en;}
 // Vehicle anatomy: exact, language-independent educational photo matches.
 const SD_VEHICLE_PHOTOS=Object.freeze({
+ 'wave':["Driver hand waving.jpg","Love Krittaya","public-domain"],
+ 'tip102-insects':["Front of car covered in dead love bugs.jpg","Whiskey5jda","by/3.0"],
+ 'signal103-38':["Placements groupe moto.svg","La Cigale","by-sa/3.0"],
+ 'tip101-watermarks':["Rain droplets resting on a car hood outdoors after rainfall.jpg","Shixart1985","by/2.0"],
+ 'tip101-records':["Car maintenance in a garage with equipment for engine work and a vehicle being serviced.jpg","Shixart1985","by/2.0"],
+ 'tip102-paintcode':["1972 AMC Javelin SST in purple with white C-stripes at 2014-AMO-NC meet 3of5.jpg","Christopher Ziemnowicz","by-sa/4.0"],
  'signal103-43':["Hampshire Police officer directing traffic through Newport High Street.JPG","Editor5807","by/3.0"],
  'signal103-36':["USAG Rheinland-Pfalz community refresh their safety skills with fall motorcycle safety ride (9962264).jpg","Jeff McCain / U.S. Army","public-domain"],
  'signal103-33':["Trucks parking.jpg","Mrbobax","by-sa/4.0"],
