@@ -1,0 +1,57 @@
+/* Light of the Sun — shared mobile UI baseline. Keep project-specific art, colors and game controls. */
+@media (max-width: 760px) {
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  :where(body, main, header, footer, section, article, nav, form, fieldset) { min-inline-size: 0; max-inline-size: 100%; }
+  :where(button, input, select, textarea, a[role="button"], a.btn, a.button, a.link, summary) {
+    box-sizing: border-box;
+    max-inline-size: 100%;
+  }
+  :where(button, input[type="button"], input[type="submit"], input[type="reset"], a[role="button"], a.btn, a.button, a.link):not(:where(.pad button,.gamepad button,.joystick button,.keyboard button,.keypad button,.piano button,.chessboard button,.tiles button,.stickers button,#stickers button,.msg-head button,.chart-tools button,.chart-toolbar button)) {
+    min-block-size: 44px;
+    touch-action: manipulation;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    line-height: 1.3;
+  }
+  :where(button, a[role="button"], a.btn, a.button, a.link):focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+  :where(input:not([type]), input[type="text"], input[type="search"], input[type="email"], input[type="password"], input[type="number"], input[type="tel"], input[type="url"], input[type="date"], input[type="month"], textarea, select) {
+    min-inline-size: 0;
+    max-inline-size: 100%;
+    font-size: 16px;
+  }
+  :where(img, video, iframe) { max-inline-size: 100%; }
+  :where(.actions, .toolbar, .button-row, .btn-row, .form-actions, .report-actions, .export-actions, .header-actions, .account-controls, .account-bar, .topnav, .topbar, .quicknav, .controls, .support-links, .audio-actions, .tabs, .center-tabs, .chat-identity) {
+    min-inline-size: 0;
+    max-inline-size: 100%;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  :is(.actions,.toolbar,.button-row,.btn-row,.form-actions,.report-actions,.export-actions,.header-actions,.account-controls,.account-bar,.topnav,.topbar,.quicknav,.support-links,.audio-actions,.center-tabs,.chat-identity) > :is(button,select,a[role="button"],a.btn,a.button,a.link) {
+    max-inline-size: 100%;
+    min-inline-size: 0;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  :where(.actions,.toolbar,.button-row,.btn-row,.form-actions,.report-actions,.export-actions,.header-actions,.account-controls,.account-bar,.topnav,.topbar,.quicknav,.support-links,.audio-actions,.center-tabs) > :where(button,a[role="button"],a.btn,a.button,a.link) {
+    min-block-size: 44px;
+    padding-block: 8px;
+    padding-inline: 12px;
+  }
+  :where(.scroll,.table-scroll,.table-wrap,.table-wrapper,.table-responsive,.market-wrap) {
+    max-inline-size: 100%;
+    min-inline-size: 0;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  :where(dialog) { max-inline-size: calc(100% - 24px); max-block-size: calc(100dvh - 24px); overflow-y: auto; box-sizing: border-box; }
+  :where(dialog button, dialog a[role="button"]) { white-space: normal; overflow-wrap: anywhere; }
+  :where(.lang-list,.language-list,.currency-choices,.chat-lang-list) { max-inline-size: 100%; overscroll-behavior: contain; }
+  /* Special-purpose game, keyboard and chart controls retain their own sizing. */
+}
+@media (max-width: 380px) {
+  :where(.actions,.toolbar,.button-row,.btn-row,.form-actions,.report-actions,.export-actions,.header-actions,.account-controls,.account-bar,.topnav,.topbar,.quicknav,.support-links,.audio-actions,.center-tabs,.chat-identity) { gap: 6px; }
+  :where(.actions,.toolbar,.button-row,.btn-row,.form-actions,.report-actions,.export-actions,.header-actions,.account-controls,.account-bar,.topnav,.topbar,.quicknav,.support-links,.audio-actions,.center-tabs) > :where(button,a[role="button"],a.btn,a.button,a.link) { padding-inline: 9px; }
+}
