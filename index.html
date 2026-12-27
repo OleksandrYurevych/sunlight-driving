@@ -625,4 +625,48 @@ function mount(){const panel=question.parentElement;if(!active()){panel.classLis
 document.addEventListener('pointerdown',e=>{if(picker?.open&&!picker.contains(e.target))picker.open=false});new MutationObserver(mount).observe(root,{childList:true});new MutationObserver(mount).observe(lesson,{attributes:true,attributeFilter:['class']});mount();if(new URLSearchParams(location.search).get('section')==='vehicle'){const reopen=()=>{const url=new URL(location.href);url.searchParams.delete('section');history.replaceState(null,'',url);if(!active())toggle.click()};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',reopen,{once:true});else reopen()}})();</script>
 <script id="sd-first-paint-end">(()=>{const reveal=()=>document.documentElement.classList.remove('sd-first-paint');if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',reveal,{once:true});else reveal()})();</script>
 <script defer src="https://oleksandryurevych.github.io/sunlight-points/sun-presence.js?v=20261223-sun1"></script>
+<style id="sd-full-language-flags">
+.sd-language-flag[data-flag="pl"],#language-toggle[data-flag="pl"]::before{background-image:url("https://flagcdn.com/w40/pl.png")}
+.sd-language-flag[data-flag="ro"],#language-toggle[data-flag="ro"]::before{background-image:url("https://flagcdn.com/w40/ro.png")}
+.sd-language-flag[data-flag="de"],#language-toggle[data-flag="de"]::before{background-image:url("https://flagcdn.com/w40/de.png")}
+.sd-language-flag[data-flag="fr"],#language-toggle[data-flag="fr"]::before{background-image:url("https://flagcdn.com/w40/fr.png")}
+.sd-language-flag[data-flag="es"],#language-toggle[data-flag="es"]::before{background-image:url("https://flagcdn.com/w40/es.png")}
+.sd-language-flag[data-flag="it"],#language-toggle[data-flag="it"]::before{background-image:url("https://flagcdn.com/w40/it.png")}
+.sd-language-flag[data-flag="pt"],#language-toggle[data-flag="pt"]::before{background-image:url("https://flagcdn.com/w40/pt.png")}
+.sd-language-flag[data-flag="nl"],#language-toggle[data-flag="nl"]::before{background-image:url("https://flagcdn.com/w40/nl.png")}
+.sd-language-flag[data-flag="se"],#language-toggle[data-flag="se"]::before{background-image:url("https://flagcdn.com/w40/se.png")}
+.sd-language-flag[data-flag="no"],#language-toggle[data-flag="no"]::before{background-image:url("https://flagcdn.com/w40/no.png")}
+.sd-language-flag[data-flag="dk"],#language-toggle[data-flag="dk"]::before{background-image:url("https://flagcdn.com/w40/dk.png")}
+.sd-language-flag[data-flag="fi"],#language-toggle[data-flag="fi"]::before{background-image:url("https://flagcdn.com/w40/fi.png")}
+.sd-language-flag[data-flag="cz"],#language-toggle[data-flag="cz"]::before{background-image:url("https://flagcdn.com/w40/cz.png")}
+.sd-language-flag[data-flag="sk"],#language-toggle[data-flag="sk"]::before{background-image:url("https://flagcdn.com/w40/sk.png")}
+.sd-language-flag[data-flag="hu"],#language-toggle[data-flag="hu"]::before{background-image:url("https://flagcdn.com/w40/hu.png")}
+.sd-language-flag[data-flag="bg"],#language-toggle[data-flag="bg"]::before{background-image:url("https://flagcdn.com/w40/bg.png")}
+.sd-language-flag[data-flag="gr"],#language-toggle[data-flag="gr"]::before{background-image:url("https://flagcdn.com/w40/gr.png")}
+.sd-language-flag[data-flag="tr"],#language-toggle[data-flag="tr"]::before{background-image:url("https://flagcdn.com/w40/tr.png")}
+.sd-language-flag[data-flag="sa"],#language-toggle[data-flag="sa"]::before{background-image:url("https://flagcdn.com/w40/sa.png")}
+.sd-language-flag[data-flag="il"],#language-toggle[data-flag="il"]::before{background-image:url("https://flagcdn.com/w40/il.png")}
+.sd-language-flag[data-flag="ir"],#language-toggle[data-flag="ir"]::before{background-image:url("https://flagcdn.com/w40/ir.png")}
+.sd-language-flag[data-flag="am"],#language-toggle[data-flag="am"]::before{background-image:url("https://flagcdn.com/w40/am.png")}
+.sd-language-flag[data-flag="ge"],#language-toggle[data-flag="ge"]::before{background-image:url("https://flagcdn.com/w40/ge.png")}
+.sd-language-flag[data-flag="az"],#language-toggle[data-flag="az"]::before{background-image:url("https://flagcdn.com/w40/az.png")}
+.sd-language-flag[data-flag="kz"],#language-toggle[data-flag="kz"]::before{background-image:url("https://flagcdn.com/w40/kz.png")}
+.sd-language-flag[data-flag="cn"],#language-toggle[data-flag="cn"]::before{background-image:url("https://flagcdn.com/w40/cn.png")}
+.sd-language-flag[data-flag="jp"],#language-toggle[data-flag="jp"]::before{background-image:url("https://flagcdn.com/w40/jp.png")}
+.sd-language-flag[data-flag="kr"],#language-toggle[data-flag="kr"]::before{background-image:url("https://flagcdn.com/w40/kr.png")}
+.sd-language-flag[data-flag="in"],#language-toggle[data-flag="in"]::before{background-image:url("https://flagcdn.com/w40/in.png")}
+.sd-language-flag[data-flag="bd"],#language-toggle[data-flag="bd"]::before{background-image:url("https://flagcdn.com/w40/bd.png")}
+.sd-language-flag[data-flag="pk"],#language-toggle[data-flag="pk"]::before{background-image:url("https://flagcdn.com/w40/pk.png")}
+.sd-language-flag[data-flag="id"],#language-toggle[data-flag="id"]::before{background-image:url("https://flagcdn.com/w40/id.png")}
+.sd-language-flag[data-flag="vn"],#language-toggle[data-flag="vn"]::before{background-image:url("https://flagcdn.com/w40/vn.png")}
+.sd-language-flag[data-flag="th"],#language-toggle[data-flag="th"]::before{background-image:url("https://flagcdn.com/w40/th.png")}
+.sd-language-flag[data-flag="ph"],#language-toggle[data-flag="ph"]::before{background-image:url("https://flagcdn.com/w40/ph.png")}
+.sd-language-flag[data-flag="rs"],#language-toggle[data-flag="rs"]::before{background-image:url("https://flagcdn.com/w40/rs.png")}
+.sd-language-flag[data-flag="tz"],#language-toggle[data-flag="tz"]::before{background-image:url("https://flagcdn.com/w40/tz.png")}
+html body .driving-header .gem-toolbar .language-wrap{min-width:0}
+html body .driving-header .gem-toolbar #language-toggle{display:flex!important;align-items:center;justify-content:center;gap:5px;white-space:normal!important;font-size:12px!important;line-height:1.25!important;min-height:40px!important;height:auto!important;overflow-wrap:anywhere;overflow:visible!important;text-overflow:clip!important;padding:6px 8px!important}
+html body .driving-header .gem-toolbar #language-toggle::before{width:21px;height:14px;margin:0;flex:0 0 21px}
+html body .driving-header .gem-toolbar.sd-toolbar-compact>.language-wrap{grid-column:span 2;min-width:112px}
+@media(max-width:390px){html body .driving-header .gem-toolbar.sd-toolbar-compact{grid-template-columns:repeat(4,minmax(0,1fr))!important}html body .driving-header .gem-toolbar.sd-toolbar-compact>.language-wrap{grid-column:span 2}}
+</style>
 </html>
