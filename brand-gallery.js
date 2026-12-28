@@ -11,6 +11,21 @@ html.sd-adrenaline-ready .sd-adrenaline-photo.sd-brand-gallery>img{width:100%;he
 .sd-brand-gallery .sd-brand-name{position:absolute;bottom:clamp(10px,2vw,28px);left:clamp(10px,2vw,28px);z-index:3;pointer-events:none;max-width:70%;color:#fff0cf;font:700 clamp(12px,1.3vw,21px)/1.2 system-ui,sans-serif;letter-spacing:.07em;padding:7px 12px;border:1px solid #e1b77888;border-radius:10px;background:#0b1019ad;text-shadow:0 1px 5px #000;backdrop-filter:blur(6px)}
 .sd-brand-gallery .sd-lamp{z-index:2}
 html.sd-adrenaline-ready .sd-brand-gallery .sd-scene-engine{inset:35% 32% 15% 32%}
+@media(min-width:1100px) and (pointer:fine){
+html.sd-adrenaline-ready body>main>.driving-header{display:flex!important;flex-direction:column!important;position:relative!important}
+html.sd-adrenaline-ready body>main>.driving-header>.sl-weather-brandline{order:-30!important;width:min(900px,calc(100% - 330px))!important;max-width:none!important;margin:10px auto 7px!important;min-height:48px}
+html.sd-adrenaline-ready body>main>.driving-header>.sl-project-home-row{position:absolute!important;inset:10px auto auto 18px!important;margin:0!important;width:auto!important;z-index:4}
+html.sd-adrenaline-ready body>main>.driving-header>.sl-project-home-row .sl-project-home{margin:0!important;min-height:38px!important;padding:7px 12px!important}
+html.sd-adrenaline-ready body>main>.driving-header>.gem-toolbar{order:-20!important;display:flex!important;flex-direction:row!important;justify-content:flex-start!important;align-items:center!important;flex-wrap:nowrap!important;gap:6px!important;padding:5px clamp(10px,1.4vw,26px)!important;min-height:50px!important;position:relative!important}
+html.sd-adrenaline-ready body>main>.driving-header>.gem-toolbar>.language-wrap{order:1!important;flex:0 0 auto!important}
+html.sd-adrenaline-ready body>main>.driving-header>.gem-toolbar>#gem-toggle{order:2!important}
+html.sd-adrenaline-ready body>main>.driving-header>.gem-toolbar>#spark-toggle{order:3!important;max-width:min(20vw,290px)!important;white-space:normal!important}
+html.sd-adrenaline-ready body>main>.driving-header>.gem-toolbar>:not(.sl-titanium-ecg):not(.language-wrap):not(#gem-toggle):not(#spark-toggle){order:20!important}
+html.sd-adrenaline-ready body>main>.driving-header>.gem-toolbar>#lp-shared-notice:not([hidden]){order:20!important;margin-inline-start:auto!important;flex-wrap:nowrap!important}
+html.sd-adrenaline-ready body>main>.driving-header>.gem-toolbar>#sd-lightpoint-login{order:22!important;flex:0 0 auto!important}
+html.sd-adrenaline-ready body>main>.driving-header>.gem-toolbar:has(#lp-shared-notice[hidden])>#sd-lightpoint-login{margin-inline-start:auto!important}
+}
+@media(min-width:600px){html.sd-adrenaline-ready body:has(.sd-brand-gallery){padding-bottom:34px!important}html.sd-adrenaline-ready body:has(.sd-brand-gallery) #sl-project-knowledge-ticker{position:fixed!important;left:0!important;right:0!important;bottom:0!important;width:100%!important;max-width:none!important;margin:0!important;z-index:1000!important}}
 @media(max-width:820px){html.sd-adrenaline-ready .sd-adrenaline-photo.sd-brand-gallery>img{aspect-ratio:16/9;max-height:none;object-position:center}.sd-brand-gallery .sd-brand-fade{background-position:center}.sd-brand-gallery .sd-brand-name{bottom:8px;left:8px;font-size:11px;padding:5px 8px}}
 @media(prefers-reduced-motion:reduce){.sd-brand-gallery .sd-brand-fade{transition:none}}
 `;
@@ -69,3 +84,4 @@ html.sd-adrenaline-ready .sd-brand-gallery .sd-scene-engine{inset:35% 32% 15% 32
   };
   if(document.readyState!=='complete')document.addEventListener('DOMContentLoaded',ready,{once:true});else ready();
 })();
+

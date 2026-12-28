@@ -1,7 +1,7 @@
 {
-  "version": 1,
+  "version": 2,
   "intervalMs": 54000,
-  "credits": "Original AI-assisted editorial illustrations, independent of vehicle manufacturers; models are illustrative and not manufacturer photography.",
+  "credits": "Original AI-assisted editorial illustrations, independent of vehicle manufacturers; depicted cars are illustrative interpretations, not official photographs or verified exact model replicas.",
   "scenes": [
     {
       "id": "mercedes",
@@ -58,6 +58,174 @@
       "models": "911 GT3 RS flagship, Cayenne Turbo GT, Taycan Turbo GT, Panamera, classic 356, 963 endurance prototype",
       "image": "brand-gallery/porsche.webp",
       "small": "brand-gallery/porsche-small.webp"
+    },
+    {
+      "id": "ferrari",
+      "name": "Ferrari",
+      "models": "F80 flagship hypercar, Purosangue SUV, 296 GTB coupe, Testarossa, 499P Le Mans race car, classic 250 GTO",
+      "image": "brand-gallery/ferrari.webp",
+      "small": "brand-gallery/ferrari-small.webp"
+    },
+    {
+      "id": "lamborghini",
+      "name": "Lamborghini",
+      "models": "Revuelto flagship, Urus Performante, Huracan STO, Countach, Miura, SC63 race prototype",
+      "image": "brand-gallery/lamborghini.webp",
+      "small": "brand-gallery/lamborghini-small.webp"
+    },
+    {
+      "id": "rolls-royce",
+      "name": "Rolls-Royce",
+      "models": "Phantom Extended flagship limousine, Cullinan SUV, Spectre electric coupe, Ghost, classic Silver Cloud and Dawn",
+      "image": "brand-gallery/rolls-royce.webp",
+      "small": "brand-gallery/rolls-royce-small.webp"
+    },
+    {
+      "id": "toyota",
+      "name": "Toyota",
+      "models": "Land Cruiser 300 flagship SUV, GR Supra, GR Yaris rally hatch, Crown sedan, Prius hybrid, GR010 Hybrid Le Mans prototype",
+      "image": "brand-gallery/toyota.webp",
+      "small": "brand-gallery/toyota-small.webp"
+    },
+    {
+      "id": "lexus",
+      "name": "Lexus",
+      "models": "LX 600 flagship, LC 500 coupe, LS sedan, RX crossover, LFA supercar, RC F GT3 race car",
+      "image": "brand-gallery/lexus.webp",
+      "small": "brand-gallery/lexus-small.webp"
+    },
+    {
+      "id": "honda",
+      "name": "Honda",
+      "models": "NSX Type S flagship, Civic Type R race-inspired hatch, Accord sedan, CR-V SUV, S2000 roadster, classic NSX",
+      "image": "brand-gallery/honda.webp",
+      "small": "brand-gallery/honda-small.webp"
+    },
+    {
+      "id": "nissan",
+      "name": "Nissan",
+      "models": "GT-R Nismo flagship, Z sports coupe, Patrol SUV, Ariya EV, Skyline R34, GT500 competition car",
+      "image": "brand-gallery/nissan.webp",
+      "small": "brand-gallery/nissan-small.webp"
+    },
+    {
+      "id": "ford",
+      "name": "Ford",
+      "models": "F-150 Raptor flagship, Mustang Dark Horse, GT supercar, Bronco, classic Mustang fastback, Mustang GT3 race car",
+      "image": "brand-gallery/ford.webp",
+      "small": "brand-gallery/ford-small.webp"
+    },
+    {
+      "id": "chevrolet",
+      "name": "Chevrolet",
+      "models": "Corvette ZR1 flagship, Silverado pickup, Tahoe SUV, Camaro ZL1, classic Corvette C2, Corvette C8.R race car",
+      "image": "brand-gallery/chevrolet.webp",
+      "small": "brand-gallery/chevrolet-small.webp"
+    },
+    {
+      "id": "volkswagen",
+      "name": "Volkswagen",
+      "models": "Touareg flagship SUV, Golf R hatch, ID.7 EV, Passat estate, classic Beetle, classic Type 2 van",
+      "image": "brand-gallery/volkswagen.webp",
+      "small": "brand-gallery/volkswagen-small.webp"
+    },
+    {
+      "id": "volvo",
+      "name": "Volvo",
+      "models": "EX90 flagship SUV, XC90, V90 estate, S90 sedan, classic P1800, 850 touring-car racer",
+      "image": "brand-gallery/volvo.webp",
+      "small": "brand-gallery/volvo-small.webp"
+    },
+    {
+      "id": "jaguar",
+      "name": "Jaguar",
+      "models": "F-Type R flagship coupe, XJ business sedan, F-Pace SUV, I-Pace EV, classic E-Type and D-Type racing car",
+      "image": "brand-gallery/jaguar.webp",
+      "small": "brand-gallery/jaguar-small.webp"
+    },
+    {
+      "id": "land-rover",
+      "name": "Land Rover / Range Rover",
+      "models": "Range Rover SV flagship, Defender 110, Range Rover Sport, Discovery, classic Series I, rally-prepared Defender",
+      "image": "brand-gallery/land-rover.webp",
+      "small": "brand-gallery/land-rover-small.webp"
+    },
+    {
+      "id": "maserati",
+      "name": "Maserati",
+      "models": "MC20 flagship supercar, GranTurismo, Quattroporte business sedan, Grecale SUV, classic Ghibli, GT2 racer",
+      "image": "brand-gallery/maserati.webp",
+      "small": "brand-gallery/maserati-small.webp"
+    },
+    {
+      "id": "mclaren",
+      "name": "McLaren",
+      "models": "W1 flagship hypercar, 750S, Artura, classic F1 road car, Senna, 720S GT3 racecar",
+      "image": "brand-gallery/mclaren.webp",
+      "small": "brand-gallery/mclaren-small.webp"
+    },
+    {
+      "id": "bugatti",
+      "name": "Bugatti",
+      "models": "Tourbillon flagship hypercar, Chiron, Veyron, Divo, classic Type 35 racer, EB110",
+      "image": "brand-gallery/bugatti.webp",
+      "small": "brand-gallery/bugatti-small.webp"
+    },
+    {
+      "id": "hyundai",
+      "name": "Hyundai",
+      "models": "Ioniq 5 N flagship performance EV, Ioniq 6, Palisade SUV, Sonata sedan, Elantra N TCR race car, i20 N rally car",
+      "image": "brand-gallery/hyundai.webp",
+      "small": "brand-gallery/hyundai-small.webp"
+    },
+    {
+      "id": "kia",
+      "name": "Kia",
+      "models": "EV9 flagship SUV, EV6 GT, Stinger sport sedan, K5, Sportage, classic early Kia compact",
+      "image": "brand-gallery/kia.webp",
+      "small": "brand-gallery/kia-small.webp"
+    },
+    {
+      "id": "mazda",
+      "name": "Mazda",
+      "models": "RX-7 FD iconic flagship coupe, MX-5 roadster, CX-90 SUV, Mazda3 hatch, Mazda6 sedan, 787B Le Mans race prototype",
+      "image": "brand-gallery/mazda.webp",
+      "small": "brand-gallery/mazda-small.webp"
+    },
+    {
+      "id": "subaru",
+      "name": "Subaru",
+      "models": "WRX STI flagship rally-inspired sedan, Forester SUV, Outback, BRZ sports coupe, Impreza WRC classic rally car, Legacy sedan",
+      "image": "brand-gallery/subaru.webp",
+      "small": "brand-gallery/subaru-small.webp"
+    },
+    {
+      "id": "renault",
+      "name": "Renault",
+      "models": "Renault Rafale flagship SUV coupe, Alpine A110 as group sports car, Megane E-Tech, Clio, classic Renault 5 Turbo, Renault RS race hatch",
+      "image": "brand-gallery/renault.webp",
+      "small": "brand-gallery/renault-small.webp"
+    },
+    {
+      "id": "peugeot",
+      "name": "Peugeot",
+      "models": "Peugeot 508 PSE flagship, 3008 SUV, e-208 hatch, 5008 SUV, classic 205 GTI, 9X8 Le Mans hypercar",
+      "image": "brand-gallery/peugeot.webp",
+      "small": "brand-gallery/peugeot-small.webp"
+    },
+    {
+      "id": "skoda",
+      "name": "Škoda",
+      "models": "Kodiaq flagship SUV, Superb executive estate, Octavia RS, Enyaq EV, Fabia RS Rally2, classic Felicia roadster",
+      "image": "brand-gallery/skoda.webp",
+      "small": "brand-gallery/skoda-small.webp"
+    },
+    {
+      "id": "byd",
+      "name": "BYD",
+      "models": "Yangwang U8 flagship SUV shown as BYD group flagship, BYD Seal, Han, Tang, Dolphin, Yangwang U9 supercar",
+      "image": "brand-gallery/byd.webp",
+      "small": "brand-gallery/byd-small.webp"
     }
   ]
 }
