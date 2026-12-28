@@ -1,0 +1,52 @@
+/* Sunlight Atelier: compact, original garage-menu layout. */
+main{max-width:1920px;padding-inline:clamp(10px,2vw,30px)}
+.atelier-language-tools{display:flex;align-items:center;gap:7px;flex-wrap:nowrap;max-width:100%}
+.native-language-hidden{position:absolute;width:1px!important;height:1px!important;max-width:1px!important;min-height:0!important;padding:0!important;opacity:0;pointer-events:none;clip-path:inset(50%);overflow:hidden}
+.atelier-refresh{display:grid;place-items:center;flex:none;width:42px;height:42px;padding:8px;border-radius:50%;font-size:25px;line-height:1}
+.atelier-refresh svg{width:23px;height:23px}
+.flag-picker{position:relative;z-index:15}
+.flag-summary{display:flex;align-items:center;gap:9px;min-height:42px;max-width: min(57vw,225px);border:1px solid var(--line);border-radius:10px;background:#12202bef;cursor:pointer;padding:8px 12px;color:var(--gold);font-weight:670;font-size:14px;list-style:none}
+.flag-summary::-webkit-details-marker{display:none}.flag-summary>span:not(.flag-arrow){white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.flag-arrow{margin-inline-start:auto}
+.language-flag-image{width:28px;height:20px;object-fit:cover;flex:none;border-radius:3px;box-shadow:0 0 0 1px #f6ecd44d;line-height:18px;font-size:10px;color:#ffe6b0;text-align:center}
+.flag-list{position:absolute;z-index:18;inset-inline-end:0;top:calc(100% + 6px);width:min(280px,85vw);max-height:min(62dvh,440px);overflow:auto;display:grid;gap:3px;padding:6px;background:#101e2bf7;border:1px solid #c9a15ba0;border-radius:12px;box-shadow:0 16px 50px #000a;scrollbar-width:thin}
+.flag-list button{display:flex;align-items:center;gap:10px;padding:8px;min-height:39px;text-align:start;font-size:14px;border-radius:7px;border-color:transparent}
+.flag-list button[aria-current=true]{background:#e7bf72;color:#161a1c;border-color:#ffe29a;font-weight:800}
+.workbench{grid-template-columns:minmax(170px,.77fr) minmax(0,3.4fr) minmax(244px,1.13fr);grid-template-areas:"categories car options";gap:12px;align-items:stretch}
+.garage-categories,.garage-options{min-width:0;border:1px solid #c9a15b70;border-radius:16px;background:linear-gradient(150deg,#152936f2,#0b151fef);box-shadow:0 10px 35px #0005}
+.garage-categories{grid-area:categories;padding:9px;display:flex;flex-direction:column;gap:7px;align-self:start}
+.garage-category{position:relative;text-align:start;min-height:60px;width:100%;display:grid;grid-template-columns:32px minmax(0,1fr) 11px;align-items:center;gap:9px;padding:11px 8px;border-radius:10px;background:linear-gradient(115deg,#223744b0,#111e29);border:1px solid #c9a15b45;isolation:isolate}
+.garage-category svg{width:30px;height:30px;color:#e8bf75}
+.garage-number{position:absolute;inset-block-start:1px;inset-inline-start:6px;font-size:9px;letter-spacing:.07em;color:#ae8f56;opacity:.8}
+.garage-category-label{font-size:clamp(12px,1vw,15px);font-weight:750;line-height:1.15;overflow-wrap:anywhere}
+.garage-chevron{font-size:21px;font-weight:800;opacity:.65}
+.garage-category[aria-pressed=true]{color:#19180f;background:linear-gradient(115deg,#ffe6a5,#c69744);border-color:#ffe9b4;box-shadow:0 0 18px #eac16e44;transform:translateX(2px)}
+.garage-category[aria-pressed=true] svg,.garage-category[aria-pressed=true] .garage-number{color:#34290e}
+.garage-options{grid-area:options;overflow:auto;max-height:clamp(430px,calc(100dvh - 165px),740px);padding:9px;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#c9a15b99 #111b25}
+.garage-options-header{position:sticky;top:-9px;z-index:3;padding:9px 5px 11px;background:linear-gradient(135deg,#172a37,#10202c);border-bottom:1px solid #c9a15b66;color:#ffdf96;font-size:clamp(15px,1.2vw,19px);font-weight:850;letter-spacing:.01em;margin:0 0 9px}
+.garage-options .control-rail.controls{border:none;background:none;max-height:none;overflow:visible;padding:0;border-radius:0;display:grid;grid-template-columns:minmax(0,1fr)}
+.garage-options .control-rail+.control-rail{margin-top:7px}
+.garage-options .zone-heading{display:none}
+.garage-options .control-card{border-color:#dbc08742;background:linear-gradient(145deg,#263746b0,#131e28c4)}
+.garage-options .control-card.garage-hidden{display:none!important}
+.garage-options .control-card:has(input:disabled),.garage-options .control-card[aria-disabled=true]{opacity:.55}
+.garage-options .control-title{font-size:14px;font-weight:750}
+#garage-empty{color:var(--muted);padding:8px;font-size:13px}
+.workbench .stage{position:sticky;top:8px}
+.workbench .viewport{height:clamp(270px,calc(100dvh - 300px),650px)}
+@media(min-width:1000px){#color-dialog[data-side=left],#color-dialog[data-side=right]{left:auto;right:12px;max-width:calc(100vw - 24px)}}
+@media(max-width:999px){
+  .workbench{grid-template-columns:minmax(0,1fr);grid-template-areas:"car" "categories" "options";gap:8px}
+  .workbench>.stage{top:0;z-index:5}
+  .workbench .viewport{height:clamp(150px,32dvh,310px)}
+  .garage-categories{flex-direction:row;overflow-x:auto;max-width:100%;padding:6px;scroll-snap-type:x proximity;scrollbar-width:thin;border-radius:12px}
+  .garage-category{flex:0 0 clamp(90px,25vw,150px);grid-template-columns:1fr;justify-items:center;text-align:center;min-height:70px;gap:3px;padding:8px 5px;scroll-snap-align:center}
+  .garage-category[aria-pressed=true]{transform:none}
+  .garage-category svg{width:26px;height:26px}
+  .garage-category-label{font-size:11px;overflow-wrap:normal;hyphens:auto}
+  .garage-chevron{display:none}
+  .garage-options{max-height:none;overflow:visible;padding:8px;border-radius:12px}
+  .garage-options-header{position:static;padding:6px 4px;background:none;margin-bottom:6px}
+  .garage-options .control-rail.controls{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+  .garage-options .control-title{font-size:12px}
+}
+@media(max-width:450px){.topbar{gap:7px;flex-wrap:nowrap}.topbar .back{min-width:0;max-width:43vw;text-overflow:ellipsis;overflow:hidden;white-space:nowrap}.flag-summary{font-size:12px;max-width:45vw;padding:7px;gap:5px;min-height:38px}.atelier-refresh{width:38px;height:38px}.atelier-language-tools{gap:5px}.language-flag-image{width:24px;height:17px}}
