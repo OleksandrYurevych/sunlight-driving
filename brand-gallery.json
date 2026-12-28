@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "intervalMs": 54000,
+  "credits": "Original AI-assisted editorial illustrations, independent of vehicle manufacturers; models are illustrative and not manufacturer photography.",
+  "scenes": [
+    {
+      "id": "mercedes",
+      "name": "Mercedes-Benz / BRABUS",
+      "models": "black BRABUS G-Class G 800 widebody flagship, Mercedes S-Class executive sedan, classic 300 SL Gullwing, AMG GT3 race car, silver E-Class and electric EQS",
+      "image": "brand-gallery/mercedes.webp",
+      "small": "brand-gallery/mercedes-small.webp"
+    },
+    {
+      "id": "bmw",
+      "name": "BMW",
+      "models": "BMW XM Label flagship SUV, M5 sedan, M4 GT3 race car, i7 executive sedan, classic E30 M3, Z4 roadster",
+      "image": "brand-gallery/bmw.webp",
+      "small": "brand-gallery/bmw-small.webp"
+    },
+    {
+      "id": "audi",
+      "name": "Audi",
+      "models": "Audi RS Q8 Performance flagship, R8 LMS GT3 racer, RS6 Avant wagon, A8 sedan, iconic Sport quattro rally coupe, e-tron GT",
+      "image": "brand-gallery/audi.webp",
+      "small": "brand-gallery/audi-small.webp"
+    },
+    {
+      "id": "aston-martin",
+      "name": "Aston Martin",
+      "models": "DBX707 flagship SUV, DB12 touring coupe, Valkyrie hypercar, Vantage GT3 race car, classic DB5, Vanquish",
+      "image": "brand-gallery/aston-martin.webp",
+      "small": "brand-gallery/aston-martin-small.webp"
+    },
+    {
+      "id": "alfa-romeo",
+      "name": "Alfa Romeo",
+      "models": "33 Stradale flagship supercar, Giulia Quadrifoglio, Stelvio SUV, classic 1960s 33 Stradale, 155 touring racer, classic Spider",
+      "image": "brand-gallery/alfa-romeo.webp",
+      "small": "brand-gallery/alfa-romeo-small.webp"
+    },
+    {
+      "id": "bentley",
+      "name": "Bentley",
+      "models": "Bentayga EWB flagship SUV, Flying Spur luxury sedan, Continental GT Speed, Continental GT3 race car, classic 1920s Bentley Blower",
+      "image": "brand-gallery/bentley.webp",
+      "small": "brand-gallery/bentley-small.webp"
+    },
+    {
+      "id": "tesla",
+      "name": "Tesla",
+      "models": "Cybertruck flagship, Model S Plaid, Model 3, Model X, Model Y, original Roadster",
+      "image": "brand-gallery/tesla.webp",
+      "small": "brand-gallery/tesla-small.webp"
+    },
+    {
+      "id": "porsche",
+      "name": "Porsche",
+      "models": "911 GT3 RS flagship, Cayenne Turbo GT, Taycan Turbo GT, Panamera, classic 356, 963 endurance prototype",
+      "image": "brand-gallery/porsche.webp",
+      "small": "brand-gallery/porsche-small.webp"
+    }
+  ]
+}
