@@ -46,8 +46,8 @@ let listSignature='';
 const makeFlag=o=>{
  const text=o.textContent.trim(), m=text.match(/^([\u{1f1e6}-\u{1f1ff}]{2})\s*/u);
  const code=m?Array.from(m[1]).map(x=>String.fromCharCode(x.codePointAt(0)-127397)).join('').toLowerCase():o.value;
- const label=text.replace(/^([\u{1f1e6}-\u{1f1ff}]{2})\s*/u,'');
- const img=new Image(28,20);img.className='language-flag-image';img.width=28;img.height=20;img.src='https://flagcdn.com/w80/'+code+'.png';img.alt=code.toUpperCase();img.decoding='async';const name=document.createElement('span');name.textContent=label;return [img,name];
+ const label=text.replace(/^([\u{1f1e6}-\u{1f1ff}]{2})\s*/u,'').replace(/^RU\s+(?=Русский)/,'');
+ const img=new Image(28,20);img.className='language-flag-image';img.width=28;img.height=20;img.src=code==='ru'?'data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2060%2040%22%3E%3Crect%20width%3D%2260%22%20height%3D%2240%22%20rx%3D%224%22%20fill%3D%22%2326323e%22%2F%3E%3Ctext%20x%3D%2230%22%20y%3D%2227%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2221%22%20font-weight%3D%22700%22%20text-anchor%3D%22middle%22%20fill%3D%22%23f4d18b%22%3ERU%3C%2Ftext%3E%3C%2Fsvg%3E':'https://flagcdn.com/w80/'+code+'.png';img.alt=code.toUpperCase();img.decoding='async';const name=document.createElement('span');name.textContent=label;return [img,name];
 };
 function syncLanguage(){
  const o=native.selectedOptions[0];if(!o)return;
