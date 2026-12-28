@@ -18,7 +18,8 @@ html.sd-adrenaline-ready .sd-brand-gallery .sd-scene-engine{inset:35% 32% 15% 32
   const ready = () => {
     const photo = document.querySelector('.sd-adrenaline-photo');
     const base = photo?.querySelector('img');
-    if (!photo || !base || photo.dataset.brandGallery) return;
+    if (!photo || !base) { const observer=new MutationObserver(()=>{if(document.querySelector('.sd-adrenaline-photo img')){observer.disconnect();ready()}});observer.observe(document.body||document.documentElement,{childList:true,subtree:true});setTimeout(()=>observer.disconnect(),15000);return; }
+    if (photo.dataset.brandGallery) return;
     photo.dataset.brandGallery = 'loading';
     fetch('./brand-gallery.json', {cache:'no-cache'}).then(r => {
       if (!r.ok) throw Error('Gallery manifest unavailable');
@@ -66,5 +67,5 @@ html.sd-adrenaline-ready .sd-brand-gallery .sd-scene-engine{inset:35% 32% 15% 32
       init();
     }).catch(()=>{photo.dataset.brandGallery='fallback'});
   };
-  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',ready,{once:true});else ready();
+  if(document.readyState!=='complete')document.addEventListener('DOMContentLoaded',ready,{once:true});else ready();
 })();
