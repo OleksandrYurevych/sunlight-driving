@@ -1,231 +1,505 @@
 {
-  "version": 2,
+  "version": 3,
   "intervalMs": 54000,
-  "credits": "Original AI-assisted editorial illustrations, independent of vehicle manufacturers; depicted cars are illustrative interpretations, not official photographs or verified exact model replicas.",
+  "credits": "Original AI-assisted editorial illustrations, independent of vehicle manufacturers. Illustrative historical reconstructions, not authentic museum photographs or manufacturer photography; first-vehicle references link to museums and historical sources.",
   "scenes": [
     {
       "id": "mercedes",
       "name": "Mercedes-Benz / BRABUS",
       "models": "black BRABUS G-Class G 800 widebody flagship, Mercedes S-Class executive sedan, classic 300 SL Gullwing, AMG GT3 race car, silver E-Class and electric EQS",
       "image": "brand-gallery/mercedes.webp",
-      "small": "brand-gallery/mercedes-small.webp"
+      "small": "brand-gallery/mercedes-small.webp",
+      "category": "brand"
     },
     {
       "id": "bmw",
       "name": "BMW",
       "models": "BMW XM Label flagship SUV, M5 sedan, M4 GT3 race car, i7 executive sedan, classic E30 M3, Z4 roadster",
       "image": "brand-gallery/bmw.webp",
-      "small": "brand-gallery/bmw-small.webp"
+      "small": "brand-gallery/bmw-small.webp",
+      "category": "brand"
+    },
+    {
+      "id": "first-automobiles",
+      "name": "Pioneers · 1770–1908",
+      "labels": {
+        "en": "Pioneers · 1770–1908",
+        "uk": "Перші автомобілі · 1770–1908",
+        "ru": "Первые автомобили · 1770–1908"
+      },
+      "international": "Cugnot · Benz · Daimler · Ford · 1770–1908",
+      "category": "history",
+      "models": "The actual historically distinct vehicles on display: Cugnot's 1770 steam dray with huge bulbous copper boiler in front, two large rear wood wheels and a single driven front wheel; 1873 Amédée Bollée L'Obéissante steam coach; 1886 Benz Patent-Motorwagen (exactly three slender wire-spoked wheels, rear engine and high bench seat) dominant in center; 1886 Daimler motor carriage (four wooden spoked wheels, bench seating); 1896 Ford Quadricycle; 1908 Ford Model T touring car. Individual exhibits in a dramatic warm antique technology museum with aged wood, brick and glass. No modern cars, no cannons, no signage, no labels.",
+      "image": "brand-gallery/first-automobiles.webp",
+      "small": "brand-gallery/first-automobiles-small.webp",
+      "referenceSources": [
+        {
+          "title": "Musée des Arts et Métiers — Cugnot's steam dray (1770–1771)",
+          "url": "https://www.arts-et-metiers.net/musee/fardier-vapeur-de-joseph-cugnot"
+        },
+        {
+          "title": "Mercedes-Benz — Benz Patent Motor Car (1885–1886)",
+          "url": "https://group.mercedes-benz.com/company/tradition/company-history/1885-1886.html"
+        },
+        {
+          "title": "Musée des Arts et Métiers — steam transportation and Bollée's 1873 coach",
+          "url": "https://www.arts-et-metiers.net/musee/lage-de-la-vapeur-dans-les-transports"
+        },
+        {
+          "title": "The Henry Ford — Ford Model T (1908)",
+          "url": "https://www.thehenryford.org/collections/explore/articles/fords-model-t"
+        }
+      ]
     },
     {
       "id": "audi",
       "name": "Audi",
       "models": "Audi RS Q8 Performance flagship, R8 LMS GT3 racer, RS6 Avant wagon, A8 sedan, iconic Sport quattro rally coupe, e-tron GT",
       "image": "brand-gallery/audi.webp",
-      "small": "brand-gallery/audi-small.webp"
+      "small": "brand-gallery/audi-small.webp",
+      "category": "brand"
     },
     {
       "id": "aston-martin",
       "name": "Aston Martin",
       "models": "DBX707 flagship SUV, DB12 touring coupe, Valkyrie hypercar, Vantage GT3 race car, classic DB5, Vanquish",
       "image": "brand-gallery/aston-martin.webp",
-      "small": "brand-gallery/aston-martin-small.webp"
+      "small": "brand-gallery/aston-martin-small.webp",
+      "category": "brand"
+    },
+    {
+      "id": "brass-era",
+      "name": "Brass Era · 1900–1918",
+      "labels": {
+        "en": "Brass Era · 1900–1918",
+        "uk": "Латунна епоха · 1900–1918",
+        "ru": "Латунная эпоха · 1900–1918"
+      },
+      "international": "Mercedes · Rolls-Royce · Ford · 1900–1918",
+      "category": "history",
+      "models": "1901 Mercedes 35 HP, 1906 Rolls-Royce Silver Ghost, 1908 Ford Model T, 1910 Stanley Steamer, 1912 Cadillac touring car, 1914 Peugeot racing car. Brass radiators, exposed fenders, skinny period tires, correct proportions, restored veteran-car exhibition inside Edwardian glass hall.",
+      "image": "brand-gallery/brass-era.webp",
+      "small": "brand-gallery/brass-era-small.webp"
     },
     {
       "id": "alfa-romeo",
       "name": "Alfa Romeo",
       "models": "33 Stradale flagship supercar, Giulia Quadrifoglio, Stelvio SUV, classic 1960s 33 Stradale, 155 touring racer, classic Spider",
       "image": "brand-gallery/alfa-romeo.webp",
-      "small": "brand-gallery/alfa-romeo-small.webp"
+      "small": "brand-gallery/alfa-romeo-small.webp",
+      "category": "brand"
     },
     {
       "id": "bentley",
       "name": "Bentley",
       "models": "Bentayga EWB flagship SUV, Flying Spur luxury sedan, Continental GT Speed, Continental GT3 race car, classic 1920s Bentley Blower",
       "image": "brand-gallery/bentley.webp",
-      "small": "brand-gallery/bentley-small.webp"
+      "small": "brand-gallery/bentley-small.webp",
+      "category": "brand"
+    },
+    {
+      "id": "vintage-1920s",
+      "name": "1920s · Vintage Classics",
+      "labels": {
+        "en": "1920s · Vintage Classics",
+        "uk": "1920-ті · Вінтажна класика",
+        "ru": "1920-е · Винтажная классика"
+      },
+      "international": "Bugatti · Bentley · Rolls-Royce · 1920s",
+      "category": "history",
+      "models": "1920s Rolls-Royce Phantom I, Bugatti Type 35 blue race car, Bentley 4½ Litre Blower, Mercedes-Benz SSK, Ford Model A, Duesenberg Model J. Black, ivory, green and racing blue, magnificent art-deco concours hall, period accurate cars in distinct positions.",
+      "image": "brand-gallery/vintage-1920s.webp",
+      "small": "brand-gallery/vintage-1920s-small.webp"
     },
     {
       "id": "tesla",
       "name": "Tesla",
       "models": "Cybertruck flagship, Model S Plaid, Model 3, Model X, Model Y, original Roadster",
       "image": "brand-gallery/tesla.webp",
-      "small": "brand-gallery/tesla-small.webp"
+      "small": "brand-gallery/tesla-small.webp",
+      "category": "brand"
     },
     {
       "id": "porsche",
       "name": "Porsche",
       "models": "911 GT3 RS flagship, Cayenne Turbo GT, Taycan Turbo GT, Panamera, classic 356, 963 endurance prototype",
       "image": "brand-gallery/porsche.webp",
-      "small": "brand-gallery/porsche-small.webp"
+      "small": "brand-gallery/porsche-small.webp",
+      "category": "brand"
+    },
+    {
+      "id": "art-deco-1930s",
+      "name": "1930s · Art Deco Legends",
+      "labels": {
+        "en": "1930s · Art Deco Legends",
+        "uk": "1930-ті · Легенди ар-деко",
+        "ru": "1930-е · Легенды ар-деко"
+      },
+      "international": "Bugatti · Duesenberg · Mercedes · 1930s",
+      "category": "history",
+      "models": "Bugatti Type 57SC Atlantic in center, Mercedes-Benz 540K Special Roadster, Auburn 851 Speedster, Duesenberg SJ, Cord 812, Talbot-Lago T150-C teardrop coupe; curving beautiful coachwork, chrome, warm archival architectural pavilion.",
+      "image": "brand-gallery/art-deco-1930s.webp",
+      "small": "brand-gallery/art-deco-1930s-small.webp"
     },
     {
       "id": "ferrari",
       "name": "Ferrari",
       "models": "F80 flagship hypercar, Purosangue SUV, 296 GTB coupe, Testarossa, 499P Le Mans race car, classic 250 GTO",
       "image": "brand-gallery/ferrari.webp",
-      "small": "brand-gallery/ferrari-small.webp"
+      "small": "brand-gallery/ferrari-small.webp",
+      "category": "brand"
     },
     {
       "id": "lamborghini",
       "name": "Lamborghini",
       "models": "Revuelto flagship, Urus Performante, Huracan STO, Countach, Miura, SC63 race prototype",
       "image": "brand-gallery/lamborghini.webp",
-      "small": "brand-gallery/lamborghini-small.webp"
+      "small": "brand-gallery/lamborghini-small.webp",
+      "category": "brand"
+    },
+    {
+      "id": "postwar-1950s",
+      "name": "1950s · Automotive Icons",
+      "labels": {
+        "en": "1950s · Automotive Icons",
+        "uk": "1950-ті · Автомобільні ікони",
+        "ru": "1950-е · Автомобильные иконы"
+      },
+      "international": "300 SL · Bel Air · 356 · 1950s",
+      "category": "history",
+      "models": "1954 Mercedes 300 SL Gullwing central in silver with doors open, Chevrolet Bel Air 1957, Porsche 356 Speedster, Jaguar XK120, Cadillac Eldorado, Citroën DS, Fiat 500; 1950s stylish exhibition with period architecture, clean rich color.",
+      "image": "brand-gallery/postwar-1950s.webp",
+      "small": "brand-gallery/postwar-1950s-small.webp"
     },
     {
       "id": "rolls-royce",
       "name": "Rolls-Royce",
       "models": "Phantom Extended flagship limousine, Cullinan SUV, Spectre electric coupe, Ghost, classic Silver Cloud and Dawn",
       "image": "brand-gallery/rolls-royce.webp",
-      "small": "brand-gallery/rolls-royce-small.webp"
+      "small": "brand-gallery/rolls-royce-small.webp",
+      "category": "brand"
     },
     {
       "id": "toyota",
       "name": "Toyota",
       "models": "Land Cruiser 300 flagship SUV, GR Supra, GR Yaris rally hatch, Crown sedan, Prius hybrid, GR010 Hybrid Le Mans prototype",
       "image": "brand-gallery/toyota.webp",
-      "small": "brand-gallery/toyota-small.webp"
+      "small": "brand-gallery/toyota-small.webp",
+      "category": "brand"
+    },
+    {
+      "id": "sixties-classics",
+      "name": "1960s · Timeless Classics",
+      "labels": {
+        "en": "1960s · Timeless Classics",
+        "uk": "1960-ті · Вічна класика",
+        "ru": "1960-е · Вечная классика"
+      },
+      "international": "E-Type · DB5 · Miura · 1960s",
+      "category": "history",
+      "models": "Jaguar E-Type Series 1 dominant central in British racing green, Aston Martin DB5, Ford Mustang fastback, Chevrolet Corvette Sting Ray C2, Lamborghini Miura, Mini Cooper S, Porsche 911 early model, Alfa Romeo Giulia Sprint. Period-accurate panoramic gallery with soft afternoon sun.",
+      "image": "brand-gallery/sixties-classics.webp",
+      "small": "brand-gallery/sixties-classics-small.webp"
     },
     {
       "id": "lexus",
       "name": "Lexus",
       "models": "LX 600 flagship, LC 500 coupe, LS sedan, RX crossover, LFA supercar, RC F GT3 race car",
       "image": "brand-gallery/lexus.webp",
-      "small": "brand-gallery/lexus-small.webp"
+      "small": "brand-gallery/lexus-small.webp",
+      "category": "brand"
     },
     {
       "id": "honda",
       "name": "Honda",
       "models": "NSX Type S flagship, Civic Type R race-inspired hatch, Accord sedan, CR-V SUV, S2000 roadster, classic NSX",
       "image": "brand-gallery/honda.webp",
-      "small": "brand-gallery/honda-small.webp"
+      "small": "brand-gallery/honda-small.webp",
+      "category": "brand"
+    },
+    {
+      "id": "seventies-icons",
+      "name": "1970s · Supercar Era",
+      "labels": {
+        "en": "1970s · Supercar Era",
+        "uk": "1970-ті · Епоха суперкарів",
+        "ru": "1970-е · Эпоха суперкаров"
+      },
+      "international": "Countach · 512 BB · Stratos · 1970s",
+      "category": "history",
+      "models": "Lamborghini Countach LP400 central, Ferrari 512 BB, Porsche 911 Carrera RS 2.7, BMW M1, De Tomaso Pantera, Lancia Stratos, Lotus Esprit S1. Correct 1970s design, spectacular modernist museum exhibit.",
+      "image": "brand-gallery/seventies-icons.webp",
+      "small": "brand-gallery/seventies-icons-small.webp"
     },
     {
       "id": "nissan",
       "name": "Nissan",
       "models": "GT-R Nismo flagship, Z sports coupe, Patrol SUV, Ariya EV, Skyline R34, GT500 competition car",
       "image": "brand-gallery/nissan.webp",
-      "small": "brand-gallery/nissan-small.webp"
+      "small": "brand-gallery/nissan-small.webp",
+      "category": "brand"
     },
     {
       "id": "ford",
       "name": "Ford",
       "models": "F-150 Raptor flagship, Mustang Dark Horse, GT supercar, Bronco, classic Mustang fastback, Mustang GT3 race car",
       "image": "brand-gallery/ford.webp",
-      "small": "brand-gallery/ford-small.webp"
+      "small": "brand-gallery/ford-small.webp",
+      "category": "brand"
+    },
+    {
+      "id": "eighties-nineties",
+      "name": "1980s–90s · Dream Cars",
+      "labels": {
+        "en": "1980s–90s · Dream Cars",
+        "uk": "1980–90-ті · Автомобілі мрії",
+        "ru": "1980–90-е · Автомобили мечты"
+      },
+      "international": "F40 · 959 · F1 · 1980–90s",
+      "category": "history",
+      "models": "Ferrari F40 hero red, Porsche 959, Lamborghini Diablo, McLaren F1, Bugatti EB110, Honda NSX, Jaguar XJ220. Accurate era-correct visual design in a moody premium heritage exhibition.",
+      "image": "brand-gallery/eighties-nineties.webp",
+      "small": "brand-gallery/eighties-nineties-small.webp"
     },
     {
       "id": "chevrolet",
       "name": "Chevrolet",
       "models": "Corvette ZR1 flagship, Silverado pickup, Tahoe SUV, Camaro ZL1, classic Corvette C2, Corvette C8.R race car",
       "image": "brand-gallery/chevrolet.webp",
-      "small": "brand-gallery/chevrolet-small.webp"
+      "small": "brand-gallery/chevrolet-small.webp",
+      "category": "brand"
     },
     {
       "id": "volkswagen",
       "name": "Volkswagen",
       "models": "Touareg flagship SUV, Golf R hatch, ID.7 EV, Passat estate, classic Beetle, classic Type 2 van",
       "image": "brand-gallery/volkswagen.webp",
-      "small": "brand-gallery/volkswagen-small.webp"
+      "small": "brand-gallery/volkswagen-small.webp",
+      "category": "brand"
+    },
+    {
+      "id": "jdm-legends",
+      "name": "Japanese Legends · JDM",
+      "labels": {
+        "en": "Japanese Legends · JDM",
+        "uk": "Японські легенди · JDM",
+        "ru": "Японские легенды · JDM"
+      },
+      "international": "Skyline GT-R · Supra · RX-7 · JDM",
+      "category": "history",
+      "models": "Nissan Skyline GT-R R34 in bayside blue central, Toyota Supra MK4, Mazda RX-7 FD, Honda NSX NA1, Mitsubishi Lancer Evolution VI, Subaru Impreza WRX STI GC8, Toyota AE86. Tuned but road legal museum collection, nighttime Tokyo-style garage with understated neon.",
+      "image": "brand-gallery/jdm-legends.webp",
+      "small": "brand-gallery/jdm-legends-small.webp"
     },
     {
       "id": "volvo",
       "name": "Volvo",
       "models": "EX90 flagship SUV, XC90, V90 estate, S90 sedan, classic P1800, 850 touring-car racer",
       "image": "brand-gallery/volvo.webp",
-      "small": "brand-gallery/volvo-small.webp"
+      "small": "brand-gallery/volvo-small.webp",
+      "category": "brand"
     },
     {
       "id": "jaguar",
       "name": "Jaguar",
       "models": "F-Type R flagship coupe, XJ business sedan, F-Pace SUV, I-Pace EV, classic E-Type and D-Type racing car",
       "image": "brand-gallery/jaguar.webp",
-      "small": "brand-gallery/jaguar-small.webp"
+      "small": "brand-gallery/jaguar-small.webp",
+      "category": "brand"
+    },
+    {
+      "id": "american-muscle",
+      "name": "American Muscle Legends",
+      "labels": {
+        "en": "American Muscle Legends",
+        "uk": "Легенди американських muscle car",
+        "ru": "Легенды американских muscle car"
+      },
+      "international": "Charger · Mustang · Camaro",
+      "category": "history",
+      "models": "Dodge Charger R/T 1969 central black, 1970 Plymouth Hemi Cuda, Chevrolet Chevelle SS 1970, Pontiac GTO 1967, Ford Mustang Boss 429 and Shelby GT500 1967, Chevrolet Camaro Z28 1969, Buick GSX. Authentic proportions, deep metallic paint, American heritage garage.",
+      "image": "brand-gallery/american-muscle.webp",
+      "small": "brand-gallery/american-muscle-small.webp"
     },
     {
       "id": "land-rover",
       "name": "Land Rover / Range Rover",
       "models": "Range Rover SV flagship, Defender 110, Range Rover Sport, Discovery, classic Series I, rally-prepared Defender",
       "image": "brand-gallery/land-rover.webp",
-      "small": "brand-gallery/land-rover-small.webp"
+      "small": "brand-gallery/land-rover-small.webp",
+      "category": "brand"
     },
     {
       "id": "maserati",
       "name": "Maserati",
       "models": "MC20 flagship supercar, GranTurismo, Quattroporte business sedan, Grecale SUV, classic Ghibli, GT2 racer",
       "image": "brand-gallery/maserati.webp",
-      "small": "brand-gallery/maserati-small.webp"
+      "small": "brand-gallery/maserati-small.webp",
+      "category": "brand"
+    },
+    {
+      "id": "le-mans-legends",
+      "name": "Le Mans · Endurance Legends",
+      "labels": {
+        "en": "Le Mans · Endurance Legends",
+        "uk": "Ле-Ман · Легенди витривалості",
+        "ru": "Ле-Ман · Легенды выносливости"
+      },
+      "international": "GT40 · 917 · 787B · Le Mans",
+      "category": "history",
+      "models": "Ford GT40 Mk II, Jaguar D-Type, Ferrari 330 P4, Porsche 917K in pale blue and orange racing colors central, Mazda 787B green-orange, Audi R18 e-tron quattro, Porsche 956. Authentic competition shapes, museum line-up on empty circuit pit lane, no people, no incorrect race dates.",
+      "image": "brand-gallery/le-mans-legends.webp",
+      "small": "brand-gallery/le-mans-legends-small.webp"
     },
     {
       "id": "mclaren",
       "name": "McLaren",
       "models": "W1 flagship hypercar, 750S, Artura, classic F1 road car, Senna, 720S GT3 racecar",
       "image": "brand-gallery/mclaren.webp",
-      "small": "brand-gallery/mclaren-small.webp"
+      "small": "brand-gallery/mclaren-small.webp",
+      "category": "brand"
     },
     {
       "id": "bugatti",
       "name": "Bugatti",
       "models": "Tourbillon flagship hypercar, Chiron, Veyron, Divo, classic Type 35 racer, EB110",
       "image": "brand-gallery/bugatti.webp",
-      "small": "brand-gallery/bugatti-small.webp"
+      "small": "brand-gallery/bugatti-small.webp",
+      "category": "brand"
+    },
+    {
+      "id": "rally-legends",
+      "name": "Rally Legends",
+      "labels": {
+        "en": "Rally Legends",
+        "uk": "Легенди ралі",
+        "ru": "Легенды ралли"
+      },
+      "international": "quattro · Stratos · Delta · WRC",
+      "category": "history",
+      "models": "Lancia Stratos, Audi Sport quattro S1 dominant central in yellow-white livery, Lancia Delta Integrale, Peugeot 205 T16, Ford RS200, Subaru Impreza WRC blue, Mitsubishi Lancer Evo VI red, Toyota Celica GT-Four ST185. Legendary rally cars parked in historic rally exhibition, forest mountains behind, no Russian symbols.",
+      "image": "brand-gallery/rally-legends.webp",
+      "small": "brand-gallery/rally-legends-small.webp"
     },
     {
       "id": "hyundai",
       "name": "Hyundai",
       "models": "Ioniq 5 N flagship performance EV, Ioniq 6, Palisade SUV, Sonata sedan, Elantra N TCR race car, i20 N rally car",
       "image": "brand-gallery/hyundai.webp",
-      "small": "brand-gallery/hyundai-small.webp"
+      "small": "brand-gallery/hyundai-small.webp",
+      "category": "brand"
     },
     {
       "id": "kia",
       "name": "Kia",
       "models": "EV9 flagship SUV, EV6 GT, Stinger sport sedan, K5, Sportage, classic early Kia compact",
       "image": "brand-gallery/kia.webp",
-      "small": "brand-gallery/kia-small.webp"
+      "small": "brand-gallery/kia-small.webp",
+      "category": "brand"
+    },
+    {
+      "id": "formula-one-legends",
+      "name": "Formula 1 · Racing Legends",
+      "labels": {
+        "en": "Formula 1 · Racing Legends",
+        "uk": "Формула 1 · Легенди перегонів",
+        "ru": "Формула 1 · Легенды гонок"
+      },
+      "international": "W196 · Lotus 49 · MP4/4 · F1",
+      "category": "history",
+      "models": "A selection of historic Formula 1 cars across eras: 1950s Mercedes W196 silver open-wheel, Lotus 49 green-yellow, Ferrari 312T red, McLaren MP4/4 red-white, Williams FW14B blue-yellow, Ferrari F2004 red, Mercedes W11 black-silver. Modern racing museum, all parked, front three-quarter line-up, authentic open wheels, no text.",
+      "image": "brand-gallery/formula-one-legends.webp",
+      "small": "brand-gallery/formula-one-legends-small.webp"
     },
     {
       "id": "mazda",
       "name": "Mazda",
       "models": "RX-7 FD iconic flagship coupe, MX-5 roadster, CX-90 SUV, Mazda3 hatch, Mazda6 sedan, 787B Le Mans race prototype",
       "image": "brand-gallery/mazda.webp",
-      "small": "brand-gallery/mazda-small.webp"
+      "small": "brand-gallery/mazda-small.webp",
+      "category": "brand"
     },
     {
       "id": "subaru",
       "name": "Subaru",
       "models": "WRX STI flagship rally-inspired sedan, Forester SUV, Outback, BRZ sports coupe, Impreza WRC classic rally car, Legacy sedan",
       "image": "brand-gallery/subaru.webp",
-      "small": "brand-gallery/subaru-small.webp"
+      "small": "brand-gallery/subaru-small.webp",
+      "category": "brand"
+    },
+    {
+      "id": "hypercar-legends",
+      "name": "Hypercar Legends · 2000–2025",
+      "labels": {
+        "en": "Hypercar Legends · 2000–2025",
+        "uk": "Легендарні гіперкари · 2000–2025",
+        "ru": "Легендарные гиперкары · 2000–2025"
+      },
+      "international": "Chiron · Zonda · LaFerrari · 2000–2025",
+      "category": "history",
+      "models": "Bugatti Veyron, Koenigsegg Agera RS, Pagani Zonda, Ferrari LaFerrari, Porsche 918 Spyder, McLaren P1, Rimac Nevera and Aston Martin Valkyrie. Central hero Bugatti Chiron in dramatic blue metallic finish, five to eight individualized cars in futuristic premium gallery.",
+      "image": "brand-gallery/hypercar-legends.webp",
+      "small": "brand-gallery/hypercar-legends-small.webp"
     },
     {
       "id": "renault",
       "name": "Renault",
       "models": "Renault Rafale flagship SUV coupe, Alpine A110 as group sports car, Megane E-Tech, Clio, classic Renault 5 Turbo, Renault RS race hatch",
       "image": "brand-gallery/renault.webp",
-      "small": "brand-gallery/renault-small.webp"
+      "small": "brand-gallery/renault-small.webp",
+      "category": "brand"
     },
     {
       "id": "peugeot",
       "name": "Peugeot",
       "models": "Peugeot 508 PSE flagship, 3008 SUV, e-208 hatch, 5008 SUV, classic 205 GTI, 9X8 Le Mans hypercar",
       "image": "brand-gallery/peugeot.webp",
-      "small": "brand-gallery/peugeot-small.webp"
+      "small": "brand-gallery/peugeot-small.webp",
+      "category": "brand"
+    },
+    {
+      "id": "offroad-heritage",
+      "name": "Off-Road Icons",
+      "labels": {
+        "en": "Off-Road Icons",
+        "uk": "Легенди бездоріжжя",
+        "ru": "Легенды бездорожья"
+      },
+      "international": "Defender · Land Cruiser · G-Class",
+      "category": "history",
+      "models": "Land Rover Series I, Jeep Willys civilian heritage classic in olive with NO military gear or weapon, Toyota FJ40 Land Cruiser, original Mercedes G-Class W460, Nissan Patrol classic, Suzuki Jimny, Land Rover Defender 110 and Ford Bronco classic. All stationary in beautiful expedition exhibition opening onto mountain landscape.",
+      "image": "brand-gallery/offroad-heritage.webp",
+      "small": "brand-gallery/offroad-heritage-small.webp"
     },
     {
       "id": "skoda",
       "name": "Škoda",
       "models": "Kodiaq flagship SUV, Superb executive estate, Octavia RS, Enyaq EV, Fabia RS Rally2, classic Felicia roadster",
       "image": "brand-gallery/skoda.webp",
-      "small": "brand-gallery/skoda-small.webp"
+      "small": "brand-gallery/skoda-small.webp",
+      "category": "brand"
     },
     {
       "id": "byd",
       "name": "BYD",
       "models": "Yangwang U8 flagship SUV shown as BYD group flagship, BYD Seal, Han, Tang, Dolphin, Yangwang U9 supercar",
       "image": "brand-gallery/byd.webp",
-      "small": "brand-gallery/byd-small.webp"
+      "small": "brand-gallery/byd-small.webp",
+      "category": "brand"
+    },
+    {
+      "id": "everyday-icons",
+      "name": "Everyday Cars · Global Legends",
+      "labels": {
+        "en": "Everyday Cars · Global Legends",
+        "uk": "Народні автомобілі · Легенди",
+        "ru": "Народные автомобили · Легенды"
+      },
+      "international": "Beetle · 2CV · Fiat 500 · Mini",
+      "category": "history",
+      "models": "Classic Volkswagen Beetle 1960s central, Citroën 2CV, original Fiat 500, Mini Cooper, Renault 4, Honda Civic first generation, Toyota Corolla E20, Peugeot 504. Beautiful light-filled museum of everyday automotive design, pastel original restored cars, not luxury.",
+      "image": "brand-gallery/everyday-icons.webp",
+      "small": "brand-gallery/everyday-icons-small.webp"
     }
   ]
 }
