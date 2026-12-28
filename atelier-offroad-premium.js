@@ -126,7 +126,7 @@ function premiumWheel(w,front,m){
 }
 function spareWheel(w,m){
  for(const c of [...w.children])w.remove(c);
- const r=.38;premiumTyre(w,r,.28,m);
+ w.position.x=0;const r=.38;premiumTyre(w,r,.28,m);
  cylinder(w,r*.94,r*.94,.095,m.paint,.125,0,0,'x');torus(w,r*.945,.012,m.carbon,.173,0,0,'x');cylinder(w,r*.86,r*.88,.030,m.paint,.173,0,0,'x');torus(w,r*.82,.0025,m.alloyDark,.191,0,0,'x');
 }
 function flare(root,side,z0,m){
@@ -140,14 +140,22 @@ function flare(root,side,z0,m){
  const path=[];for(let i=0;i<=50;i++){const t=-.13+(Math.PI+.26)*i/50;path.push(new THREE.Vector3(side*(1.071-.02*Math.pow(Math.abs(i/50-.5)*2,4)),cy+Math.sin(t)*.507,z0+Math.cos(t)*.507))}
  mesh(g,new THREE.TubeGeometry(new THREE.CatmullRomCurve3(path),50,.006,7,false),m.carbon);
 }
+function curveBumper(lower){
+ // The lower nose is a genuine curved shell: its outside cheeks sweep
+ // rearward into the fender flares rather than hanging like a flat panel.
+ lower.traverse(o=>{if(!o.isMesh||!o.geometry)return;const g=o.geometry, p=g.attributes.position,n=g.attributes.normal;if(!p)return;o.updateMatrix();const M=o.matrix.clone(),I=M.clone().invert(),N=new THREE.Matrix3().getNormalMatrix(M),NI=new THREE.Matrix3().getNormalMatrix(I),v=new THREE.Vector3(),normal=new THREE.Vector3();
+ for(let i=0;i<p.count;i++){v.fromBufferAttribute(p,i).applyMatrix4(M);const x=v.x,u=Math.abs(x)/1.06,amount=.108*Math.pow(u,2.6),derivative=.108*2.6/1.06*Math.pow(u,1.6)*Math.sign(x);v.z-=amount;v.applyMatrix4(I);p.setXYZ(i,v.x,v.y,v.z);if(n){normal.fromBufferAttribute(n,i).applyMatrix3(N).normalize();normal.x+=derivative*normal.z;normal.normalize().applyMatrix3(NI).normalize();n.setXYZ(i,normal.x,normal.y,normal.z)}}
+ p.needsUpdate=true;if(n)n.needsUpdate=true;g.computeBoundingBox();g.computeBoundingSphere()});
+}
+
 function front(root,m){
- const g=group(root,'Premium_Front_Fascia');
+ const g=group(root,'Premium_Front_Fascia'),lower=group(g,'Sculpted_Front_Bumper');
  // Sculpted, paintable shell with through-openings for three recessed intakes.
  const outer=[[-1.06,.405],[-1.045,.637],[-.95,.736],[-.69,.752],[-.53,.696],[.53,.696],[.69,.752],[.95,.736],[1.045,.637],[1.06,.405],[.94,.351],[-.94,.351]];
- polygon(g,outer,m.paint,2.116,.164,.014,[[0,.526,.94,.218,.025],[-.760,.573,.39,.230,.035],[.760,.573,.39,.230,.035]]);
- for(const [x,y,w,h] of [[0,.526,.945,.222],[-.760,.573,.393,.233],[.760,.573,.393,.233]]){grilleBacking(g,x,y,w,h,2.236,m.intake);makeMeshGrid(g,x,y,w*.97,h*.91,2.258,m.mesh)}
- polygon(g,[[-1.071,.354],[-1.027,.318],[1.027,.318],[1.071,.354],[.985,.391],[-.985,.391]],m.carbon,2.235,.088,.008);
- for(const side of [-1,1]){box(g,.314,.027,.025,m.led,side*.750,.653,2.286,.007,'LED_Front_Bumper');box(g,.318,.012,.035,m.dark,side*.750,.679,2.275,.005)}
+ polygon(lower,outer,m.paint,2.116,.164,.020,[[0,.526,.94,.218,.025],[-.760,.573,.39,.230,.035],[.760,.573,.39,.230,.035]]);
+ for(const [x,y,w,h] of [[0,.526,.945,.222],[-.760,.573,.393,.233],[.760,.573,.393,.233]]){grilleBacking(lower,x,y,w,h,2.236,m.intake);makeMeshGrid(lower,x,y,w*.97,h*.91,2.258,m.mesh)}
+ polygon(lower,[[-1.071,.354],[-1.027,.318],[1.027,.318],[1.071,.354],[.985,.391],[-.985,.391]],m.carbon,2.235,.088,.008);
+ for(const side of [-1,1]){box(lower,.314,.027,.025,m.led,side*.750,.653,2.286,.007,'LED_Front_Bumper');box(lower,.318,.012,.035,m.dark,side*.750,.679,2.275,.005)}
  // Radiator surround and recessed panel. Thirteen real vertical ribs.
  box(g,1.064,.284,.059,m.carbon,0,.907,2.139,.023,'Radiator_Surround');
  box(g,.988,.229,.045,m.intake,0,.907,2.175,.018);
@@ -167,8 +175,8 @@ function front(root,m){
   const optic=mesh(g,new THREE.SphereGeometry(.035,24,16),m.lens,x,y,z+.084);optic.scale.z=.43;
   circle(g,.106,m.lens,x,y,z+.085);
  }
- box(g,.474,.127,.014,m.dark,0,.561,2.305,.005,'Number_Plate_Frame');
- mesh(g,new THREE.PlaneGeometry(.448,.111),m.plate,0,.561,2.315,'Premium_Front_Plate');
+ box(lower,.474,.127,.014,m.dark,0,.561,2.305,.005,'Number_Plate_Frame');
+ mesh(lower,new THREE.PlaneGeometry(.448,.111),m.plate,0,.561,2.315,'Premium_Front_Plate');curveBumper(lower);
 }
 function rear(root,m){
  const g=group(root,'Premium_Rear_Fascia');
@@ -177,8 +185,8 @@ function rear(root,m){
  box(g,1.39,.086,.019,m.intake,0,.418,-2.358,.012);
  for(let i=-3;i<=3;i++)box(g,.03,.076,.072,m.carbon,i*.193,.384,-2.372,.004);
  for(const side of [-1,1])box(g,.23,.027,.024,m.redLED,side*.819,.468,-2.362,.005,'LED_Rear_Bumper');
- box(g,.474,.127,.018,m.dark,.34,.582,-2.286,.006);
- const p=mesh(g,new THREE.PlaneGeometry(.448,.111),m.plate,.34,.582,-2.300,'Premium_Rear_Plate');p.rotation.y=Math.PI;
+ box(g,.474,.127,.018,m.dark,.34,.582,-2.373,.006);
+ const p=mesh(g,new THREE.PlaneGeometry(.448,.111),m.plate,.34,.582,-2.385,'Premium_Rear_Plate');p.rotation.y=Math.PI;
 }
 function hood(root,m){
  root.updateMatrixWorld(true);const paint=[];root.traverse(o=>{if(o.isMesh&&/^paint/i.test(o.material?.name||'')&&!ownedBy(o,/Wheel_|Spare_Wheel/))paint.push(o)});
@@ -188,7 +196,7 @@ function hood(root,m){
  for(let j=0;j<=nz;j++)for(let i=0;i<=nx;i++){const u=i/nx,v=j/nz,x=(u-.5)*.76,z=1.06+v*.77,edge=Math.sin(Math.PI*u)*Math.sin(Math.PI*v);vertices.push(x,h(x,z)+.004+.073*Math.pow(Math.max(0,edge),.76),z)}
  for(let j=0;j<nz;j++)for(let i=0;i<nx;i++){const a=j*(nx+1)+i,b=a+nx+1;index.push(a,b,a+1,a+1,b,b+1)}
  const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(vertices,3));geo.setIndex(index);geo.computeVertexNormals();mesh(g,geo,m.paint);
- for(const side of [-1,1]){const x=side*.260,z=1.475,y=h(x,z)+.062;box(g,.118,.018,.334,m.carbon,x,y,z,.006,'Hood_Vent');for(let j=0;j<6;j++)box(g,.092,.008,.018,m.intake,x,y+.012,z-.127+j*.051,.002)}
+ for(const side of [-1,1]){const x=side*.260,z=1.475,y=h(x,z)+.046;box(g,.118,.014,.334,m.carbon,x,y,z,.006,'Hood_Vent');for(let j=0;j<6;j++)box(g,.092,.008,.018,m.intake,x,y+.009,z-.127+j*.051,.002)}
 }
 
 // Reduce the number of GPU draw calls without losing material slots or
@@ -231,7 +239,7 @@ export function installPremiumOffroad(root){
  sport.visible=race.visible=ss.visible=sr.visible=false;factory.visible=sf.visible=true;
  // Premium dark glass retains the original transparent mesh and all tint
  // controls; neutral reflection values avoid a toy-like cyan windshield.
- root.traverse(o=>{if(o.isMesh&&!Array.isArray(o.material)){const n=String(o.material?.name||'').toLowerCase();if(n==='glass'){o.material.roughness=.075;o.material.metalness=.08;o.material.envMapIntensity=1.18;o.material.needsUpdate=true}}});
+ root.traverse(o=>{if(o.isMesh&&!Array.isArray(o.material)){const n=String(o.material?.name||'').toLowerCase();if(n==='glass'){const original=o.material;o.material=new THREE.MeshPhysicalMaterial({name:original.name,color:original.color.clone(),map:original.map||null,metalness:.05,roughness:.11,clearcoat:1,clearcoatRoughness:.09,transparent:true,opacity:original.opacity,depthWrite:false,side:THREE.DoubleSide,envMapIntensity:1.18})}}});
  batchAuthored(root,[m.led,m.redLED,m.dark,m.intake,m.mesh,m.grille,m.grilleEdge,m.rubber,m.sidewall,m.discEdge,m.bolt,m.caliper]);
  root.updateMatrixWorld(true);
 }
