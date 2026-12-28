@@ -24,11 +24,22 @@ function makeMeshGrid(parent,x,y,w,h,z,material){
  const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(positions,3));g.setIndex(indices);g.computeVertexNormals();return mesh(parent,g,material);
 }
 function ownedBy(n,pattern){for(let p=n;p;p=p.parent)if(pattern.test(p.name||''))return true;return false}
-function retainTriangles(o,predicate){
+function retainTriangles(o,predicate,removeComponent){
  const g=o.geometry,pos=g.attributes.position;if(!pos||!pos.count||g.morphAttributes.position?.length)return false;
  const points=Array.from({length:pos.count},(_,i)=>new THREE.Vector3().fromBufferAttribute(pos,i).applyMatrix4(o.matrixWorld));
  const idx=g.index,count=idx?.count??pos.count,kept=[];let removed=0;
- for(let i=0;i+2<count;i+=3){const a=idx?idx.getX(i):i,b=idx?idx.getX(i+1):i+1,c=idx?idx.getX(i+2):i+2;const q=points[a].clone().add(points[b]).add(points[c]).multiplyScalar(1/3);if(predicate(q)){removed++;continue}kept.push(a,b,c)}
+ // Source mesh primitives merge many disconnected physical pieces. For
+ // expedition accessories remove entire connected components, never chop
+ // tubes or rack posts at an arbitrary plane.
+ let obsolete=null,find=null;
+ if(removeComponent){
+  const par=Array.from({length:pos.count},(_,i)=>i);find=i=>{while(par[i]!==i){par[i]=par[par[i]];i=par[i]}return i};const union=(a,b)=>{par[find(a)]=find(b)},weld=new Map();
+  for(let i=0;i<points.length;i++){const key=points[i].toArray().map(x=>Math.round(x*2000)).join(':');if(weld.has(key))union(i,weld.get(key));else weld.set(key,i)}
+  for(let i=0;i+2<count;i+=3){const a=idx?idx.getX(i):i,b=idx?idx.getX(i+1):i+1,c=idx?idx.getX(i+2):i+2;union(a,b);union(b,c)}
+  const components=new Map();for(let i=0;i<points.length;i++){const k=find(i);if(!components.has(k))components.set(k,new THREE.Box3());components.get(k).expandByPoint(points[i])}
+  obsolete=new Set([...components].filter(([,box])=>removeComponent(box)).map(([k])=>k));
+ }
+ for(let i=0;i+2<count;i+=3){const a=idx?idx.getX(i):i,b=idx?idx.getX(i+1):i+1,c=idx?idx.getX(i+2):i+2;const q=points[a].clone().add(points[b]).add(points[c]).multiplyScalar(1/3);if((obsolete?.has(find(a)))||predicate(q)){removed++;continue}kept.push(a,b,c)}
  if(!removed)return false;if(!kept.length){o.removeFromParent();return true}
  const map=new Map(),old=[];for(const k of kept)if(!map.has(k)){map.set(k,old.length);old.push(k)}
  const newg=new THREE.BufferGeometry();for(const [name,a] of Object.entries(g.attributes)){if(a.itemSize<1||a.itemSize>4)continue;const out=[];for(const k of old){out.push(a.getX(k));if(a.itemSize>1)out.push(a.getY(k));if(a.itemSize>2)out.push(a.getZ(k));if(a.itemSize>3)out.push(a.getW(k))}newg.setAttribute(name,new THREE.Float32BufferAttribute(out,a.itemSize))}
@@ -45,6 +56,7 @@ function removeOffroadAccessories(root){
   // Complete front face replacement, preserving the underlying hood/fenders.
   if(q.z>1.88&&/^(lens|lens_dim|lamp_black|lamp_wall|lamp_chrome|projector|led)$/.test(m))return true;
   if(q.z>1.94&&q.y<.77&&/^(plastic|under|gap|chrome|steel|caliper_red|alu|lens_dim|lamp_amber)$/.test(m))return true;
+  if(Math.abs(q.x)>.902&&q.y<.448&&Math.abs(q.z)<.94&&/^(plastic|rubber|under)$/.test(m))return true;
   if(q.z>2.135&&q.y<1.12&&/^(plastic|steel|chrome|bolt)$/.test(m))return true;
   if(q.z<-1.99&&q.y<.78&&/^(plastic|under|gap|chrome|steel|caliper_red|alu)$/.test(m))return true;
   if(/^plate(?:_back)?$/.test(m))return true;
@@ -52,7 +64,19 @@ function removeOffroadAccessories(root){
   // nodes, so ride-height and rim swaps stay coherent.
   if(/^caliper_grey$/.test(m)&&Math.abs(q.x)>.67&&Math.abs(Math.abs(q.z)-1.43)<.35)return true;
   return false;
- });
+ },/^(plastic|gap|steel|paint_grey)$/.test(m)?b=>{
+  const a=b.min,z=b.max;
+  if(a.y>1.89&&z.y>1.98)return true; // full rack rails, posts and roof cargo
+  if(m==='plastic'){
+   if(a.x<-.84&&z.x<-.83&&a.y>.89&&z.y>1.87&&a.z>.34&&z.z<1.22)return true; // complete snorkel
+   if(a.x>.44&&z.x<.80&&a.y>.70&&a.z<-2.13&&z.z<-1.94)return true; // complete rear expedition ladder
+  }
+  return false;
+ }:null);
+ // These original exterior brightwork surfaces are monochrome graphite,
+ // not a chrome-plated toy. Preserve their original mesh topology.
+ if(m==='chrome'){n.material.color.set('#485057');n.material.metalness=.82;n.material.roughness=.28}
+ if(m==='plastic'){n.material.color.set('#41454a');n.material.roughness=.48}
  }
  root.updateMatrixWorld(true);
 }
