@@ -50,3 +50,15 @@ main{max-width:1920px;padding-inline:clamp(10px,2vw,30px)}
   .garage-options .control-title{font-size:12px}
 }
 @media(max-width:450px){.topbar{gap:7px;flex-wrap:nowrap}.topbar .back{min-width:0;max-width:43vw;text-overflow:ellipsis;overflow:hidden;white-space:nowrap}.flag-summary{font-size:12px;max-width:45vw;padding:7px;gap:5px;min-height:38px}.atelier-refresh{width:38px;height:38px}.atelier-language-tools{gap:5px}.language-flag-image{width:24px;height:17px}}
+
+/* Pattern cards display the actual two-colour vinyl artwork, not generic icons. */
+.garage-options .control-card[data-field=vinyl]{grid-column:1/-1}
+.vinyl-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.vinyl-card{display:grid;min-width:0;padding:5px;gap:4px;align-content:start;border:1px solid #c7a15c55;background:#111f2bee;color:#ead7af;border-radius:9px;touch-action:manipulation}
+.vinyl-card canvas{width:100%;height:auto;aspect-ratio:2/1;display:block;background:linear-gradient(150deg,#3e4a51,#0d151b 75%);border-radius:5px;border:1px solid #ffffff13}
+.vinyl-card span{font-size:10px;line-height:1.25;font-weight:700;white-space:normal;overflow-wrap:anywhere;text-align:center}
+.vinyl-card[aria-pressed=true]{border-color:#f3ce83;background:#2c3540;color:#ffe1a3;box-shadow:0 0 0 1px #f1c9717a}
+.vinyl-card:focus-visible{outline:2px solid #ffe0a0;outline-offset:2px}
+.vinyl-off{position:relative}.vinyl-off:before{content:'×';position:absolute;inset:0 0 auto;top:12%;font-size:30px;color:#b6c0c9;line-height:1.1;pointer-events:none}
+@media(max-width:999px){.vinyl-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.vinyl-card span{font-size:11px}}
+@media(max-width:360px){.vinyl-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
