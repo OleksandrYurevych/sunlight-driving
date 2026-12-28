@@ -27,7 +27,7 @@ try{const raw=JSON.parse(safeGet(BUILD_KEY)||'[]');if(Array.isArray(raw))builds=
 if(draft){editing=builds.some(b=>b.id===draft.editing)?draft.editing:null;}
 window.SLAtelierRefresh=()=>{try{sessionStorage.setItem('sl-atelier-refresh-draft-v1',JSON.stringify({state:clean(state),editing,name:String($('build-name')?.value||'').slice(0,60),view}));return true}catch{return false}};
 function persist(rows){try{localStorage.setItem(BUILD_KEY,JSON.stringify(rows));return true}catch{return false}}
-const flag=c=>String.fromCodePoint(...c.toUpperCase().split('').map(x=>127397+x.charCodeAt(0)));
+const flag=c=>c==='ru'?'RU':String.fromCodePoint(...c.toUpperCase().split('').map(x=>127397+x.charCodeAt(0)));
 let renderer,scene,camera,controls,loader,envTarget,car=null,rawRoot=null,ground,scaleFactor=1,loadedModel=null,loadSeq=0,modelReady=false,steering=null,view='ext',wheelRecords=[],slots={},variantNodes={},hinges=[],plateCanvas,plateTexture,cabinLight,underLight,vinylController=null,vinylPreviewTimer=null;
 const statusModel=i=>{const el=$('model-status');if(i===null){el.hidden=true;delete el.dataset.t}else{el.hidden=false;el.dataset.t=i;el.textContent=tr(i)}};
 function safeDispose(obj){obj.traverse(n=>{if(n.geometry)n.geometry.dispose();for(const m of Array.isArray(n.material)?n.material:[n.material]){if(!m)continue;for(const v of Object.values(m))if(v&&v.isTexture)v.dispose();m.dispose()}})}
