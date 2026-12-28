@@ -1,5 +1,6 @@
 import * as THREE from 'three';
 import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js';
+import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js';
 
 // Original premium road-style conversion of the CC BY 4.0 Boxy Off-Roader.
 // No manufacturer logos or branded geometry are used. The source cabin,
@@ -83,7 +84,7 @@ function premiumWheel(w,front,m){
  // Ventilated steel rotor with drilled, dark reliefs and actual caliper body.
  cylinder(w,.225,.225,.026,m.disc,.031,0,0,'x');cylinder(w,.088,.088,.045,m.discHat,.058,0,0,'x');
  torus(w,.224,.0025,m.discEdge,.047,0,0,'x');torus(w,.167,.0017,m.discEdge,.047,0,0,'x');
- for(let i=0;i<34;i++){const z=i*Math.PI*2/34;for(const [rad,phase] of [[.184,0],[.205,.043]]){const d=circle(w,.0041,m.drill,.0475,Math.sin(z+phase)*rad,Math.cos(z+phase)*rad,'x');d.material.side=THREE.DoubleSide}}
+ {const pos=[],ind=[],steps=9;for(let i=0;i<34;i++){const a=i*Math.PI*2/34;for(const [rad,phase] of [[.184,0],[.205,.043]]){const yy=Math.sin(a+phase)*rad,zz=Math.cos(a+phase)*rad,k=pos.length/3;pos.push(.0475,yy,zz);for(let j=0;j<steps;j++){const th=j*2*Math.PI/steps;pos.push(.0475,yy+.0041*Math.cos(th),zz+.0041*Math.sin(th))}for(let j=0;j<steps;j++)ind.push(k,k+1+j,k+1+(j+1)%steps)}}const drillGeo=new THREE.BufferGeometry();drillGeo.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));drillGeo.setIndex(ind);drillGeo.computeVertexNormals();m.drill.side=THREE.DoubleSide;mesh(w,drillGeo,m.drill,0,0,0,'Drilled_Rotor_Reliefs')}
  box(w,.067,.145,.097,m.caliper,.043,.045,-.201,.012,'Brake_Caliper_Premium');box(w,.058,.113,.045,m.caliper,.043,.045,-.247,.009);
  // Hollow machined barrel; not a solid fake wheel disk. The front face is
  // a complete original forged-style ten-pair multi-spoke design.
@@ -92,10 +93,10 @@ function premiumWheel(w,front,m){
  const fa=width*.47;torus(w,rr*.993,.0065,m.alloyPolished,fa,0,0,'x');torus(w,rr*.936,.0048,m.alloyDark,fa-.013,0,0,'x');
  const spokes=group(w,'Factory_Forged_Wheel');spokes.position.x=fa-.023;spokes.rotation.y=Math.PI/2;
  cylinder(spokes,.082,.086,.037,m.alloyDark,0,0,-.010,'z');
- for(let i=0;i<10;i++)for(const branch of [-1,1]){
+ const pairedSpokes=[];for(let i=0;i<10;i++)for(const branch of [-1,1]){
   const sh=new THREE.Shape();sh.moveTo(-.019,.063);sh.quadraticCurveTo(-.016,.136,branch*.037-.010,.276);sh.lineTo(branch*.037+.010,.294);sh.quadraticCurveTo(.013,.142,.019,.069);sh.closePath();
-  const o=mesh(spokes,new THREE.ExtrudeGeometry(sh,{depth:.018,bevelEnabled:true,bevelThickness:.0035,bevelSize:.003,bevelSegments:2,curveSegments:7}),m.alloy);o.rotation.z=i*Math.PI/5;
- }
+  const g=new THREE.ExtrudeGeometry(sh,{depth:.018,bevelEnabled:true,bevelThickness:.0035,bevelSize:.003,bevelSegments:2,curveSegments:7});g.rotateZ(i*Math.PI/5);pairedSpokes.push(g);
+ }const forged=mergeGeometries(pairedSpokes,false);if(forged)mesh(spokes,forged,m.alloy,0,0,0,'Ten_Pair_Forged_Spokes');for(const x of pairedSpokes)x.dispose();
  cylinder(spokes,.045,.045,.016,m.cap,0,0,.014,'z');torus(spokes,.043,.0028,m.alloyPolished,0,0,.024);
  for(let i=0;i<6;i++){const t=i*Math.PI/3;cylinder(spokes,.009,.009,.014,m.bolt,Math.sin(t)*.057,Math.cos(t)*.057,.015,'z',6)}
 }
@@ -165,6 +166,18 @@ function hood(root,m){
  const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(vertices,3));geo.setIndex(index);geo.computeVertexNormals();mesh(g,geo,m.paint);
  for(const side of [-1,1]){const x=side*.260,z=1.475,y=h(x,z)+.062;box(g,.118,.018,.334,m.carbon,x,y,z,.006,'Hood_Vent');for(let j=0;j<6;j++)box(g,.092,.008,.018,m.intake,x,y+.012,z-.127+j*.051,.002)}
 }
+
+// Reduce the number of GPU draw calls without losing material slots or
+// customization. Only independently authored trim pieces of the same
+// material within the same parent are batched; variant groups stay separate.
+function batchAuthored(root,materials){
+ const parents=[];root.traverse(o=>{if(!o.isMesh&&o.children?.length)parents.push(o)});
+ const allowed=new Set(materials);
+ for(const parent of parents){const groups=new Map();for(const o of parent.children){if(!o.isMesh||!allowed.has(o.material)||!o.geometry)continue;const key=o.material.uuid+'|'+!!o.geometry.index+'|'+Object.keys(o.geometry.attributes).sort().join(',');(groups.get(key)||groups.set(key,[]).get(key)).push(o)}
+  for(const list of groups.values()){if(list.length<2)continue;const geos=list.map(o=>{o.updateMatrix();return o.geometry.clone().applyMatrix4(o.matrix)}),merged=mergeGeometries(geos,false);for(const g of geos)g.dispose();if(!merged)continue;mesh(parent,merged,list[0].material,0,0,0,'Premium_Batched_'+list[0].material.name);for(const o of list){o.removeFromParent();o.geometry.dispose()}}
+ }
+}
+
 export function installPremiumOffroad(root){
  root.updateMatrixWorld(true);removeOffroadAccessories(root);
  const m={paint:pbr('Paint_Premium',0x191a1e),arch:pbr('Arch_Premium',0x24272b,.30,.25),carbon:carbonMaterial(),dark:mat('Housing_Satin',0x090c10,.28,.43),intake:mat('Air_Intake_Recess',0x030405,.1,.84),mesh:mat('Air_Intake_Mesh',0x32373b,.72,.5,{side:THREE.DoubleSide}),grille:mat('Grille_Vertical_Satin',0x15191d,.76,.28),grilleEdge:mat('Grille_Machined_Edge',0x545b62,.93,.21),headBezel:mat('Optic_Bezel',0x22262c,.83,.22),led:mat('LED_Premium',0xdceaff,.05,.18,{emissive:0xcde8ff,emissiveIntensity:1.35}),redLED:mat('LED_Red_Premium',0x9f1217,0,.28,{emissive:0xe01019,emissiveIntensity:1.05}),lens:new THREE.MeshPhysicalMaterial({name:'Optic_Lens',color:0xcbd8e3,transparent:true,opacity:.19,roughness:.08,metalness:.06,clearcoat:1,depthWrite:false,side:THREE.DoubleSide}),projector:mat('Optic_Projector',0x7d8998,.8,.13),plate:mat('Plate',0xffffff,0,.55),tyre:mat('Tyre',0x151719,0,.82),tread:mat('Tread_Road',0x17191b,0,.92),sidewall:mat('Sidewall_Moulded',0x202326,0,.92),alloyDark:mat('Alloy_Dark',0x15171a,.88,.35),alloy:mat('Alloy_Black',0x30343a,.88,.24),alloyPolished:mat('Alloy_Polished',0x595f64,.95,.19),cap:mat('Cap',0x1f2226,.75,.27),bolt:mat('Bolt_Metal',0x676d73,.95,.25),disc:mat('Disc',0x858b90,.92,.39),discHat:mat('Disc_Hat',0x303338,.82,.39),discEdge:mat('Disc_Edge',0x555b60,.88,.42),drill:mat('Rotor_Drill',0x17191c,.25,.72),caliper:mat('Caliper_Premium',0xb62a29,.37,.32),mirror:pbr('Mirror_Case_Premium',0x18191c,.2,.2),exhaust:mat('Exhaust_Premium',0x969ca0,.95,.23),rubber:mat('Rocker_Grip',0x111416,0,.79),sunroof:new THREE.MeshPhysicalMaterial({name:'Glass_Sunroof',color:0x333c44,roughness:.12,metalness:.15,clearcoat:1})};
@@ -195,5 +208,6 @@ export function installPremiumOffroad(root){
  // Premium dark glass retains the original transparent mesh and all tint
  // controls; neutral reflection values avoid a toy-like cyan windshield.
  root.traverse(o=>{if(o.isMesh&&!Array.isArray(o.material)){const n=String(o.material?.name||'').toLowerCase();if(n==='glass'){o.material.roughness=.075;o.material.metalness=.08;o.material.envMapIntensity=1.18;o.material.needsUpdate=true}}});
+ batchAuthored(root,[m.led,m.redLED,m.dark,m.intake,m.mesh,m.grille,m.grilleEdge,m.rubber,m.sidewall,m.discEdge,m.bolt,m.caliper]);
  root.updateMatrixWorld(true);
 }
