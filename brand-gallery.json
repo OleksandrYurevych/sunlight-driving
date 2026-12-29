@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "intervalMs": 54000,
   "credits": "Original AI-assisted editorial illustrations, independent of vehicle manufacturers. Illustrative historical reconstructions, not authentic museum photographs or manufacturer photography; first-vehicle references link to museums and historical sources.",
   "scenes": [
@@ -9,7 +9,21 @@
       "models": "black BRABUS G-Class G 800 widebody flagship, Mercedes S-Class executive sedan, classic 300 SL Gullwing, AMG GT3 race car, silver E-Class and electric EQS",
       "image": "brand-gallery/mercedes.webp",
       "small": "brand-gallery/mercedes-small.webp",
-      "category": "brand"
+      "category": "brand",
+      "headlights": [
+        [
+          0.50313,
+          0.51111,
+          0.04063,
+          0.07222
+        ],
+        [
+          0.6625,
+          0.50556,
+          0.03438,
+          0.06667
+        ]
+      ]
     },
     {
       "id": "bmw",
@@ -17,7 +31,21 @@
       "models": "BMW XM Label flagship SUV, M5 sedan, M4 GT3 race car, i7 executive sedan, classic E30 M3, Z4 roadster",
       "image": "brand-gallery/bmw.webp",
       "small": "brand-gallery/bmw-small.webp",
-      "category": "brand"
+      "category": "brand",
+      "headlights": [
+        [
+          0.36562,
+          0.50556,
+          0.07187,
+          0.07222
+        ],
+        [
+          0.54375,
+          0.49444,
+          0.1,
+          0.06667
+        ]
+      ]
     },
     {
       "id": "first-automobiles",
@@ -49,7 +77,8 @@
           "title": "The Henry Ford — Ford Model T (1908)",
           "url": "https://www.thehenryford.org/collections/explore/articles/fords-model-t"
         }
-      ]
+      ],
+      "headlights": []
     },
     {
       "id": "audi",
@@ -57,7 +86,21 @@
       "models": "Audi RS Q8 Performance flagship, R8 LMS GT3 racer, RS6 Avant wagon, A8 sedan, iconic Sport quattro rally coupe, e-tron GT",
       "image": "brand-gallery/audi.webp",
       "small": "brand-gallery/audi-small.webp",
-      "category": "brand"
+      "category": "brand",
+      "headlights": [
+        [
+          0.40313,
+          0.50556,
+          0.07187,
+          0.06667
+        ],
+        [
+          0.65312,
+          0.49444,
+          0.05,
+          0.05
+        ]
+      ]
     },
     {
       "id": "aston-martin",
@@ -65,7 +108,21 @@
       "models": "DBX707 flagship SUV, DB12 touring coupe, Valkyrie hypercar, Vantage GT3 race car, classic DB5, Vanquish",
       "image": "brand-gallery/aston-martin.webp",
       "small": "brand-gallery/aston-martin-small.webp",
-      "category": "brand"
+      "category": "brand",
+      "headlights": [
+        [
+          0.4625,
+          0.55,
+          0.06875,
+          0.05556
+        ],
+        [
+          0.65,
+          0.53889,
+          0.04063,
+          0.05
+        ]
+      ]
     },
     {
       "id": "brass-era",
@@ -79,7 +136,21 @@
       "category": "history",
       "models": "1901 Mercedes 35 HP, 1906 Rolls-Royce Silver Ghost, 1908 Ford Model T, 1910 Stanley Steamer, 1912 Cadillac touring car, 1914 Peugeot racing car. Brass radiators, exposed fenders, skinny period tires, correct proportions, restored veteran-car exhibition inside Edwardian glass hall.",
       "image": "brand-gallery/brass-era.webp",
-      "small": "brand-gallery/brass-era-small.webp"
+      "small": "brand-gallery/brass-era-small.webp",
+      "headlights": [
+        [
+          0.38438,
+          0.57778,
+          0.03125,
+          0.06667
+        ],
+        [
+          0.51875,
+          0.56667,
+          0.03125,
+          0.06667
+        ]
+      ]
     },
     {
       "id": "alfa-romeo",
@@ -87,7 +158,21 @@
       "models": "33 Stradale flagship supercar, Giulia Quadrifoglio, Stelvio SUV, classic 1960s 33 Stradale, 155 touring racer, classic Spider",
       "image": "brand-gallery/alfa-romeo.webp",
       "small": "brand-gallery/alfa-romeo-small.webp",
-      "category": "brand"
+      "category": "brand",
+      "headlights": [
+        [
+          0.5,
+          0.56667,
+          0.0875,
+          0.06667
+        ],
+        [
+          0.69375,
+          0.55,
+          0.04688,
+          0.05
+        ]
+      ]
     },
     {
       "id": "bentley",
@@ -95,7 +180,21 @@
       "models": "Bentayga EWB flagship SUV, Flying Spur luxury sedan, Continental GT Speed, Continental GT3 race car, classic 1920s Bentley Blower",
       "image": "brand-gallery/bentley.webp",
       "small": "brand-gallery/bentley-small.webp",
-      "category": "brand"
+      "category": "brand",
+      "headlights": [
+        [
+          0.47187,
+          0.53333,
+          0.075,
+          0.08333
+        ],
+        [
+          0.66563,
+          0.50556,
+          0.03125,
+          0.06667
+        ]
+      ]
     },
     {
       "id": "vintage-1920s",
@@ -109,7 +208,21 @@
       "category": "history",
       "models": "1920s Rolls-Royce Phantom I, Bugatti Type 35 blue race car, Bentley 4½ Litre Blower, Mercedes-Benz SSK, Ford Model A, Duesenberg Model J. Black, ivory, green and racing blue, magnificent art-deco concours hall, period accurate cars in distinct positions.",
       "image": "brand-gallery/vintage-1920s.webp",
-      "small": "brand-gallery/vintage-1920s-small.webp"
+      "small": "brand-gallery/vintage-1920s-small.webp",
+      "headlights": [
+        [
+          0.375,
+          0.53889,
+          0.025,
+          0.06667
+        ],
+        [
+          0.475,
+          0.53889,
+          0.025,
+          0.06667
+        ]
+      ]
     },
     {
       "id": "tesla",
@@ -117,7 +230,15 @@
       "models": "Cybertruck flagship, Model S Plaid, Model 3, Model X, Model Y, original Roadster",
       "image": "brand-gallery/tesla.webp",
       "small": "brand-gallery/tesla-small.webp",
-      "category": "brand"
+      "category": "brand",
+      "headlights": [
+        [
+          0.51,
+          0.525,
+          0.29,
+          0.035
+        ]
+      ]
     },
     {
       "id": "porsche",
@@ -125,7 +246,21 @@
       "models": "911 GT3 RS flagship, Cayenne Turbo GT, Taycan Turbo GT, Panamera, classic 356, 963 endurance prototype",
       "image": "brand-gallery/porsche.webp",
       "small": "brand-gallery/porsche-small.webp",
-      "category": "brand"
+      "category": "brand",
+      "headlights": [
+        [
+          0.45313,
+          0.51111,
+          0.04688,
+          0.07778
+        ],
+        [
+          0.63438,
+          0.52222,
+          0.03125,
+          0.07222
+        ]
+      ]
     },
     {
       "id": "art-deco-1930s",
@@ -139,7 +274,21 @@
       "category": "history",
       "models": "Bugatti Type 57SC Atlantic in center, Mercedes-Benz 540K Special Roadster, Auburn 851 Speedster, Duesenberg SJ, Cord 812, Talbot-Lago T150-C teardrop coupe; curving beautiful coachwork, chrome, warm archival architectural pavilion.",
       "image": "brand-gallery/art-deco-1930s.webp",
-      "small": "brand-gallery/art-deco-1930s-small.webp"
+      "small": "brand-gallery/art-deco-1930s-small.webp",
+      "headlights": [
+        [
+          0.32813,
+          0.55556,
+          0.025,
+          0.06667
+        ],
+        [
+          0.42812,
+          0.54444,
+          0.025,
+          0.06667
+        ]
+      ]
     },
     {
       "id": "ferrari",
@@ -147,7 +296,21 @@
       "models": "F80 flagship hypercar, Purosangue SUV, 296 GTB coupe, Testarossa, 499P Le Mans race car, classic 250 GTO",
       "image": "brand-gallery/ferrari.webp",
       "small": "brand-gallery/ferrari-small.webp",
-      "category": "brand"
+      "category": "brand",
+      "headlights": [
+        [
+          0.35,
+          0.54444,
+          0.05937,
+          0.05556
+        ],
+        [
+          0.5125,
+          0.56111,
+          0.06875,
+          0.05556
+        ]
+      ]
     },
     {
       "id": "lamborghini",
@@ -155,7 +318,21 @@
       "models": "Revuelto flagship, Urus Performante, Huracan STO, Countach, Miura, SC63 race prototype",
       "image": "brand-gallery/lamborghini.webp",
       "small": "brand-gallery/lamborghini-small.webp",
-      "category": "brand"
+      "category": "brand",
+      "headlights": [
+        [
+          0.45,
+          0.59444,
+          0.075,
+          0.06111
+        ],
+        [
+          0.64687,
+          0.57222,
+          0.0625,
+          0.05556
+        ]
+      ]
     },
     {
       "id": "postwar-1950s",
@@ -169,7 +346,21 @@
       "category": "history",
       "models": "1954 Mercedes 300 SL Gullwing central in silver with doors open, Chevrolet Bel Air 1957, Porsche 356 Speedster, Jaguar XK120, Cadillac Eldorado, Citroën DS, Fiat 500; 1950s stylish exhibition with period architecture, clean rich color.",
       "image": "brand-gallery/postwar-1950s.webp",
-      "small": "brand-gallery/postwar-1950s-small.webp"
+      "small": "brand-gallery/postwar-1950s-small.webp",
+      "headlights": [
+        [
+          0.36562,
+          0.57222,
+          0.02813,
+          0.05
+        ],
+        [
+          0.46563,
+          0.56667,
+          0.02813,
+          0.05
+        ]
+      ]
     },
     {
       "id": "rolls-royce",
@@ -177,7 +368,21 @@
       "models": "Phantom Extended flagship limousine, Cullinan SUV, Spectre electric coupe, Ghost, classic Silver Cloud and Dawn",
       "image": "brand-gallery/rolls-royce.webp",
       "small": "brand-gallery/rolls-royce-small.webp",
-      "category": "brand"
+      "category": "brand",
+      "headlights": [
+        [
+          0.37812,
+          0.55556,
+          0.05312,
+          0.06667
+        ],
+        [
+          0.65625,
+          0.55556,
+          0.0375,
+          0.06667
+        ]
+      ]
     },
     {
       "id": "toyota",
@@ -185,7 +390,21 @@
       "models": "Land Cruiser 300 flagship SUV, GR Supra, GR Yaris rally hatch, Crown sedan, Prius hybrid, GR010 Hybrid Le Mans prototype",
       "image": "brand-gallery/toyota.webp",
       "small": "brand-gallery/toyota-small.webp",
-      "category": "brand"
+      "category": "brand",
+      "headlights": [
+        [
+          0.45313,
+          0.53333,
+          0.04688,
+          0.06667
+        ],
+        [
+          0.66563,
+          0.52778,
+          0.0375,
+          0.06111
+        ]
+      ]
     },
     {
       "id": "sixties-classics",
@@ -199,7 +418,21 @@
       "category": "history",
       "models": "Jaguar E-Type Series 1 dominant central in British racing green, Aston Martin DB5, Ford Mustang fastback, Chevrolet Corvette Sting Ray C2, Lamborghini Miura, Mini Cooper S, Porsche 911 early model, Alfa Romeo Giulia Sprint. Period-accurate panoramic gallery with soft afternoon sun.",
       "image": "brand-gallery/sixties-classics.webp",
-      "small": "brand-gallery/sixties-classics-small.webp"
+      "small": "brand-gallery/sixties-classics-small.webp",
+      "headlights": [
+        [
+          0.37188,
+          0.58889,
+          0.02813,
+          0.06111
+        ],
+        [
+          0.50313,
+          0.56667,
+          0.02813,
+          0.05556
+        ]
+      ]
     },
     {
       "id": "lexus",
@@ -207,7 +440,21 @@
       "models": "LX 600 flagship, LC 500 coupe, LS sedan, RX crossover, LFA supercar, RC F GT3 race car",
       "image": "brand-gallery/lexus.webp",
       "small": "brand-gallery/lexus-small.webp",
-      "category": "brand"
+      "category": "brand",
+      "headlights": [
+        [
+          0.43438,
+          0.48333,
+          0.05,
+          0.05
+        ],
+        [
+          0.60625,
+          0.48889,
+          0.0375,
+          0.05
+        ]
+      ]
     },
     {
       "id": "honda",
@@ -215,7 +462,21 @@
       "models": "NSX Type S flagship, Civic Type R race-inspired hatch, Accord sedan, CR-V SUV, S2000 roadster, classic NSX",
       "image": "brand-gallery/honda.webp",
       "small": "brand-gallery/honda-small.webp",
-      "category": "brand"
+      "category": "brand",
+      "headlights": [
+        [
+          0.37812,
+          0.54444,
+          0.075,
+          0.06667
+        ],
+        [
+          0.59062,
+          0.55556,
+          0.03438,
+          0.05
+        ]
+      ]
     },
     {
       "id": "seventies-icons",
@@ -229,7 +490,21 @@
       "category": "history",
       "models": "Lamborghini Countach LP400 central, Ferrari 512 BB, Porsche 911 Carrera RS 2.7, BMW M1, De Tomaso Pantera, Lancia Stratos, Lotus Esprit S1. Correct 1970s design, spectacular modernist museum exhibit.",
       "image": "brand-gallery/seventies-icons.webp",
-      "small": "brand-gallery/seventies-icons-small.webp"
+      "small": "brand-gallery/seventies-icons-small.webp",
+      "headlights": [
+        [
+          0.43125,
+          0.5,
+          0.04063,
+          0.04444
+        ],
+        [
+          0.5625,
+          0.50556,
+          0.03125,
+          0.04444
+        ]
+      ]
     },
     {
       "id": "nissan",
@@ -237,7 +512,21 @@
       "models": "GT-R Nismo flagship, Z sports coupe, Patrol SUV, Ariya EV, Skyline R34, GT500 competition car",
       "image": "brand-gallery/nissan.webp",
       "small": "brand-gallery/nissan-small.webp",
-      "category": "brand"
+      "category": "brand",
+      "headlights": [
+        [
+          0.375,
+          0.49444,
+          0.06875,
+          0.06111
+        ],
+        [
+          0.63438,
+          0.49444,
+          0.04375,
+          0.05
+        ]
+      ]
     },
     {
       "id": "ford",
@@ -245,7 +534,21 @@
       "models": "F-150 Raptor flagship, Mustang Dark Horse, GT supercar, Bronco, classic Mustang fastback, Mustang GT3 race car",
       "image": "brand-gallery/ford.webp",
       "small": "brand-gallery/ford-small.webp",
-      "category": "brand"
+      "category": "brand",
+      "headlights": [
+        [
+          0.43438,
+          0.44444,
+          0.04375,
+          0.08889
+        ],
+        [
+          0.6375,
+          0.44444,
+          0.0375,
+          0.08333
+        ]
+      ]
     },
     {
       "id": "eighties-nineties",
@@ -259,7 +562,21 @@
       "category": "history",
       "models": "Ferrari F40 hero red, Porsche 959, Lamborghini Diablo, McLaren F1, Bugatti EB110, Honda NSX, Jaguar XJ220. Accurate era-correct visual design in a moody premium heritage exhibition.",
       "image": "brand-gallery/eighties-nineties.webp",
-      "small": "brand-gallery/eighties-nineties-small.webp"
+      "small": "brand-gallery/eighties-nineties-small.webp",
+      "headlights": [
+        [
+          0.27813,
+          0.53333,
+          0.0375,
+          0.03889
+        ],
+        [
+          0.50313,
+          0.52222,
+          0.0375,
+          0.03889
+        ]
+      ]
     },
     {
       "id": "chevrolet",
@@ -267,7 +584,21 @@
       "models": "Corvette ZR1 flagship, Silverado pickup, Tahoe SUV, Camaro ZL1, classic Corvette C2, Corvette C8.R race car",
       "image": "brand-gallery/chevrolet.webp",
       "small": "brand-gallery/chevrolet-small.webp",
-      "category": "brand"
+      "category": "brand",
+      "headlights": [
+        [
+          0.39687,
+          0.59444,
+          0.06875,
+          0.06667
+        ],
+        [
+          0.66563,
+          0.59444,
+          0.05,
+          0.05556
+        ]
+      ]
     },
     {
       "id": "volkswagen",
@@ -275,7 +606,21 @@
       "models": "Touareg flagship SUV, Golf R hatch, ID.7 EV, Passat estate, classic Beetle, classic Type 2 van",
       "image": "brand-gallery/volkswagen.webp",
       "small": "brand-gallery/volkswagen-small.webp",
-      "category": "brand"
+      "category": "brand",
+      "headlights": [
+        [
+          0.45313,
+          0.52778,
+          0.04688,
+          0.05556
+        ],
+        [
+          0.64375,
+          0.52222,
+          0.03438,
+          0.05556
+        ]
+      ]
     },
     {
       "id": "jdm-legends",
@@ -289,7 +634,21 @@
       "category": "history",
       "models": "Nissan Skyline GT-R R34 in bayside blue central, Toyota Supra MK4, Mazda RX-7 FD, Honda NSX NA1, Mitsubishi Lancer Evolution VI, Subaru Impreza WRX STI GC8, Toyota AE86. Tuned but road legal museum collection, nighttime Tokyo-style garage with understated neon.",
       "image": "brand-gallery/jdm-legends.webp",
-      "small": "brand-gallery/jdm-legends-small.webp"
+      "small": "brand-gallery/jdm-legends-small.webp",
+      "headlights": [
+        [
+          0.39687,
+          0.51667,
+          0.0375,
+          0.05
+        ],
+        [
+          0.50625,
+          0.51111,
+          0.0375,
+          0.04444
+        ]
+      ]
     },
     {
       "id": "volvo",
@@ -297,7 +656,21 @@
       "models": "EX90 flagship SUV, XC90, V90 estate, S90 sedan, classic P1800, 850 touring-car racer",
       "image": "brand-gallery/volvo.webp",
       "small": "brand-gallery/volvo-small.webp",
-      "category": "brand"
+      "category": "brand",
+      "headlights": [
+        [
+          0.43438,
+          0.51667,
+          0.05,
+          0.1
+        ],
+        [
+          0.62187,
+          0.50556,
+          0.025,
+          0.07222
+        ]
+      ]
     },
     {
       "id": "jaguar",
@@ -305,7 +678,21 @@
       "models": "F-Type R flagship coupe, XJ business sedan, F-Pace SUV, I-Pace EV, classic E-Type and D-Type racing car",
       "image": "brand-gallery/jaguar.webp",
       "small": "brand-gallery/jaguar-small.webp",
-      "category": "brand"
+      "category": "brand",
+      "headlights": [
+        [
+          0.42188,
+          0.53333,
+          0.07187,
+          0.04444
+        ],
+        [
+          0.6625,
+          0.53889,
+          0.0375,
+          0.04444
+        ]
+      ]
     },
     {
       "id": "american-muscle",
@@ -319,7 +706,21 @@
       "category": "history",
       "models": "Dodge Charger R/T 1969 central black, 1970 Plymouth Hemi Cuda, Chevrolet Chevelle SS 1970, Pontiac GTO 1967, Ford Mustang Boss 429 and Shelby GT500 1967, Chevrolet Camaro Z28 1969, Buick GSX. Authentic proportions, deep metallic paint, American heritage garage.",
       "image": "brand-gallery/american-muscle.webp",
-      "small": "brand-gallery/american-muscle-small.webp"
+      "small": "brand-gallery/american-muscle-small.webp",
+      "headlights": [
+        [
+          0.37188,
+          0.55,
+          0.03125,
+          0.04444
+        ],
+        [
+          0.49688,
+          0.54444,
+          0.03125,
+          0.04444
+        ]
+      ]
     },
     {
       "id": "land-rover",
@@ -327,7 +728,21 @@
       "models": "Range Rover SV flagship, Defender 110, Range Rover Sport, Discovery, classic Series I, rally-prepared Defender",
       "image": "brand-gallery/land-rover.webp",
       "small": "brand-gallery/land-rover-small.webp",
-      "category": "brand"
+      "category": "brand",
+      "headlights": [
+        [
+          0.39063,
+          0.5,
+          0.05312,
+          0.04444
+        ],
+        [
+          0.64375,
+          0.49444,
+          0.0375,
+          0.04444
+        ]
+      ]
     },
     {
       "id": "maserati",
@@ -335,7 +750,21 @@
       "models": "MC20 flagship supercar, GranTurismo, Quattroporte business sedan, Grecale SUV, classic Ghibli, GT2 racer",
       "image": "brand-gallery/maserati.webp",
       "small": "brand-gallery/maserati-small.webp",
-      "category": "brand"
+      "category": "brand",
+      "headlights": [
+        [
+          0.45313,
+          0.57778,
+          0.05312,
+          0.06667
+        ],
+        [
+          0.64687,
+          0.56111,
+          0.02187,
+          0.04444
+        ]
+      ]
     },
     {
       "id": "le-mans-legends",
@@ -349,7 +778,21 @@
       "category": "history",
       "models": "Ford GT40 Mk II, Jaguar D-Type, Ferrari 330 P4, Porsche 917K in pale blue and orange racing colors central, Mazda 787B green-orange, Audi R18 e-tron quattro, Porsche 956. Authentic competition shapes, museum line-up on empty circuit pit lane, no people, no incorrect race dates.",
       "image": "brand-gallery/le-mans-legends.webp",
-      "small": "brand-gallery/le-mans-legends-small.webp"
+      "small": "brand-gallery/le-mans-legends-small.webp",
+      "headlights": [
+        [
+          0.44062,
+          0.55556,
+          0.04063,
+          0.05556
+        ],
+        [
+          0.575,
+          0.55556,
+          0.04063,
+          0.05556
+        ]
+      ]
     },
     {
       "id": "mclaren",
@@ -357,7 +800,21 @@
       "models": "W1 flagship hypercar, 750S, Artura, classic F1 road car, Senna, 720S GT3 racecar",
       "image": "brand-gallery/mclaren.webp",
       "small": "brand-gallery/mclaren-small.webp",
-      "category": "brand"
+      "category": "brand",
+      "headlights": [
+        [
+          0.5125,
+          0.54444,
+          0.05625,
+          0.06111
+        ],
+        [
+          0.7,
+          0.56111,
+          0.03125,
+          0.06111
+        ]
+      ]
     },
     {
       "id": "bugatti",
@@ -365,7 +822,21 @@
       "models": "Tourbillon flagship hypercar, Chiron, Veyron, Divo, classic Type 35 racer, EB110",
       "image": "brand-gallery/bugatti.webp",
       "small": "brand-gallery/bugatti-small.webp",
-      "category": "brand"
+      "category": "brand",
+      "headlights": [
+        [
+          0.48438,
+          0.57222,
+          0.06875,
+          0.05556
+        ],
+        [
+          0.7125,
+          0.55556,
+          0.04063,
+          0.05556
+        ]
+      ]
     },
     {
       "id": "rally-legends",
@@ -379,7 +850,21 @@
       "category": "history",
       "models": "Lancia Stratos, Audi Sport quattro S1 dominant central in yellow-white livery, Lancia Delta Integrale, Peugeot 205 T16, Ford RS200, Subaru Impreza WRC blue, Mitsubishi Lancer Evo VI red, Toyota Celica GT-Four ST185. Legendary rally cars parked in historic rally exhibition, forest mountains behind, no Russian symbols.",
       "image": "brand-gallery/rally-legends.webp",
-      "small": "brand-gallery/rally-legends-small.webp"
+      "small": "brand-gallery/rally-legends-small.webp",
+      "headlights": [
+        [
+          0.40313,
+          0.52778,
+          0.03438,
+          0.06111
+        ],
+        [
+          0.53438,
+          0.52778,
+          0.03438,
+          0.06111
+        ]
+      ]
     },
     {
       "id": "hyundai",
@@ -387,7 +872,21 @@
       "models": "Ioniq 5 N flagship performance EV, Ioniq 6, Palisade SUV, Sonata sedan, Elantra N TCR race car, i20 N rally car",
       "image": "brand-gallery/hyundai.webp",
       "small": "brand-gallery/hyundai-small.webp",
-      "category": "brand"
+      "category": "brand",
+      "headlights": [
+        [
+          0.43438,
+          0.48333,
+          0.06875,
+          0.05
+        ],
+        [
+          0.65312,
+          0.48333,
+          0.05625,
+          0.05
+        ]
+      ]
     },
     {
       "id": "kia",
@@ -395,7 +894,21 @@
       "models": "EV9 flagship SUV, EV6 GT, Stinger sport sedan, K5, Sportage, classic early Kia compact",
       "image": "brand-gallery/kia.webp",
       "small": "brand-gallery/kia-small.webp",
-      "category": "brand"
+      "category": "brand",
+      "headlights": [
+        [
+          0.4125,
+          0.47778,
+          0.0375,
+          0.11667
+        ],
+        [
+          0.6,
+          0.47778,
+          0.025,
+          0.09444
+        ]
+      ]
     },
     {
       "id": "formula-one-legends",
@@ -409,7 +922,8 @@
       "category": "history",
       "models": "A selection of historic Formula 1 cars across eras: 1950s Mercedes W196 silver open-wheel, Lotus 49 green-yellow, Ferrari 312T red, McLaren MP4/4 red-white, Williams FW14B blue-yellow, Ferrari F2004 red, Mercedes W11 black-silver. Modern racing museum, all parked, front three-quarter line-up, authentic open wheels, no text.",
       "image": "brand-gallery/formula-one-legends.webp",
-      "small": "brand-gallery/formula-one-legends-small.webp"
+      "small": "brand-gallery/formula-one-legends-small.webp",
+      "headlights": []
     },
     {
       "id": "mazda",
@@ -417,7 +931,21 @@
       "models": "RX-7 FD iconic flagship coupe, MX-5 roadster, CX-90 SUV, Mazda3 hatch, Mazda6 sedan, 787B Le Mans race prototype",
       "image": "brand-gallery/mazda.webp",
       "small": "brand-gallery/mazda-small.webp",
-      "category": "brand"
+      "category": "brand",
+      "headlights": [
+        [
+          0.4375,
+          0.53333,
+          0.04688,
+          0.04444
+        ],
+        [
+          0.65,
+          0.53333,
+          0.04063,
+          0.04444
+        ]
+      ]
     },
     {
       "id": "subaru",
@@ -425,7 +953,21 @@
       "models": "WRX STI flagship rally-inspired sedan, Forester SUV, Outback, BRZ sports coupe, Impreza WRC classic rally car, Legacy sedan",
       "image": "brand-gallery/subaru.webp",
       "small": "brand-gallery/subaru-small.webp",
-      "category": "brand"
+      "category": "brand",
+      "headlights": [
+        [
+          0.45,
+          0.53333,
+          0.06875,
+          0.06667
+        ],
+        [
+          0.65938,
+          0.51667,
+          0.04375,
+          0.05
+        ]
+      ]
     },
     {
       "id": "hypercar-legends",
@@ -439,7 +981,21 @@
       "category": "history",
       "models": "Bugatti Veyron, Koenigsegg Agera RS, Pagani Zonda, Ferrari LaFerrari, Porsche 918 Spyder, McLaren P1, Rimac Nevera and Aston Martin Valkyrie. Central hero Bugatti Chiron in dramatic blue metallic finish, five to eight individualized cars in futuristic premium gallery.",
       "image": "brand-gallery/hypercar-legends.webp",
-      "small": "brand-gallery/hypercar-legends-small.webp"
+      "small": "brand-gallery/hypercar-legends-small.webp",
+      "headlights": [
+        [
+          0.3625,
+          0.56111,
+          0.05937,
+          0.05
+        ],
+        [
+          0.51563,
+          0.54444,
+          0.075,
+          0.04444
+        ]
+      ]
     },
     {
       "id": "renault",
@@ -447,7 +1003,21 @@
       "models": "Renault Rafale flagship SUV coupe, Alpine A110 as group sports car, Megane E-Tech, Clio, classic Renault 5 Turbo, Renault RS race hatch",
       "image": "brand-gallery/renault.webp",
       "small": "brand-gallery/renault-small.webp",
-      "category": "brand"
+      "category": "brand",
+      "headlights": [
+        [
+          0.44688,
+          0.55556,
+          0.05312,
+          0.08333
+        ],
+        [
+          0.65938,
+          0.56111,
+          0.03438,
+          0.07778
+        ]
+      ]
     },
     {
       "id": "peugeot",
@@ -455,7 +1025,21 @@
       "models": "Peugeot 508 PSE flagship, 3008 SUV, e-208 hatch, 5008 SUV, classic 205 GTI, 9X8 Le Mans hypercar",
       "image": "brand-gallery/peugeot.webp",
       "small": "brand-gallery/peugeot-small.webp",
-      "category": "brand"
+      "category": "brand",
+      "headlights": [
+        [
+          0.4,
+          0.52778,
+          0.0625,
+          0.05556
+        ],
+        [
+          0.6125,
+          0.52222,
+          0.04063,
+          0.05556
+        ]
+      ]
     },
     {
       "id": "offroad-heritage",
@@ -469,7 +1053,21 @@
       "category": "history",
       "models": "Land Rover Series I, Jeep Willys civilian heritage classic in olive with NO military gear or weapon, Toyota FJ40 Land Cruiser, original Mercedes G-Class W460, Nissan Patrol classic, Suzuki Jimny, Land Rover Defender 110 and Ford Bronco classic. All stationary in beautiful expedition exhibition opening onto mountain landscape.",
       "image": "brand-gallery/offroad-heritage.webp",
-      "small": "brand-gallery/offroad-heritage-small.webp"
+      "small": "brand-gallery/offroad-heritage-small.webp",
+      "headlights": [
+        [
+          0.41875,
+          0.54444,
+          0.03125,
+          0.05556
+        ],
+        [
+          0.49688,
+          0.54444,
+          0.03125,
+          0.05556
+        ]
+      ]
     },
     {
       "id": "skoda",
@@ -477,7 +1075,21 @@
       "models": "Kodiaq flagship SUV, Superb executive estate, Octavia RS, Enyaq EV, Fabia RS Rally2, classic Felicia roadster",
       "image": "brand-gallery/skoda.webp",
       "small": "brand-gallery/skoda-small.webp",
-      "category": "brand"
+      "category": "brand",
+      "headlights": [
+        [
+          0.43125,
+          0.52778,
+          0.05312,
+          0.05556
+        ],
+        [
+          0.61875,
+          0.52778,
+          0.0375,
+          0.04444
+        ]
+      ]
     },
     {
       "id": "byd",
@@ -485,7 +1097,21 @@
       "models": "Yangwang U8 flagship SUV shown as BYD group flagship, BYD Seal, Han, Tang, Dolphin, Yangwang U9 supercar",
       "image": "brand-gallery/byd.webp",
       "small": "brand-gallery/byd-small.webp",
-      "category": "brand"
+      "category": "brand",
+      "headlights": [
+        [
+          0.4125,
+          0.48889,
+          0.05,
+          0.12222
+        ],
+        [
+          0.59375,
+          0.49444,
+          0.025,
+          0.1
+        ]
+      ]
     },
     {
       "id": "everyday-icons",
@@ -499,7 +1125,21 @@
       "category": "history",
       "models": "Classic Volkswagen Beetle 1960s central, Citroën 2CV, original Fiat 500, Mini Cooper, Renault 4, Honda Civic first generation, Toyota Corolla E20, Peugeot 504. Beautiful light-filled museum of everyday automotive design, pastel original restored cars, not luxury.",
       "image": "brand-gallery/everyday-icons.webp",
-      "small": "brand-gallery/everyday-icons-small.webp"
+      "small": "brand-gallery/everyday-icons-small.webp",
+      "headlights": [
+        [
+          0.35313,
+          0.55,
+          0.03125,
+          0.06667
+        ],
+        [
+          0.45937,
+          0.55,
+          0.03125,
+          0.06667
+        ]
+      ]
     }
   ]
 }
