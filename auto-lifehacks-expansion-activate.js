@@ -1,0 +1,5 @@
+(()=>{'use strict';const x=window.SLAutoLifehacksExpansion,d=window.SLAutoLifehacksData;if(!x||!d||!Array.isArray(d.cards)||d.cards.length!==32||!Array.isArray(x.items)||x.items.length!==168)return;
+const keys=Object.keys(d.locales),ids=new Set(d.cards.map(c=>c.id));if(keys.length!==40||Object.keys(x.locales).length!==40)return;for(const r of x.items){if(!r.id||ids.has(r.id)||!d.categories.some(c=>c.id===r.category)||!Number.isInteger(r.template)||r.template<0||r.template>=28||typeof window.SLCarLifehacksImages?.[r.id]!=='string')return;ids.add(r.id)}
+for(const lang of keys){const p=x.locales[lang];if(!p||!Array.isArray(p.titles)||p.titles.length!==168||new Set(p.titles).size!==168||!Array.isArray(p.body)||p.body.length!==28||[...p.titles,...p.body].some(s=>typeof s!=='string'||!s.trim()))return}
+for(const lang of keys){const p=x.locales[lang];for(let i=0;i<x.items.length;i++){const r=x.items[i];d.locales[lang].cards[r.id]=[p.titles[i],p.body[r.template]]}}
+for(const r of x.items)d.cards.push({id:r.id,category:r.category,icon:'✦',reference:r.reference});window.SLAutoLifehacksExpansion.active=true;})();
